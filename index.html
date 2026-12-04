@@ -3,1114 +3,2049 @@
 <head>
     <meta charset="UTF-8">
     <meta name="viewport" content="width=device-width, initial-scale=1.0">
-    <title>သင်္ဃန်းကျွန်းမြို့နယ်ကြက်ခြေနီအသင်းခွဲ | Thingangyun Township Red Cross Branch</title>
-    <!-- Tailwind CSS CDN -->
+    <title>သင်္ဃန်းကျွန်းမြို့နယ်ကြက်ခြေနီအသင်းခွဲ | စေတနာသွေးလှူရှင် စီမံခန့်ခွဲမှုစနစ်</title>
+    <!-- Tailwind CSS -->
     <script src="https://cdn.tailwindcss.com"></script>
-    <!-- Google Fonts: Noto Sans Myanmar & Inter -->
+    <!-- Google Fonts: Padauk, Noto Sans Myanmar & Plus Jakarta Sans -->
     <link rel="preconnect" href="https://fonts.googleapis.com">
     <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
-    <link href="https://fonts.googleapis.com/css2?family=Inter:wght@400;500;600;700;800&family=Noto+Sans+Myanmar:wght@400;500;600;700;800&display=swap" rel="stylesheet">
-
+    <link href="https://fonts.googleapis.com/css2?family=Noto+Sans+Myanmar:wght@400;500;600;700&family=Padauk:wght@400;700&family=Plus+Jakarta+Sans:wght@500;600;700;800&display=swap" rel="stylesheet">
+    <!-- Lucide Icons -->
+    <script src="https://unpkg.com/lucide@latest"></script>
     <script>
         tailwind.config = {
             theme: {
                 extend: {
-                    colors: {
-                        rcRed: {
-                            50: '#fff1f2',
-                            100: '#ffe4e6',
-                            200: '#fecdd3',
-                            500: '#dc2626',
-                            600: '#C8102E',
-                            700: '#a50d26',
-                            800: '#850a1e',
-                        }
-                    },
                     fontFamily: {
-                        sans: ['"Noto Sans Myanmar"', 'Inter', 'sans-serif'],
+                        sans: ['"Plus Jakarta Sans"', '"Noto Sans Myanmar"', '"Padauk"', 'sans-serif'],
+                        myanmar: ['"Noto Sans Myanmar"', '"Padauk"', 'sans-serif'],
+                    },
+                    colors: {
+                        crimson: {
+                            50: '#FEF2F2',
+                            100: '#FEE2E2',
+                            500: '#EF4444',
+                            600: '#D32F2F',
+                            700: '#B91C1C',
+                            800: '#991B1B',
+                            900: '#7F1D1D',
+                        }
                     }
                 }
             }
-        };
+        }
     </script>
-
     <style>
         body {
-            font-family: 'Noto Sans Myanmar', 'Inter', sans-serif;
+            font-family: 'Plus Jakarta Sans', 'Noto Sans Myanmar', 'Padauk', sans-serif;
             line-height: 1.75;
+            background-color: #F8FAFC;
+            color: #0F172A;
         }
-        .myanmar-prose {
+        .myanmar-text {
             line-height: 1.85;
         }
-        /* Subtle left-to-right fade mask blending hero field scene into light gray background */
-        .hero-right-fade {
-            background: linear-gradient(90deg, #f8fafc 0%, rgba(248, 250, 252, 0.85) 14%, rgba(248, 250, 252, 0.15) 42%, rgba(248, 250, 252, 0) 100%);
+        .no-scrollbar::-webkit-scrollbar {
+            display: none;
+        }
+        .no-scrollbar {
+            -ms-overflow-style: none;
+            scrollbar-width: none;
+        }
+        @keyframes pulse-border {
+            0%, 100% { border-color: rgba(211, 47, 47, 0.35); }
+            50% { border-color: rgba(211, 47, 47, 0.95); }
+        }
+        .urgent-pulse {
+            animation: pulse-border 2s infinite;
         }
     </style>
 </head>
-<body class="bg-white text-slate-800 antialiased selection:bg-rcRed-600 selection:text-white">
+<body class="antialiased selection:bg-crimson-600 selection:text-white">
 
-    <!-- 1. TOP WHITE HEADER (Emblem + Title | 24/7 Emergency Ambulance & Crimson Pill | မြန်မာ | English) -->
-    <header class="bg-white border-b border-slate-200 sticky top-0 z-50 shadow-xs">
-        <div class="max-w-7xl mx-auto px-4 sm:px-6 lg:px-8 py-3">
-            <div class="flex flex-wrap items-center justify-between gap-3">
-                <!-- Left: Circular MRCS Emblem + Bilingual Branch Title -->
-                <a href="#home" class="flex items-center gap-3 min-w-0 group">
-                    <div class="w-14 h-14 sm:w-16 sm:h-16 rounded-full bg-white flex items-center justify-center shrink-0 overflow-hidden">
-                        <!-- Circular Myanmar Red Cross Society Emblem SVG -->
-                        <svg id="header-logo-svg" class="w-full h-full" viewBox="0 0 220 220" xmlns="http://www.w3.org/2000/svg" role="img" aria-label="Myanmar Red Cross Society Emblem">
-                            <defs>
-                                <path id="hdr-top-arc" d="M 27,110 A 83,83 0 1,1 193,110" />
-                                <path id="hdr-bottom-arc" d="M 193,110 A 83,83 0 1,1 27,110" />
-                            </defs>
-                            <circle cx="110" cy="110" r="106" fill="#ffffff" stroke="#111827" stroke-width="3.5" />
-                            <circle cx="110" cy="110" r="97" fill="none" stroke="#1f2937" stroke-width="1.8" />
-                            <circle cx="110" cy="110" r="61" fill="none" stroke="#1f2937" stroke-width="1.8" />
-                            <text fill="#111827" font-size="15.5" font-weight="700" font-family="'Noto Sans Myanmar', sans-serif">
-                                <textPath href="#hdr-top-arc" startOffset="50%" text-anchor="middle">မြန်မာနိုင်ငံကြက်ခြေနီအသင်း</textPath>
-                            </text>
-                            <text fill="#111827" font-size="13.5" font-weight="700" letter-spacing="0.4" font-family="'Inter', sans-serif">
-                                <textPath href="#hdr-bottom-arc" startOffset="50%" text-anchor="middle">Myanmar Red Cross Society</textPath>
-                            </text>
-                            <rect x="96" y="72" width="28" height="76" rx="1.5" fill="#C8102E" />
-                            <rect x="72" y="96" width="76" height="28" rx="1.5" fill="#C8102E" />
+    <!-- Top Emergency Alert Bar -->
+    <div class="bg-crimson-700 text-white text-xs sm:text-sm py-2 px-4">
+        <div class="max-w-7xl mx-auto flex flex-wrap items-center justify-between gap-2">
+            <div class="flex items-center gap-2">
+                <span class="inline-flex h-2 w-2 rounded-full bg-white animate-ping"></span>
+                <span class="font-medium myanmar-text">မြန်မာနိုင်ငံကြက်ခြေနီအသင်း • သင်္ဃန်းကျွန်းမြို့နယ်ကြက်ခြေနီအသင်းခွဲ</span>
+            </div>
+            <div class="flex items-center gap-3 sm:gap-4">
+                <a href="tel:09426060273" class="inline-flex items-center gap-1.5 font-semibold hover:underline">
+                    <i data-lucide="phone-call" class="w-3.5 h-3.5"></i>
+                    <span>အရေးပေါ်ဆက်သွယ်ရန်: ၀၉၄၂၆၀၆၀၂၇၃</span>
+                </a>
+            </div>
+        </div>
+    </div>
+
+    <!-- Navigation Header (User View Only: No Donor Search) -->
+    <header class="sticky top-0 z-40 bg-white/95 backdrop-blur-md border-b border-slate-200 shadow-sm">
+        <div class="max-w-7xl mx-auto px-4 sm:px-6 lg:px-8">
+            <div class="flex justify-between items-center h-16 sm:h-20">
+                <!-- Brand Logo -->
+                <a href="#" class="flex items-center gap-3 group">
+                    <div class="w-10 h-10 sm:w-12 sm:h-12 rounded-xl bg-crimson-50 border border-crimson-100 flex items-center justify-center shadow-sm group-hover:scale-105 transition-transform">
+                        <svg viewBox="0 0 100 100" class="w-7 h-7 sm:w-8 sm:h-8">
+                            <rect x="38" y="15" width="24" height="70" rx="3" fill="#D32F2F"/>
+                            <rect x="15" y="38" width="70" height="24" rx="3" fill="#D32F2F"/>
                         </svg>
-                        <img id="header-logo-img" src="logo.png" alt="MRCS Logo" class="hidden w-full h-full object-cover" onload="showCustomLogo('header')" onerror="hideCustomLogo('header')">
                     </div>
-                    <div class="min-w-0">
-                        <div class="text-base sm:text-xl font-extrabold text-slate-900 leading-snug truncate" data-i18n="brand_title">
+                    <div>
+                        <h1 class="text-sm sm:text-base lg:text-lg font-bold text-slate-900 leading-tight">
                             သင်္ဃန်းကျွန်းမြို့နယ်ကြက်ခြေနီအသင်းခွဲ
-                        </div>
-                        <div class="text-xs sm:text-sm font-semibold text-slate-600 truncate" data-i18n="brand_subtitle">
-                            Thingangyun Township Red Cross Branch
-                        </div>
+                        </h1>
+                        <p class="text-[11px] sm:text-xs font-medium text-crimson-600 tracking-wide">
+                            စေတနာသွေးလှူရှင် အဖွဲ့ • THINGANGYUN RED CROSS
+                        </p>
                     </div>
                 </a>
 
-                <!-- Center-Right & Far-Right Controls -->
-                <div class="flex items-center gap-3 sm:gap-5 ml-auto">
-                    <!-- 24/7 Emergency Ambulance + Bold Number + Crimson Pill Button -->
-                    <div class="flex items-center gap-2.5 sm:gap-3.5">
-                        <div class="text-right leading-tight">
-                            <span class="block text-[11px] sm:text-xs font-bold text-slate-700" data-i18n="emergency_label">24/7 Emergency Ambulance</span>
-                            <a href="tel:+959426060273" class="block text-base sm:text-xl font-extrabold text-slate-900 hover:text-rcRed-600 tracking-wide transition">
-                                ၀၉၄၂၆၀၆၀၂၇၃
-                            </a>
-                        </div>
-                        <a href="tel:+959426060273" class="hidden sm:inline-flex items-center justify-center px-4 py-2.5 rounded-lg bg-rcRed-600 hover:bg-rcRed-700 text-white font-extrabold text-base tracking-wide shadow-xs transition">
-                            ၀၉၄၂၆၀၆၀၂၇၃
-                        </a>
-                    </div>
+                <!-- Desktop Navigation (Focused User Actions Only) -->
+                <nav class="hidden md:flex items-center gap-5 text-sm font-semibold text-slate-700">
+                    <a href="#emergency-admin-contact" class="hover:text-crimson-600 transition-colors">အရေးပေါ်သွေးတောင်းခံခြင်း</a>
+                    <a href="#eligibility" class="hover:text-crimson-600 transition-colors">စံသတ်မှတ်ချက် စစ်ဆေးရန်</a>
+                    <a href="#register-section" class="bg-crimson-600 hover:bg-crimson-700 text-white px-4 py-2.5 rounded-xl shadow-sm transition-all flex items-center gap-2">
+                        <i data-lucide="heart-handshake" class="w-4 h-4"></i>
+                        <span>စေတနာသွေးလှူရှင် စာရင်းသွင်းခြင်း</span>
+                    </a>
+                </nav>
 
-                    <!-- Far Right: Clean Language Switcher 'မြန်မာ | English' -->
-                    <div class="flex items-center text-xs sm:text-sm font-bold border-l border-slate-200 pl-3 sm:pl-4 select-none" role="group" aria-label="Language Switcher">
-                        <button type="button" id="btn-lang-my" onclick="setLanguage('my')" class="text-rcRed-600 font-extrabold hover:underline cursor-pointer">
-                            မြန်မာ
-                        </button>
-                        <span class="mx-1.5 text-slate-300">|</span>
-                        <button type="button" id="btn-lang-en" onclick="setLanguage('en')" class="text-slate-600 hover:text-slate-900 cursor-pointer">
-                            English
-                        </button>
-                    </div>
-
-                    <!-- Mobile Menu Toggle -->
-                    <button type="button" id="mobile-menu-btn" onclick="toggleMobileMenu()" class="lg:hidden p-2 rounded-lg text-slate-700 hover:bg-slate-100" aria-label="Toggle Navigation" aria-expanded="false">
-                        <svg id="icon-open" class="w-6 h-6" fill="none" stroke="currentColor" viewBox="0 0 24 24">
-                            <path stroke-linecap="round" stroke-linejoin="round" stroke-width="2" d="M4 6h16M4 12h16M4 18h16"/>
-                        </svg>
-                        <svg id="icon-close" class="w-6 h-6 hidden" fill="none" stroke="currentColor" viewBox="0 0 24 24">
-                            <path stroke-linecap="round" stroke-linejoin="round" stroke-width="2" d="M6 18L18 6M6 6l12 12"/>
-                        </svg>
-                    </button>
+                <!-- Mobile Action Button -->
+                <div class="flex md:hidden items-center gap-2">
+                    <a href="#emergency-admin-contact" class="bg-crimson-600 text-white text-xs font-bold px-3 py-2 rounded-lg shadow-sm flex items-center gap-1">
+                        <i data-lucide="siren" class="w-3.5 h-3.5"></i>
+                        <span>အရေးပေါ်သွေးတောင်းခံခြင်း</span>
+                    </a>
                 </div>
             </div>
-        </div>
-
-        <!-- 2. FULL-WIDTH SOLID CRIMSON RED NAVIGATION BAR (#C8102E) -->
-        <nav class="bg-rcRed-600 text-white hidden lg:block" aria-label="Primary Navigation">
-            <div class="max-w-7xl mx-auto px-4 sm:px-6 lg:px-8">
-                <ul class="flex items-center justify-center gap-8 xl:gap-12 text-sm font-bold">
-                    <li>
-                        <a href="#home" onclick="setActiveNav(this)" class="nav-link inline-block py-3 border-b-2 border-white text-white transition" data-i18n="nav_home">
-                            ပင်မစာမျက်နှာ
-                        </a>
-                    </li>
-                    <li>
-                        <a href="#about" onclick="setActiveNav(this)" class="nav-link inline-block py-3 border-b-2 border-transparent hover:border-white/75 text-white/95 hover:text-white transition" data-i18n="nav_about">
-                            ကျွန်ုပ်တို့အကြောင်း
-                        </a>
-                    </li>
-                    <li>
-                        <a href="#programs" onclick="setActiveNav(this)" class="nav-link inline-block py-3 border-b-2 border-transparent hover:border-white/75 text-white/95 hover:text-white transition" data-i18n="nav_programs">
-                            လုပ်ငန်းစဉ်များ
-                        </a>
-                    </li>
-                    <li>
-                        <a href="#news" onclick="setActiveNav(this)" class="nav-link inline-block py-3 border-b-2 border-transparent hover:border-white/75 text-white/95 hover:text-white transition" data-i18n="nav_news">
-                            သတင်းများ
-                        </a>
-                    </li>
-                    <li>
-                        <a href="#join" onclick="setActiveNav(this)" class="nav-link inline-block py-3 border-b-2 border-transparent hover:border-white/75 text-white/95 hover:text-white transition" data-i18n="nav_join">
-                            ပူးပေါင်းပါဝင်ရန်
-                        </a>
-                    </li>
-                    <li>
-                        <a href="#contact" onclick="setActiveNav(this)" class="nav-link inline-block py-3 border-b-2 border-transparent hover:border-white/75 text-white/95 hover:text-white transition" data-i18n="nav_contact">
-                            ဆက်သွယ်ရန်
-                        </a>
-                    </li>
-                </ul>
-            </div>
-        </nav>
-
-        <!-- Mobile Dropdown Navigation -->
-        <div id="mobile-menu" class="hidden lg:hidden bg-rcRed-600 text-white px-4 py-3 space-y-1 border-t border-rcRed-700">
-            <a href="#home" onclick="closeMobileMenu()" class="block px-3 py-2 rounded-lg font-bold hover:bg-rcRed-700" data-i18n="nav_home">ပင်မစာမျက်နှာ</a>
-            <a href="#about" onclick="closeMobileMenu()" class="block px-3 py-2 rounded-lg font-bold hover:bg-rcRed-700" data-i18n="nav_about">ကျွန်ုပ်တို့အကြောင်း</a>
-            <a href="#programs" onclick="closeMobileMenu()" class="block px-3 py-2 rounded-lg font-bold hover:bg-rcRed-700" data-i18n="nav_programs">လုပ်ငန်းစဉ်များ</a>
-            <a href="#news" onclick="closeMobileMenu()" class="block px-3 py-2 rounded-lg font-bold hover:bg-rcRed-700" data-i18n="nav_news">သတင်းများ</a>
-            <a href="#join" onclick="closeMobileMenu()" class="block px-3 py-2 rounded-lg font-bold hover:bg-rcRed-700" data-i18n="nav_join">ပူးပေါင်းပါဝင်ရန်</a>
-            <a href="#contact" onclick="closeMobileMenu()" class="block px-3 py-2 rounded-lg font-bold hover:bg-rcRed-700" data-i18n="nav_contact">ဆက်သွယ်ရန်</a>
         </div>
     </header>
 
-    <!-- 3. HERO SECTION (Split Light-Gray Left + Field First-Aid Training Scene Right + Overlapping Floating White Stats Card) -->
-    <section id="home" class="relative bg-slate-50 pb-16 sm:pb-20">
-        <div class="relative overflow-hidden">
-            <!-- Right Side Field First-Aid Training Scene Illustration with Subtle Fade Transition -->
-            <div class="lg:absolute lg:inset-y-0 lg:right-0 lg:w-1/2 pointer-events-none select-none overflow-hidden">
-                <div class="relative h-64 sm:h-80 lg:h-full w-full bg-gradient-to-br from-emerald-50 via-slate-100 to-rose-50">
-                    <!-- Custom Vector Field First-Aid Training Scene (Red Cross Volunteers in White/Red Vests) -->
-                    <svg class="w-full h-full object-cover" viewBox="0 0 800 500" preserveAspectRatio="xMidYMid slice" xmlns="http://www.w3.org/2000/svg" role="img" aria-label="Red Cross Volunteers First Aid Training Scene">
-                        <defs>
-                            <linearGradient id="skyGrad" x1="0" y1="0" x2="0" y2="1">
-                                <stop offset="0%" stop-color="#e2e8f0"/>
-                                <stop offset="100%" stop-color="#f1f5f9"/>
-                            </linearGradient>
-                            <linearGradient id="groundGrad" x1="0" y1="0" x2="0" y2="1">
-                                <stop offset="0%" stop-color="#cbd5e1"/>
-                                <stop offset="100%" stop-color="#94a3b8"/>
-                            </linearGradient>
-                        </defs>
-                        <!-- Soft Outdoor Training Backdrop -->
-                        <rect width="800" height="340" fill="url(#skyGrad)"/>
-                        <rect y="330" width="800" height="170" fill="url(#groundGrad)" opacity="0.45"/>
-                        <!-- Soft Foliage Silhouettes -->
-                        <circle cx="520" cy="95" r="95" fill="#bbf7d0" opacity="0.55"/>
-                        <circle cx="660" cy="80" r="110" fill="#86efac" opacity="0.45"/>
-                        <circle cx="760" cy="130" r="85" fill="#bbf7d0" opacity="0.5"/>
+    <!-- Hero & Campaign Banner Section -->
+    <section class="relative overflow-hidden bg-white border-b border-slate-200">
+        <div class="absolute inset-0 bg-[radial-gradient(#fee2e2_1px,transparent_1px)] [background-size:20px_20px] opacity-60"></div>
+        <div class="relative max-w-7xl mx-auto px-4 sm:px-6 lg:px-8 pt-6 sm:pt-8 pb-12 sm:pb-16 lg:pb-20 space-y-8 sm:space-y-10">
 
-                        <!-- Standing Background Volunteers in Red Vests -->
-                        <g transform="translate(465, 95)">
-                            <circle cx="30" cy="24" r="16" fill="#d97706" opacity="0.35"/>
-                            <rect x="10" y="44" width="40" height="68" rx="10" fill="#C8102E"/>
-                            <rect x="26" y="54" width="8" height="22" fill="#ffffff"/>
-                            <rect x="19" y="61" width="22" height="8" fill="#ffffff"/>
-                            <rect x="13" y="112" width="34" height="90" rx="6" fill="#991b1b"/>
-                        </g>
-                        <g transform="translate(555, 88)">
-                            <circle cx="30" cy="24" r="16" fill="#b45309" opacity="0.35"/>
-                            <rect x="10" y="44" width="40" height="72" rx="10" fill="#C8102E"/>
-                            <rect x="26" y="55" width="8" height="22" fill="#ffffff"/>
-                            <rect x="19" y="62" width="22" height="8" fill="#ffffff"/>
-                            <rect x="13" y="116" width="34" height="95" rx="6" fill="#7f1d1d"/>
-                        </g>
-                        <g transform="translate(675, 92)">
-                            <circle cx="32" cy="24" r="17" fill="#d97706" opacity="0.35"/>
-                            <rect x="10" y="44" width="44" height="74" rx="10" fill="#C8102E"/>
-                            <rect x="28" y="55" width="8" height="22" fill="#ffffff"/>
-                            <rect x="21" y="62" width="22" height="8" fill="#ffffff"/>
-                            <rect x="14" y="118" width="36" height="96" rx="6" fill="#991b1b"/>
-                        </g>
-
-                        <!-- First Aid Training Mat & Kit Box -->
-                        <rect x="330" y="345" width="330" height="42" rx="14" fill="#e2e8f0" stroke="#cbd5e1" stroke-width="2"/>
-                        <rect x="295" y="295" width="66" height="48" rx="8" fill="#ffffff" stroke="#cbd5e1" stroke-width="2"/>
-                        <rect x="323" y="307" width="10" height="24" rx="1" fill="#C8102E"/>
-                        <rect x="316" y="314" width="24" height="10" rx="1" fill="#C8102E"/>
-
-                        <!-- Kneeling First Aid Volunteers Demonstrating CPR / Bandaging -->
-                        <!-- Left Kneeling Volunteer -->
-                        <g transform="translate(365, 195)">
-                            <circle cx="42" cy="26" r="18" fill="#cbd5e1"/>
-                            <path d="M24 22 C24 10, 60 10, 60 22" fill="#1e293b"/>
-                            <rect x="18" y="48" width="48" height="66" rx="12" fill="#ffffff" stroke="#cbd5e1" stroke-width="2"/>
-                            <rect x="24" y="52" width="36" height="58" rx="6" fill="#C8102E"/>
-                            <rect x="39" y="64" width="6" height="18" fill="#ffffff"/>
-                            <rect x="33" y="70" width="18" height="6" fill="#ffffff"/>
-                            <path d="M56 76 L92 108" stroke="#ffffff" stroke-width="12" stroke-linecap="round"/>
-                            <rect x="18" y="114" width="54" height="36" rx="10" fill="#991b1b"/>
-                        </g>
-
-                        <!-- Center Kneeling Volunteer in Red Cap -->
-                        <g transform="translate(465, 190)">
-                            <circle cx="38" cy="28" r="17" fill="#cbd5e1"/>
-                            <path d="M21 24 C21 12, 55 12, 55 24 L64 26 L21 26 Z" fill="#C8102E"/>
-                            <rect x="16" y="48" width="44" height="64" rx="12" fill="#C8102E"/>
-                            <rect x="35" y="60" width="6" height="18" fill="#ffffff"/>
-                            <rect x="29" y="66" width="18" height="6" fill="#ffffff"/>
-                            <path d="M32 76 L26 114" stroke="#ffffff" stroke-width="11" stroke-linecap="round"/>
-                        </g>
-
-                        <!-- Right Kneeling Volunteer -->
-                        <g transform="translate(575, 198)">
-                            <circle cx="38" cy="26" r="18" fill="#cbd5e1"/>
-                            <path d="M20 22 C20 10, 56 10, 56 22" fill="#1e293b"/>
-                            <rect x="14" y="48" width="48" height="66" rx="12" fill="#ffffff" stroke="#cbd5e1" stroke-width="2"/>
-                            <rect x="20" y="52" width="36" height="58" rx="6" fill="#C8102E"/>
-                            <rect x="35" y="64" width="6" height="18" fill="#ffffff"/>
-                            <rect x="29" y="70" width="18" height="6" fill="#ffffff"/>
-                            <path d="M20 76 L-18 110" stroke="#ffffff" stroke-width="12" stroke-linecap="round"/>
-                            <rect x="10" y="114" width="56" height="36" rx="10" fill="#991b1b"/>
-                        </g>
-                    </svg>
-                    <!-- Smooth Left-to-Right Fade Overlay -->
-                    <div class="hidden lg:block absolute inset-0 hero-right-fade"></div>
-                </div>
-            </div>
-
-            <!-- Left Hero Text & Action Buttons Container -->
-            <div class="relative max-w-7xl mx-auto px-4 sm:px-6 lg:px-8 pt-10 pb-24 sm:pt-14 sm:pb-28 lg:py-20">
-                <div class="lg:w-7/12 space-y-5">
-                    <h1 class="text-2xl sm:text-4xl lg:text-[2.5rem] font-extrabold text-slate-900 leading-snug myanmar-prose" data-i18n="hero_headline">
-                        လူသားချင်းစာနာမှု စိတ်ဓာတ်ဖြင့် ရပ်ရွာအကျိုး သယ်ပိုးဆောင်ရွက်လျက်ရှိသည်
-                    </h1>
-
-                    <p class="text-base sm:text-xl font-bold text-slate-800" data-i18n="hero_subheadline">
-                        (Serving Our Community Through the Power of Humanity)
-                    </p>
-
-                    <div class="flex flex-wrap items-center gap-3.5 pt-2">
-                        <a href="#join" onclick="switchTab('volunteer')" class="inline-flex items-center justify-center px-6 py-3 rounded-lg bg-rcRed-600 hover:bg-rcRed-700 text-white font-bold text-sm sm:text-base shadow-sm transition" data-i18n="hero_btn_volunteer">
-                            စေတနာ့ဝန်ထမ်းအဖြစ် ပါဝင်ရန်
-                        </a>
-                        <a href="#programs" class="inline-flex items-center justify-center px-6 py-3 rounded-lg bg-white hover:bg-rcRed-50 text-rcRed-600 border-2 border-rcRed-600 font-bold text-sm sm:text-base transition" data-i18n="hero_btn_programs">
-                            လုပ်ငန်းစဉ်များ ကြည့်ရှုရန်
-                        </a>
+            <!-- Featured Campaign Banner Card -->
+            <div class="w-full rounded-2xl sm:rounded-3xl overflow-hidden bg-white border border-crimson-100 shadow-xl shadow-crimson-900/10">
+                <img id="hero-campaign-banner"
+                     src="Gemini_Generated_Image_uy3fzsuy3fzsuy3f.jpeg"
+                     alt="“သွေးလှူခြင်းဖြင့် အသက်ကယ်မည်” - သင်္ဃန်းကျွန်းမြို့နယ်ကြက်ခြေနီအသင်းခွဲ"
+                     onerror="handleBannerImageError(this)"
+                     class="w-full h-auto max-h-[540px] object-contain sm:object-cover mx-auto block bg-[#fce8ec]">
+                <!-- Fallback Banner if image file cannot load -->
+                <div id="hero-banner-fallback" class="hidden bg-gradient-to-br from-[#fff0f3] via-[#ffe4e9] to-[#ffd6de] border-t border-crimson-100 p-6 sm:p-10 text-center space-y-4">
+                    <p class="text-sm sm:text-lg font-bold text-slate-800">“ သွေးလှူခြင်းဖြင့် အသက်ကယ်မည် ”</p>
+                    <h2 class="text-2xl sm:text-4xl lg:text-5xl font-extrabold text-crimson-800 tracking-wide myanmar-text">
+                        သင်္ဃန်းကျွန်းမြို့နယ်ကြက်ခြေနီအသင်းခွဲ
+                    </h2>
+                    <div class="inline-block px-5 py-1.5 rounded-full border border-crimson-400 bg-white/80 text-xs sm:text-sm font-bold text-crimson-700">
+                        “သွေးတစ်အိတ်၏တန်ဖိုးသည် အသက်တစ်ချောင်း၏တန်ဖိုးနှင့် ညီမျှသည်”
+                    </div>
+                    <p class="text-xs sm:text-base font-bold text-crimson-700">♥ စေတနာဖြင့် သွေးလှူ၍ လူ့အသက်များကိုကယ်တင်ကြပါစို့ ♥</p>
+                    <div class="pt-2">
+                        <button type="button" onclick="openAdminModal('SETTINGS')" class="inline-flex items-center gap-1.5 px-3.5 py-1.5 rounded-xl bg-white/90 hover:bg-white text-crimson-700 border border-crimson-200 text-xs font-semibold shadow-sm">
+                            <i data-lucide="image" class="w-3.5 h-3.5"></i>
+                            <span>Banner ပုံ ဖိုင်ရွေးချယ်တင်ရန်</span>
+                        </button>
                     </div>
                 </div>
             </div>
-        </div>
 
-        <!-- OVERLAPPING FLOATING WHITE STATS CARD (Centered across bottom of Hero Section) -->
-        <div class="relative z-10 max-w-5xl mx-auto px-4 sm:px-6 lg:px-8 -mt-14 sm:-mt-16">
-            <div class="bg-white rounded-2xl shadow-xl border border-slate-100 px-4 py-6 sm:px-8 sm:py-7">
-                <div class="grid grid-cols-2 md:grid-cols-4 gap-6 md:gap-4 md:divide-x md:divide-slate-200 text-center">
-                    <div class="px-2">
-                        <div class="text-2xl sm:text-3xl font-extrabold text-rcRed-600" data-i18n="stat_1_num">၅၀၀+</div>
-                        <div class="text-xs sm:text-sm font-bold text-slate-800 mt-1" data-i18n="stat_1_lbl">အရေးပေါ် လူနာကူညီပို့ဆောင်မှုများ</div>
-                    </div>
-                    <div class="px-2">
-                        <div class="text-2xl sm:text-3xl font-extrabold text-rcRed-600" data-i18n="stat_2_num">၁,၂၀၀+</div>
-                        <div class="text-xs sm:text-sm font-bold text-slate-800 mt-1" data-i18n="stat_2_lbl">ရှေးဦးသူနာပြုစုခြင်း သင်တန်းဆင်းများ</div>
-                    </div>
-                    <div class="px-2">
-                        <div class="text-2xl sm:text-3xl font-extrabold text-rcRed-600" data-i18n="stat_3_num">၁၅၀+</div>
-                        <div class="text-xs sm:text-sm font-bold text-slate-800 mt-1" data-i18n="stat_3_lbl">တက်ကြွစေတနာ့ဝန်ထမ်း တပ်ဖွဲ့ဝင်များ</div>
-                    </div>
-                    <div class="px-2">
-                        <div class="text-2xl sm:text-3xl font-extrabold text-rcRed-600" data-i18n="stat_4_num">၂၄/၇</div>
-                        <div class="text-xs sm:text-sm font-bold text-slate-800 mt-1" data-i18n="stat_4_lbl">အရေးပေါ် တုံ့ပြန်ဆောင်ရွက်မှု</div>
-                    </div>
+            <!-- Main Hero Copy & ONLY Two Main Action Buttons -->
+            <div class="max-w-4xl mx-auto text-center space-y-6">
+                <div class="inline-flex items-center gap-2 px-4 py-1.5 rounded-full bg-crimson-50 border border-crimson-200 text-crimson-700 text-xs sm:text-sm font-semibold">
+                    <i data-lucide="droplet" class="w-4 h-4 fill-crimson-600"></i>
+                    <span>“သင်၏သွေးတစ်စက်သည် အသက်တစ်ချောင်းကို ကယ်တင်နိုင်သည်”</span>
+                </div>
+
+                <h2 class="text-2xl sm:text-4xl lg:text-[42px] font-extrabold text-slate-900 leading-[1.35] myanmar-text">
+                    သင်္ဃန်းကျွန်းမြို့နယ်ကြက်ခြေနီအသင်းခွဲ <span class="text-crimson-600">စေတနာသွေးလှူရှင်</span> ဝန်ဆောင်မှု
+                </h2>
+
+                <p class="text-slate-600 text-sm sm:text-base lg:text-lg myanmar-text max-w-2xl mx-auto">
+                    စေတနာသွေးလှူရှင်အဖြစ် စာရင်းပေးသွင်းနိုင်သကဲ့သို့ အရေးပေါ်သွေးလိုအပ်ချက်များကိုလည်း သင်္ဃန်းကျွန်းမြို့နယ်ကြက်ခြေနီအသင်းခွဲ <strong>Admin အဖွဲ့</strong> ထံသို့ တိုက်ရိုက်ဆက်သွယ် တောင်းခံနိုင်ပါသည်။
+                </p>
+
+                <!-- ONLY Two Main Action Buttons in User View -->
+                <div class="flex flex-col sm:flex-row items-center justify-center gap-4 pt-2">
+                    <a href="#register-section" class="w-full sm:w-auto inline-flex items-center justify-center gap-2.5 bg-crimson-600 hover:bg-crimson-700 text-white font-bold px-7 py-4 rounded-2xl shadow-lg shadow-crimson-600/20 transition-all text-sm sm:text-base">
+                        <i data-lucide="user-plus" class="w-5 h-5"></i>
+                        <span>စေတနာသွေးလှူရှင် စာရင်းသွင်းခြင်း</span>
+                    </a>
+                    <a href="#emergency-admin-contact" class="w-full sm:w-auto inline-flex items-center justify-center gap-2.5 bg-white hover:bg-crimson-50 text-crimson-700 border-2 border-crimson-600 font-bold px-7 py-4 rounded-2xl transition-all text-sm sm:text-base">
+                        <i data-lucide="siren" class="w-5 h-5"></i>
+                        <span>အရေးပေါ်သွေးတောင်းခံခြင်း</span>
+                    </a>
                 </div>
             </div>
         </div>
     </section>
 
-    <!-- 4. SEVEN FUNDAMENTAL PRINCIPLES SECTION ('ကြက်ခြေနီအခြေခံမူ (၇) ချက်') -->
-    <section id="about" class="py-12 sm:py-16 bg-white border-b border-slate-100">
-        <div class="max-w-6xl mx-auto px-4 sm:px-6 lg:px-8 text-center">
-            <h2 class="text-2xl sm:text-3xl font-extrabold text-slate-900 mb-8" data-i18n="principles_heading">
-                ကြက်ခြေနီအခြေခံမူ (၇) ချက်
-            </h2>
+    <!-- Emergency Blood Request Section (Direct to Admin Team Only - No Donor Directory or Donor Contacts) -->
+    <section id="emergency-admin-contact" class="py-10 sm:py-14 px-4 sm:px-6 lg:px-8 max-w-7xl mx-auto">
+        <div class="grid grid-cols-1 lg:grid-cols-12 gap-8 items-start">
 
-            <!-- Horizontal Row of 7 Circular Crimson-Outlined Icons -->
-            <div id="principles-row" class="grid grid-cols-2 sm:grid-cols-4 lg:grid-cols-7 gap-5 sm:gap-4 justify-items-center mb-8" role="tablist" aria-label="Seven Fundamental Principles"></div>
-
-            <!-- Interactive Bilingual Explanation Panel -->
-            <div class="max-w-3xl mx-auto rounded-2xl bg-slate-50 border border-slate-200/90 p-5 sm:p-7 text-left shadow-xs">
-                <div class="flex items-start gap-3.5">
-                    <span id="prin-badge" class="w-9 h-9 rounded-full bg-rcRed-600 text-white font-extrabold text-sm flex items-center justify-center shrink-0 mt-0.5">1</span>
+            <!-- Left: Direct Contact with Thingangyun Red Cross Admin Team (5 cols) -->
+            <div class="lg:col-span-5 bg-white rounded-3xl border-2 border-crimson-200 urgent-pulse shadow-sm p-6 sm:p-8 space-y-5">
+                <div class="flex items-center gap-3">
+                    <div class="w-11 h-11 rounded-2xl bg-crimson-100 text-crimson-700 flex items-center justify-center shrink-0">
+                        <i data-lucide="shield-alert" class="w-6 h-6"></i>
+                    </div>
                     <div>
-                        <h3 id="prin-title" class="text-lg sm:text-xl font-extrabold text-slate-900"></h3>
-                        <p id="prin-desc" class="text-sm sm:text-base text-slate-700 mt-1.5 myanmar-prose"></p>
+                        <span class="text-[11px] font-bold uppercase tracking-wider text-crimson-600">ADMIN TEAM DIRECT DESK</span>
+                        <h3 class="text-lg sm:text-xl font-bold text-slate-900">Admin ဆီ တိုက်ရိုက်ဆက်သွယ် တောင်းခံရန်</h3>
                     </div>
                 </div>
-            </div>
-        </div>
-    </section>
 
-    <!-- 5A. CORE PROGRAMS SECTION ('လုပ်ငန်းစဉ်များ') -->
-    <section id="programs" class="py-16 sm:py-20 bg-slate-50 border-b border-slate-200/80">
-        <div class="max-w-7xl mx-auto px-4 sm:px-6 lg:px-8">
-            <div class="text-center max-w-2xl mx-auto mb-12">
-                <span class="text-xs font-extrabold uppercase tracking-wider text-rcRed-600" data-i18n="prog_kicker">Our Work</span>
-                <h2 class="text-2xl sm:text-3xl font-extrabold text-slate-900 mt-1" data-i18n="prog_title">
-                    အဓိက လုပ်ငန်းစဉ်များ
-                </h2>
-                <p class="text-sm sm:text-base text-slate-600 mt-2 myanmar-prose" data-i18n="prog_subtitle">
-                    သင်္ဃန်းကျွန်းမြို့နယ်အတွင်း လူသားချင်းစာနာထောက်ထားမှုနှင့် အရေးပေါ် ကယ်ဆယ်ရေး ဝန်ဆောင်မှုများ
+                <p class="text-xs sm:text-sm text-slate-600 myanmar-text">
+                    သွေးလှူရှင် ကိုယ်ရေးအချက်အလက်များကို သာမန်အသုံးပြုသူများထံ တိုက်ရိုက်မဖော်ပြဘဲ <strong>သင်္ဃန်းကျွန်းမြို့နယ်ကြက်ခြေနီအသင်းခွဲ Admin အဖွဲ့</strong> မှ စနစ်တကျ ချိတ်ဆက်ဆောင်ရွက်ပေးပါသည်။ အရေးပေါ်သွေးလိုအပ်ပါက Admin ထံသို့ တိုက်ရိုက်ဆက်သွယ် တောင်းခံပါ။
                 </p>
-            </div>
 
-            <div class="grid sm:grid-cols-2 lg:grid-cols-4 gap-6">
-                <!-- Program 1 -->
-                <div class="bg-white rounded-2xl border border-slate-200/90 p-6 shadow-xs hover:shadow-md transition">
-                    <div class="w-12 h-12 rounded-xl bg-rcRed-50 text-rcRed-600 flex items-center justify-center mb-4">
-                        <svg class="w-7 h-7" fill="none" stroke="currentColor" viewBox="0 0 24 24" aria-hidden="true">
-                            <path stroke-linecap="round" stroke-linejoin="round" stroke-width="2" d="M12 6v12m6-6H6"/>
-                        </svg>
-                    </div>
-                    <h3 class="text-lg font-bold text-slate-900" data-i18n="p1_title">ရှေးဦးသူနာပြုစုခြင်းနှင့် EMS</h3>
-                    <p class="text-sm text-slate-600 mt-2 myanmar-prose" data-i18n="p1_desc">
-                        ၂၄ နာရီ အရေးပေါ် လူနာတင်ယာဉ် ဝန်ဆောင်မှုနှင့် မြေပြင် ရှေးဦးသူနာပြုစုပေးခြင်း။
-                    </p>
+                <!-- Direct Admin Phone Card -->
+                <div class="p-4 rounded-2xl bg-crimson-50 border border-crimson-200 space-y-2">
+                    <p class="text-xs font-bold text-crimson-800">Admin အရေးပေါ် ဆက်သွယ်ရန် ဖုန်းနံပါတ်</p>
+                    <a href="tel:09426060273" class="inline-flex items-center gap-2.5 text-xl sm:text-2xl font-extrabold text-crimson-700 hover:text-crimson-800">
+                        <i data-lucide="phone-call" class="w-6 h-6"></i>
+                        <span>၀၉၄၂၆၀၆၀၂၇၃</span>
+                    </a>
+                    <p class="text-[11px] text-crimson-700/85">သင်္ဃန်းကျွန်းမြို့နယ်ကြက်ခြေနီအသင်းခွဲ တာဝန်ကျ Admin အဖွဲ့</p>
                 </div>
 
-                <!-- Program 2 -->
-                <div class="bg-white rounded-2xl border border-slate-200/90 p-6 shadow-xs hover:shadow-md transition">
-                    <div class="w-12 h-12 rounded-xl bg-rcRed-50 text-rcRed-600 flex items-center justify-center mb-4">
-                        <svg class="w-7 h-7" fill="none" stroke="currentColor" viewBox="0 0 24 24" aria-hidden="true">
-                            <path stroke-linecap="round" stroke-linejoin="round" stroke-width="2" d="M12 6.253v13m0-13C10.832 5.477 9.246 5 7.5 5S4.168 5.477 3 6.253v13C4.168 18.477 5.754 18 7.5 18s3.332.477 4.5 1.253m0-13C13.168 5.477 14.754 5 16.5 5c1.747 0 3.332.477 4.5 1.253v13C19.832 18.477 18.247 18 16.5 18c-1.746 0-3.332.477-4.5 1.253"/>
-                        </svg>
-                    </div>
-                    <h3 class="text-lg font-bold text-slate-900" data-i18n="p2_title">BFA ရှေးဦးသူနာပြု သင်တန်း</h3>
-                    <p class="text-sm text-slate-600 mt-2 myanmar-prose" data-i18n="p2_desc">
-                        ရပ်ရွာပြည်သူများ၊ ကျောင်းသားလူငယ်များနှင့် လုပ်ငန်းခွင်များအတွက် အခြေခံ ရှေးဦးသူနာပြုစုခြင်း သင်တန်းများ ပို့ချခြင်း။
-                    </p>
-                </div>
-
-                <!-- Program 3 -->
-                <div class="bg-white rounded-2xl border border-slate-200/90 p-6 shadow-xs hover:shadow-md transition">
-                    <div class="w-12 h-12 rounded-xl bg-rcRed-50 text-rcRed-600 flex items-center justify-center mb-4">
-                        <svg class="w-7 h-7" fill="none" stroke="currentColor" viewBox="0 0 24 24" aria-hidden="true">
-                            <path stroke-linecap="round" stroke-linejoin="round" stroke-width="2" d="M9 12l2 2 4-4m5.618-4.016A11.955 11.955 0 0112 2.944a11.955 11.955 0 01-8.618 3.04A12.02 12.02 0 003 9c0 5.591 3.824 10.29 9 11.622 5.176-1.332 9-6.03 9-11.622 0-1.042-.133-2.052-.382-3.016z"/>
-                        </svg>
-                    </div>
-                    <h3 class="text-lg font-bold text-slate-900" data-i18n="p3_title">ဘေးအန္တရာယ် ကြိုတင်ပြင်ဆင်ရေး</h3>
-                    <p class="text-sm text-slate-600 mt-2 myanmar-prose" data-i18n="p3_desc">
-                        သဘာဝဘေးအန္တရာယ် ကြိုတင်ကာကွယ်ရေး၊ အရေးပေါ် တုံ့ပြန်ကယ်ဆယ်ရေးနှင့် ကယ်ဆယ်ရေးပစ္စည်း ဖြန့်ဝေခြင်း။
-                    </p>
-                </div>
-
-                <!-- Program 4 -->
-                <div class="bg-white rounded-2xl border border-slate-200/90 p-6 shadow-xs hover:shadow-md transition">
-                    <div class="w-12 h-12 rounded-xl bg-rcRed-50 text-rcRed-600 flex items-center justify-center mb-4">
-                        <svg class="w-7 h-7" fill="none" stroke="currentColor" viewBox="0 0 24 24" aria-hidden="true">
-                            <path stroke-linecap="round" stroke-linejoin="round" stroke-width="2" d="M4.318 6.318a4.5 4.5 0 000 6.364L12 20.364l7.682-7.682a4.5 4.5 0 00-6.364-6.364L12 7.636l-1.318-1.318a4.5 4.5 0 00-6.364 0z"/>
-                        </svg>
-                    </div>
-                    <h3 class="text-lg font-bold text-slate-900" data-i18n="p4_title">လူထုကျန်းမာရေးနှင့် သွေးလှူပွဲ</h3>
-                    <p class="text-sm text-slate-600 mt-2 myanmar-prose" data-i18n="p4_desc">
-                        ရပ်ရွာကျန်းမာရေး အသိပညာပေးခြင်း၊ သန့်ရှင်းရေး လှုပ်ရှားမှုများနှင့် စုပေါင်းသွေးလှူဒါန်းပွဲများ စီစဉ်ခြင်း။
-                    </p>
-                </div>
-            </div>
-        </div>
-    </section>
-
-    <!-- 5B. LATEST NEWS & FIELD UPDATES ('သတင်းများ') -->
-    <section id="news" class="py-16 sm:py-20 bg-white border-b border-slate-200/80">
-        <div class="max-w-7xl mx-auto px-4 sm:px-6 lg:px-8">
-            <div class="text-center max-w-2xl mx-auto mb-12">
-                <span class="text-xs font-extrabold uppercase tracking-wider text-rcRed-600" data-i18n="news_kicker">News & Updates</span>
-                <h2 class="text-2xl sm:text-3xl font-extrabold text-slate-900 mt-1" data-i18n="news_title">
-                    နောက်ဆုံးရ သတင်းနှင့် မြေပြင်မှတ်တမ်းများ
-                </h2>
-            </div>
-
-            <div id="news-grid" class="grid md:grid-cols-3 gap-6"></div>
-        </div>
-    </section>
-
-    <!-- 5C. VOLUNTEER & BFA TRAINING REGISTRATION FORM ('ပူးပေါင်းပါဝင်ရန်') -->
-    <section id="join" class="py-16 sm:py-20 bg-slate-50">
-        <div class="max-w-3xl mx-auto px-4 sm:px-6 lg:px-8">
-            <div class="text-center mb-10">
-                <span class="text-xs font-extrabold uppercase tracking-wider text-rcRed-600" data-i18n="join_kicker">Get Involved</span>
-                <h2 class="text-2xl sm:text-3xl font-extrabold text-slate-900 mt-1" data-i18n="join_title">
-                    စေတနာ့ဝန်ထမ်းနှင့် BFA သင်တန်း လျှောက်လွှာ
-                </h2>
-                <p class="text-sm sm:text-base text-slate-600 mt-2 myanmar-prose" data-i18n="join_subtitle">
-                    သင်္ဃန်းကျွန်းမြို့နယ်ကြက်ခြေနီအသင်းခွဲတွင် စေတနာ့ဝန်ထမ်းအဖြစ် ပါဝင်ရန် သို့မဟုတ် BFA သင်တန်းတက်ရောက်ရန် လျှောက်ထားနိုင်ပါသည်။
-                </p>
-            </div>
-
-            <div class="bg-white rounded-2xl border border-slate-200 p-6 sm:p-8 shadow-sm">
-                <!-- Mode Tabs -->
-                <div class="grid grid-cols-2 gap-2 p-1.5 rounded-xl bg-slate-100 mb-6" role="tablist">
-                    <button type="button" id="tab-volunteer" onclick="switchTab('volunteer')" class="py-2.5 px-3 rounded-lg text-xs sm:text-sm font-bold bg-rcRed-600 text-white shadow-xs transition cursor-pointer" data-i18n="tab_vol">
-                        စေတနာ့ဝန်ထမ်း လျှောက်လွှာ
-                    </button>
-                    <button type="button" id="tab-training" onclick="switchTab('training')" class="py-2.5 px-3 rounded-lg text-xs sm:text-sm font-bold text-slate-700 hover:text-slate-900 transition cursor-pointer" data-i18n="tab_trn">
-                        BFA သင်တန်း လျှောက်လွှာ
+                <!-- Action Triggers to Admin -->
+                <div class="space-y-2.5 pt-1">
+                    <a href="tel:09426060273" class="w-full inline-flex items-center justify-center gap-2 bg-crimson-600 hover:bg-crimson-700 text-white font-bold py-3 px-4 rounded-xl shadow-sm transition-colors text-xs sm:text-sm">
+                        <i data-lucide="phone" class="w-4 h-4"></i>
+                        <span>Admin ဖုန်း (၀၉၄၂၆၀၆၀၂၇၃) သို့ တိုက်ရိုက်ခေါ်ဆိုရန်</span>
+                    </a>
+                    <button type="button" onclick="triggerDirectAdminTelegramAlert()" class="w-full inline-flex items-center justify-center gap-2 bg-sky-600 hover:bg-sky-700 text-white font-bold py-3 px-4 rounded-xl shadow-sm transition-colors text-xs sm:text-sm">
+                        <i data-lucide="send" class="w-4 h-4"></i>
+                        <span>Admin Telegram အဖွဲ့သို့ အရေးပေါ် အသိပေးပို့ရန်</span>
                     </button>
                 </div>
 
-                <!-- Validation Error Alert -->
-                <div id="form-error" class="hidden mb-5 p-3.5 rounded-xl bg-red-50 border border-red-200 text-red-700 text-sm font-semibold" role="alert"></div>
+                <div id="user-tg-status-note" class="hidden p-3 rounded-xl text-xs font-medium myanmar-text"></div>
+            </div>
 
-                <!-- Registration Form -->
-                <form id="join-form" onsubmit="handleJoinSubmit(event)" novalidate class="space-y-4">
-                    <input type="hidden" id="join-mode" value="volunteer">
+            <!-- Right: Emergency Blood Request Form to Admin (7 cols) -->
+            <div class="lg:col-span-7 bg-white rounded-3xl border border-slate-200 shadow-sm p-6 sm:p-8">
+                <div class="flex items-center gap-3 pb-4 border-b border-slate-100">
+                    <div class="w-11 h-11 rounded-2xl bg-crimson-600 text-white flex items-center justify-center shadow-md shadow-crimson-600/20">
+                        <i data-lucide="siren" class="w-6 h-6"></i>
+                    </div>
+                    <div>
+                        <h3 class="text-lg sm:text-2xl font-bold text-slate-900">အရေးပေါ်သွေးတောင်းခံခြင်း ပုံစံ</h3>
+                        <p class="text-xs sm:text-sm text-slate-500">တောင်းခံချက်ကို သင်္ဃန်းကျွန်းမြို့နယ်ကြက်ခြေနီအသင်းခွဲ Admin အဖွဲ့ထံ တိုက်ရိုက်ပေးပို့ပါမည်</p>
+                    </div>
+                </div>
 
-                    <div class="grid sm:grid-cols-2 gap-4">
+                <form id="emergency-request-form" onsubmit="handleEmergencySubmit(event)" class="mt-5 space-y-4">
+                    <div class="grid grid-cols-1 sm:grid-cols-2 gap-4">
                         <div>
-                            <label for="inp-name" class="block text-sm font-bold text-slate-700 mb-1" data-i18n="lbl_name">အမည် အပြည့်အစုံ *</label>
-                            <input type="text" id="inp-name" required class="w-full rounded-xl border border-slate-300 px-3.5 py-2.5 text-sm focus:border-rcRed-600 focus:ring-2 focus:ring-rcRed-600/20 outline-none">
+                            <label class="block text-xs sm:text-sm font-bold text-slate-700 mb-1">လူနာအမည် <span class="text-crimson-600">*</span></label>
+                            <input type="text" id="em-patient" required placeholder="ဥပမာ - ဦးမြင့်သိန်း (အသက် ၅၈ နှစ်)" class="w-full rounded-xl border border-slate-300 px-3.5 py-2.5 text-sm focus:border-crimson-600 focus:outline-none">
                         </div>
                         <div>
-                            <label for="inp-phone" class="block text-sm font-bold text-slate-700 mb-1" data-i18n="lbl_phone">ဖုန်းနံပါတ် *</label>
-                            <input type="tel" id="inp-phone" required placeholder="09-xxxxxxxxx" class="w-full rounded-xl border border-slate-300 px-3.5 py-2.5 text-sm focus:border-rcRed-600 focus:ring-2 focus:ring-rcRed-600/20 outline-none">
+                            <label class="block text-xs sm:text-sm font-bold text-slate-700 mb-1">ဆက်သွယ်ရန် ဖုန်းနံပါတ် <span class="text-crimson-600">*</span></label>
+                            <input type="tel" id="em-phone" required placeholder="09-xxxxxxxxx" class="w-full rounded-xl border border-slate-300 px-3.5 py-2.5 text-sm focus:border-crimson-600 focus:outline-none">
                         </div>
                     </div>
 
-                    <div class="grid sm:grid-cols-2 gap-4">
+                    <div class="grid grid-cols-1 sm:grid-cols-3 gap-4">
                         <div>
-                            <label for="inp-ward" class="block text-sm font-bold text-slate-700 mb-1" data-i18n="lbl_ward">ရပ်ကွက် / နေရပ်လိပ်စာ *</label>
-                            <input type="text" id="inp-ward" required class="w-full rounded-xl border border-slate-300 px-3.5 py-2.5 text-sm focus:border-rcRed-600 focus:ring-2 focus:ring-rcRed-600/20 outline-none">
+                            <label class="block text-xs sm:text-sm font-bold text-slate-700 mb-1">လိုအပ်သည့် သွေးအုပ်စု <span class="text-crimson-600">*</span></label>
+                            <select id="em-blood" required class="w-full rounded-xl border border-slate-300 px-3.5 py-2.5 text-sm font-bold text-crimson-700 bg-white focus:border-crimson-600 focus:outline-none">
+                                <option value="O+">O+</option>
+                                <option value="O-">O-</option>
+                                <option value="A+">A+</option>
+                                <option value="A-">A-</option>
+                                <option value="B+">B+</option>
+                                <option value="B-">B-</option>
+                                <option value="AB+">AB+</option>
+                                <option value="AB-">AB-</option>
+                            </select>
                         </div>
                         <div>
-                            <label id="lbl-option" for="inp-option" class="block text-sm font-bold text-slate-700 mb-1" data-i18n="lbl_vol_opt">ပါဝင်လိုသည့် ကဏ္ဍ</label>
-                            <select id="inp-option" class="w-full rounded-xl border border-slate-300 bg-white px-3.5 py-2.5 text-sm focus:border-rcRed-600 focus:ring-2 focus:ring-rcRed-600/20 outline-none"></select>
+                            <label class="block text-xs sm:text-sm font-bold text-slate-700 mb-1">လိုအပ်သည့် အိတ်အရေအတွက် <span class="text-crimson-600">*</span></label>
+                            <input type="number" id="em-units" min="1" max="15" value="1" required class="w-full rounded-xl border border-slate-300 px-3.5 py-2.5 text-sm focus:border-crimson-600 focus:outline-none">
+                        </div>
+                        <div>
+                            <label class="block text-xs sm:text-sm font-bold text-slate-700 mb-1">အရေးပေါ်အခြေအနေ</label>
+                            <select id="em-urgency" class="w-full rounded-xl border border-slate-300 px-3.5 py-2.5 text-sm bg-white focus:border-crimson-600 focus:outline-none">
+                                <option value="အရေးပေါ် (ယနေ့အတွင်း)">အရေးပေါ် (ယနေ့အတွင်း)</option>
+                                <option value="ခွဲစိတ်ရန် (မနက်ဖြန်)">ခွဲစိတ်ရန် (မနက်ဖြန်)</option>
+                                <option value="ပုံမှန်သွေးသွင်းရန်">ပုံမှန်သွေးသွင်းရန်</option>
+                            </select>
+                        </div>
+                    </div>
+
+                    <div class="grid grid-cols-1 sm:grid-cols-2 gap-4">
+                        <div>
+                            <label class="block text-xs sm:text-sm font-bold text-slate-700 mb-1">ဆေးရုံ / ဆေးခန်း အမည် <span class="text-crimson-600">*</span></label>
+                            <input type="text" id="em-hospital" required value="သင်္ဃန်းကျွန်းစံပြဆေးရုံကြီး" class="w-full rounded-xl border border-slate-300 px-3.5 py-2.5 text-sm focus:border-crimson-600 focus:outline-none">
+                        </div>
+                        <div>
+                            <label class="block text-xs sm:text-sm font-bold text-slate-700 mb-1">ရပ်ကွက် / တည်နေရာ အချက်အလက်</label>
+                            <select id="em-ward" class="w-full rounded-xl border border-slate-300 px-3.5 py-2.5 text-sm bg-white focus:border-crimson-600 focus:outline-none">
+                                <!-- Populated via JS -->
+                            </select>
                         </div>
                     </div>
 
                     <div>
-                        <label for="inp-notes" class="block text-sm font-bold text-slate-700 mb-1" data-i18n="lbl_notes">မှတ်ချက် / အတွေ့အကြုံ (ရှိပါက)</label>
-                        <textarea id="inp-notes" rows="3" class="w-full rounded-xl border border-slate-300 px-3.5 py-2.5 text-sm focus:border-rcRed-600 focus:ring-2 focus:ring-rcRed-600/20 outline-none"></textarea>
+                        <label class="block text-xs sm:text-sm font-bold text-slate-700 mb-1">ထပ်ဆောင်း မှတ်ချက် (Notes)</label>
+                        <textarea id="em-notes" rows="2" placeholder="ဥပမာ - ကုသဆောင်အမှတ်၊ လူနာအခြေအနေ သို့မဟုတ် အချိန်အကန့်အသတ်..." class="w-full rounded-xl border border-slate-300 px-3.5 py-2 text-sm focus:border-crimson-600 focus:outline-none"></textarea>
                     </div>
 
-                    <button type="submit" class="w-full sm:w-auto px-7 py-3 rounded-xl bg-rcRed-600 hover:bg-rcRed-700 text-white font-bold text-sm shadow-sm transition cursor-pointer" data-i18n="btn_submit">
-                        လျှောက်လွှာ ပေးပို့မည်
+                    <button type="submit" class="w-full py-3.5 px-6 rounded-xl bg-crimson-600 hover:bg-crimson-700 text-white font-bold text-sm sm:text-base shadow-lg shadow-crimson-600/20 transition-all flex items-center justify-center gap-2">
+                        <i data-lucide="send" class="w-5 h-5"></i>
+                        <span>Admin အဖွဲ့ထံ အရေးပေါ်သွေးတောင်းခံချက် ပို့မည်</span>
                     </button>
                 </form>
 
-                <!-- Confirmation Panel -->
-                <div id="join-confirmation" class="hidden rounded-2xl bg-emerald-50 border border-emerald-200 p-6 text-center space-y-3">
-                    <div class="w-11 h-11 rounded-full bg-emerald-100 text-emerald-700 flex items-center justify-center mx-auto font-extrabold text-lg">✓</div>
-                    <h3 id="confirm-title" class="text-lg font-extrabold text-emerald-950"></h3>
-                    <p id="confirm-msg" class="text-sm text-emerald-900 myanmar-prose"></p>
-                    <button type="button" id="confirm-reset" onclick="resetJoinForm()" class="px-4 py-2 rounded-lg bg-white border border-emerald-300 text-emerald-900 text-xs font-bold hover:bg-emerald-100 transition cursor-pointer"></button>
+                <!-- Confirmation Banner after User Submits Request -->
+                <div id="emergency-submitted-box" class="hidden mt-5 p-4 rounded-2xl bg-emerald-50 border border-emerald-200 text-emerald-900 space-y-2">
+                    <div class="flex items-center gap-2 font-bold text-sm">
+                        <i data-lucide="check-circle-2" class="w-5 h-5 text-emerald-600"></i>
+                        <span>အရေးပေါ်သွေးတောင်းခံချက်ကို Admin ထံ ပေးပို့ပြီးပါပြီ!</span>
+                    </div>
+                    <p id="emergency-submitted-summary" class="text-xs text-emerald-800 myanmar-text"></p>
+                    <div id="emergency-tg-delivery-badge" class="inline-flex items-center gap-1.5 px-3 py-1 rounded-xl text-xs font-bold bg-white/80 border border-emerald-200"></div>
+                    <p class="text-xs text-emerald-800">ပိုမိုလျင်မြန်စွာ ဆက်သွယ်လိုပါက Admin ဖုန်း <a href="tel:09426060273" class="font-bold underline">၀၉၄၂၆၀၆၀၂၇၃</a> သို့ တိုက်ရိုက်ခေါ်ဆိုနိုင်ပါသည်။</p>
                 </div>
             </div>
         </div>
     </section>
 
-    <!-- 6. SIGNATURE RED BOTTOM CONTACT STRIP + FOOTER (#C8102E) -->
-    <footer id="contact" class="bg-rcRed-600 text-white">
-        <!-- Full-Width Solid Crimson Bar matching Mockup Bottom Strip -->
-        <div class="max-w-7xl mx-auto px-4 sm:px-6 lg:px-8 py-4">
-            <div class="flex flex-col md:flex-row items-center justify-between gap-4 text-center md:text-left">
-                <!-- Left: Circular White-Backed MRCS Logo -->
-                <div class="flex items-center gap-3 shrink-0">
-                    <div class="w-12 h-12 rounded-full bg-white flex items-center justify-center shadow-sm overflow-hidden">
-                        <svg id="footer-logo-svg" class="w-full h-full" viewBox="0 0 220 220" xmlns="http://www.w3.org/2000/svg" role="img" aria-label="Myanmar Red Cross Society Emblem">
-                            <defs>
-                                <path id="ftr-top-arc" d="M 27,110 A 83,83 0 1,1 193,110" />
-                                <path id="ftr-bottom-arc" d="M 193,110 A 83,83 0 1,1 27,110" />
-                            </defs>
-                            <circle cx="110" cy="110" r="106" fill="#ffffff" stroke="#111827" stroke-width="3.5" />
-                            <circle cx="110" cy="110" r="97" fill="none" stroke="#1f2937" stroke-width="1.8" />
-                            <circle cx="110" cy="110" r="61" fill="none" stroke="#1f2937" stroke-width="1.8" />
-                            <text fill="#111827" font-size="15.5" font-weight="700" font-family="'Noto Sans Myanmar', sans-serif">
-                                <textPath href="#ftr-top-arc" startOffset="50%" text-anchor="middle">မြန်မာနိုင်ငံကြက်ခြေနီအသင်း</textPath>
-                            </text>
-                            <text fill="#111827" font-size="13.5" font-weight="700" letter-spacing="0.4" font-family="'Inter', sans-serif">
-                                <textPath href="#ftr-bottom-arc" startOffset="50%" text-anchor="middle">Myanmar Red Cross Society</textPath>
-                            </text>
-                            <rect x="96" y="72" width="28" height="76" rx="1.5" fill="#C8102E" />
-                            <rect x="72" y="96" width="76" height="28" rx="1.5" fill="#C8102E" />
-                        </svg>
-                        <img id="footer-logo-img" src="logo.png" alt="MRCS Logo" class="hidden w-full h-full object-cover" onload="showCustomLogo('footer')" onerror="hideCustomLogo('footer')">
+    <!-- Donor Registration Form & Eligibility Quick-Check Section -->
+    <section id="register-section" class="py-10 sm:py-14 px-4 sm:px-6 lg:px-8 max-w-7xl mx-auto">
+        <div class="grid grid-cols-1 lg:grid-cols-12 gap-8 items-start">
+
+            <!-- Left: Donor Registration Form (7 cols) -->
+            <div class="lg:col-span-7 bg-white rounded-3xl border border-slate-200 shadow-sm p-6 sm:p-8">
+                <div class="flex items-center gap-3 pb-5 border-b border-slate-100">
+                    <div class="w-11 h-11 rounded-2xl bg-crimson-600 text-white flex items-center justify-center shadow-md shadow-crimson-600/20">
+                        <i data-lucide="heart-handshake" class="w-6 h-6"></i>
+                    </div>
+                    <div>
+                        <h3 class="text-xl sm:text-2xl font-bold text-slate-900">စေတနာသွေးလှူရှင် စာရင်းသွင်းခြင်း</h3>
+                        <p class="text-xs sm:text-sm text-slate-500">သင်္ဃန်းကျွန်းမြို့နယ်ကြက်ခြေနီအသင်းခွဲ စေတနာသွေးလှူရှင် မှတ်ပုံတင်ပုံစံ</p>
                     </div>
                 </div>
 
-                <!-- Center: White Office Address Text -->
-                <div class="text-xs sm:text-sm md:text-base font-bold leading-relaxed myanmar-prose" data-i18n="footer_address">
-                    အမှတ်(၅၂၄)၊ ဘုရင့်နောင်(၁)လမ်း၊ ကြီးပွါးရေးရပ်ကွက်၊ သင်္ဃန်းကျွန်းမြို့နယ်၊ ရန်ကုန်တိုင်းဒေသကြီး
+                <form id="donor-registration-form" onsubmit="handleDonorSubmit(event)" class="mt-6 space-y-5">
+                    <div class="grid grid-cols-1 sm:grid-cols-2 gap-4">
+                        <div>
+                            <label class="block text-xs sm:text-sm font-bold text-slate-700 mb-1.5">အမည် (Full Name) <span class="text-crimson-600">*</span></label>
+                            <input type="text" id="reg-name" required placeholder="ဥပမာ - မောင်အောင်ကျော်" class="w-full rounded-xl border border-slate-300 px-4 py-2.5 text-sm focus:border-crimson-600 focus:ring-2 focus:ring-crimson-600/15 focus:outline-none">
+                        </div>
+
+                        <div>
+                            <label class="block text-xs sm:text-sm font-bold text-slate-700 mb-1.5">ဖုန်းနံပါတ် <span class="text-crimson-600">*</span></label>
+                            <input type="tel" id="reg-phone" required placeholder="09-xxxxxxxxx" class="w-full rounded-xl border border-slate-300 px-4 py-2.5 text-sm focus:border-crimson-600 focus:ring-2 focus:ring-crimson-600/15 focus:outline-none">
+                        </div>
+                    </div>
+
+                    <div class="grid grid-cols-1 sm:grid-cols-3 gap-4">
+                        <div>
+                            <label class="block text-xs sm:text-sm font-bold text-slate-700 mb-1.5">အသက် (၁၈ - ၆၀ နှစ်) <span class="text-crimson-600">*</span></label>
+                            <input type="number" id="reg-age" min="18" max="60" required placeholder="ဥပမာ - ၂၅" class="w-full rounded-xl border border-slate-300 px-4 py-2.5 text-sm focus:border-crimson-600 focus:ring-2 focus:ring-crimson-600/15 focus:outline-none">
+                        </div>
+
+                        <div>
+                            <label class="block text-xs sm:text-sm font-bold text-slate-700 mb-1.5">ကျား / မ <span class="text-crimson-600">*</span></label>
+                            <select id="reg-gender" required class="w-full rounded-xl border border-slate-300 px-3.5 py-2.5 text-sm bg-white focus:border-crimson-600 focus:outline-none">
+                                <option value="ကျား">ကျား (Male)</option>
+                                <option value="မ">မ (Female)</option>
+                            </select>
+                        </div>
+
+                        <div>
+                            <label class="block text-xs sm:text-sm font-bold text-slate-700 mb-1.5">သွေးအုပ်စု <span class="text-crimson-600">*</span></label>
+                            <select id="reg-blood" required class="w-full rounded-xl border border-slate-300 px-3.5 py-2.5 text-sm font-bold text-crimson-700 bg-white focus:border-crimson-600 focus:outline-none">
+                                <option value="O+">O+</option>
+                                <option value="O-">O-</option>
+                                <option value="A+">A+</option>
+                                <option value="A-">A-</option>
+                                <option value="B+">B+</option>
+                                <option value="B-">B-</option>
+                                <option value="AB+">AB+</option>
+                                <option value="AB-">AB-</option>
+                            </select>
+                        </div>
+                    </div>
+
+                    <div class="grid grid-cols-1 sm:grid-cols-2 gap-4">
+                        <div>
+                            <label class="block text-xs sm:text-sm font-bold text-slate-700 mb-1.5">နေထိုင်ရာ ရပ်ကွက် (သင်္ဃန်းကျွန်း) <span class="text-crimson-600">*</span></label>
+                            <select id="reg-ward" required class="w-full rounded-xl border border-slate-300 px-3.5 py-2.5 text-sm bg-white focus:border-crimson-600 focus:outline-none">
+                                <!-- Populated via JS -->
+                            </select>
+                        </div>
+
+                        <div>
+                            <label class="block text-xs sm:text-sm font-bold text-slate-700 mb-1.5">နောက်ဆုံးသွေးလှူခဲ့သည့် ရက်စွဲ</label>
+                            <input type="date" id="reg-last-date" class="w-full rounded-xl border border-slate-300 px-3.5 py-2.5 text-sm focus:border-crimson-600 focus:outline-none">
+                            <label class="inline-flex items-center gap-2 mt-2 cursor-pointer">
+                                <input type="checkbox" id="reg-first-time" onchange="toggleFirstTimeDonor(this)" class="rounded text-crimson-600 focus:ring-crimson-600 w-4 h-4">
+                                <span class="text-xs text-slate-600">ပထမဆုံးအကြိမ် လှူဒါန်းမည့်သူ ဖြစ်ပါသည်</span>
+                            </label>
+                        </div>
+                    </div>
+
+                    <div class="bg-slate-50 p-4 rounded-2xl border border-slate-200">
+                        <label class="flex items-start gap-3 cursor-pointer">
+                            <input type="checkbox" id="reg-weight-check" required class="mt-1 rounded text-crimson-600 focus:ring-crimson-600 w-4 h-4">
+                            <span class="text-xs sm:text-sm text-slate-700 myanmar-text">
+                                ကျွန်ုပ်သည် ကိုယ်အလေးချိန် <strong>ပေါင် ၁၀၀ (၄၅ ကီလိုဂရမ်) အထက်</strong> ရှိပြီး ကျန်းမာရေးကောင်းမွန်သူ ဖြစ်ပါသည်။ အရေးပေါ်သွေးလိုအပ်ပါက သင်္ဃန်းကျွန်းမြို့နယ်ကြက်ခြေနီအသင်းခွဲ Admin အဖွဲ့မှ ဆက်သွယ်ရန် သဘောတူပါသည်။
+                            </span>
+                        </label>
+                    </div>
+
+                    <button type="submit" class="w-full bg-crimson-600 hover:bg-crimson-700 text-white font-bold py-3.5 px-6 rounded-xl shadow-lg shadow-crimson-600/20 transition-all flex items-center justify-center gap-2 text-sm sm:text-base">
+                        <i data-lucide="check-circle-2" class="w-5 h-5"></i>
+                        <span>စေတနာသွေးလှူရှင် စာရင်းသွင်းခြင်း</span>
+                    </button>
+                </form>
+            </div>
+
+            <!-- Right: Interactive Eligibility Quick-Check (5 cols) -->
+            <div id="eligibility" class="lg:col-span-5 bg-white rounded-3xl border border-slate-200 shadow-sm p-6 sm:p-8">
+                <div class="flex items-center gap-3 pb-4 border-b border-slate-100">
+                    <div class="w-10 h-10 rounded-xl bg-emerald-50 text-emerald-700 border border-emerald-200 flex items-center justify-center">
+                        <i data-lucide="clipboard-check" class="w-5 h-5"></i>
+                    </div>
+                    <div>
+                        <h3 class="text-lg sm:text-xl font-bold text-slate-900">သွေးလှူဒါန်းနိုင်ခြင်း ရှိ/မရှိ စစ်ဆေးရန်</h3>
+                        <p class="text-xs text-slate-500">အခြေခံစံသတ်မှတ်ချက် ၅ ချက်ကို စစ်ဆေးကြည့်ပါ</p>
+                    </div>
                 </div>
 
-                <!-- Right: White Phone Icon + 09-426060273 -->
-                <a href="tel:+959426060273" class="inline-flex items-center gap-2 font-extrabold text-base sm:text-lg hover:underline shrink-0">
-                    <svg class="w-5 h-5 fill-current" viewBox="0 0 24 24" aria-hidden="true">
-                        <path d="M6.62 10.79a15.05 15.05 0 006.59 6.59l2.2-2.2a1 1 0 011.01-.24c1.12.37 2.33.57 3.58.57a1 1 0 011 1V20a1 1 0 01-1 1C10.07 21 3 13.93 3 5a1 1 0 011-1h3.5a1 1 0 011 1c0 1.25.2 2.46.57 3.58a1 1 0 01-.25 1.01l-2.2 2.2z"/>
-                    </svg>
-                    <span>09-426060273</span>
-                </a>
+                <div class="mt-5 space-y-3" id="eligibility-checklist">
+                    <label class="flex items-center justify-between p-3.5 rounded-xl border border-slate-200 hover:bg-slate-50 cursor-pointer transition-colors">
+                        <span class="text-xs sm:text-sm font-medium text-slate-800 pr-3">၁။ အသက် (၁၈) နှစ်မှ (၆၀) နှစ်အတွင်း ဖြစ်ပါသလား?</span>
+                        <input type="checkbox" checked onchange="evaluateEligibility()" class="elig-check w-5 h-5 rounded text-emerald-600 focus:ring-emerald-600">
+                    </label>
+                    <label class="flex items-center justify-between p-3.5 rounded-xl border border-slate-200 hover:bg-slate-50 cursor-pointer transition-colors">
+                        <span class="text-xs sm:text-sm font-medium text-slate-800 pr-3">၂။ ကိုယ်အလေးချိန် ပေါင် (၁၀၀) / ၄၅ ကီလို အထက် ရှိပါသလား?</span>
+                        <input type="checkbox" checked onchange="evaluateEligibility()" class="elig-check w-5 h-5 rounded text-emerald-600 focus:ring-emerald-600">
+                    </label>
+                    <label class="flex items-center justify-between p-3.5 rounded-xl border border-slate-200 hover:bg-slate-50 cursor-pointer transition-colors">
+                        <span class="text-xs sm:text-sm font-medium text-slate-800 pr-3">၃။ လွန်ခဲ့သော (၄) လ (ရက် ၁၂၀) အတွင်း သွေးမလှူဖူးပါသလား?</span>
+                        <input type="checkbox" checked onchange="evaluateEligibility()" class="elig-check w-5 h-5 rounded text-emerald-600 focus:ring-emerald-600">
+                    </label>
+                    <label class="flex items-center justify-between p-3.5 rounded-xl border border-slate-200 hover:bg-slate-50 cursor-pointer transition-colors">
+                        <span class="text-xs sm:text-sm font-medium text-slate-800 pr-3">၄။ လတ်တလော ဖျားနာခြင်း၊ ပဋိဇီဝဆေး သောက်နေရခြင်း မရှိပါသလား?</span>
+                        <input type="checkbox" checked onchange="evaluateEligibility()" class="elig-check w-5 h-5 rounded text-emerald-600 focus:ring-emerald-600">
+                    </label>
+                    <label class="flex items-center justify-between p-3.5 rounded-xl border border-slate-200 hover:bg-slate-50 cursor-pointer transition-colors">
+                        <span class="text-xs sm:text-sm font-medium text-slate-800 pr-3">၅။ လွန်ခဲ့သော (၆) လအတွင်း တက်တူးထိုးခြင်း၊ ခွဲစိတ်မှု မရှိပါသလား?</span>
+                        <input type="checkbox" checked onchange="evaluateEligibility()" class="elig-check w-5 h-5 rounded text-emerald-600 focus:ring-emerald-600">
+                    </label>
+                </div>
+
+                <div id="eligibility-result-box" class="mt-5 p-4 rounded-2xl bg-emerald-50 border border-emerald-200 text-emerald-900">
+                    <div class="flex items-start gap-3">
+                        <i data-lucide="badge-check" class="w-6 h-6 text-emerald-600 shrink-0 mt-0.5"></i>
+                        <div>
+                            <h4 class="font-bold text-sm">သင်သည် သွေးလှူဒါန်းရန် သင့်လျော်သူ ဖြစ်ပါသည်!</h4>
+                            <p class="text-xs text-emerald-800/90 mt-1 myanmar-text">အခြေခံစံသတ်မှတ်ချက် ၅ ချက်လုံးနှင့် ကိုက်ညီပါသည်။ ဘေးဘက်ရှိ ပုံစံတွင် စေတနာသွေးလှူရှင်အဖြစ် စာရင်းပေးသွင်းနိုင်ပါသည်။</p>
+                        </div>
+                    </div>
+                </div>
+            </div>
+        </div>
+    </section>
+
+    <!-- Footer & Red Cross Principles -->
+    <footer class="bg-slate-900 text-slate-300 border-t border-slate-800 mt-10">
+        <div class="bg-slate-950/60 border-b border-slate-800 py-5 px-4">
+            <div class="max-w-7xl mx-auto text-center">
+                <p class="text-xs font-bold uppercase tracking-widest text-crimson-500 mb-2">ကြက်ခြေနီ အခြေခံမူ (၇) ချက် • FUNDAMENTAL PRINCIPLES</p>
+                <div class="flex flex-wrap justify-center gap-2 sm:gap-4 text-xs sm:text-sm text-slate-300 font-medium">
+                    <span class="px-2.5 py-1 rounded-lg bg-slate-800/80">လူသားချင်းစာနာထောက်ထားခြင်း</span>
+                    <span class="px-2.5 py-1 rounded-lg bg-slate-800/80">ခွဲခြားမှုမရှိခြင်း</span>
+                    <span class="px-2.5 py-1 rounded-lg bg-slate-800/80">ကြားနေခြင်း</span>
+                    <span class="px-2.5 py-1 rounded-lg bg-slate-800/80">လွတ်လပ်ခြင်း</span>
+                    <span class="px-2.5 py-1 rounded-lg bg-slate-800/80">စေတနာ့ဝန်ထမ်းအကျိုးဆောင်ခြင်း</span>
+                    <span class="px-2.5 py-1 rounded-lg bg-slate-800/80">စည်းလုံးညီညွတ်ခြင်း</span>
+                    <span class="px-2.5 py-1 rounded-lg bg-slate-800/80">ကမ္ဘာတစ်ဝန်းပျံ့နှံ့ခြင်း</span>
+                </div>
             </div>
         </div>
 
-        <!-- Subtle Copyright Sub-bar -->
-        <div class="bg-rcRed-800/80 border-t border-white/15 py-2.5 px-4 text-center text-xs text-white/85">
-            <span>© 2026 Thingangyun Township Red Cross Branch (သင်္ဃန်းကျွန်းမြို့နယ်ကြက်ခြေနီအသင်းခွဲ) • Myanmar Red Cross Society</span>
+        <div class="max-w-7xl mx-auto px-4 sm:px-6 lg:px-8 py-12">
+            <div class="grid grid-cols-1 md:grid-cols-3 gap-8">
+                <div class="space-y-3">
+                    <div class="flex items-center gap-3">
+                        <div class="w-10 h-10 rounded-xl bg-white flex items-center justify-center">
+                            <svg viewBox="0 0 100 100" class="w-7 h-7">
+                                <rect x="38" y="15" width="24" height="70" rx="3" fill="#D32F2F"/>
+                                <rect x="15" y="38" width="70" height="24" rx="3" fill="#D32F2F"/>
+                            </svg>
+                        </div>
+                        <div>
+                            <h4 class="font-bold text-white text-base">သင်္ဃန်းကျွန်းမြို့နယ်ကြက်ခြေနီအသင်းခွဲ</h4>
+                            <p class="text-xs text-slate-400">မြန်မာနိုင်ငံကြက်ခြေနီအသင်း</p>
+                        </div>
+                    </div>
+                    <p class="text-xs sm:text-sm text-slate-400 myanmar-text">
+                        လူသားချင်းစာနာထောက်ထားမှု အကူအညီများ၊ ရှေးဦးပြုစုခြင်းနှင့် စေတနာသွေးလှူရှင် ချိတ်ဆက်ပေးခြင်း လုပ်ငန်းများကို မြို့နယ်အတွင်း အချိန်နှင့်တစ်ပြေးညီ ဆောင်ရွက်လျက်ရှိပါသည်။
+                    </p>
+                </div>
+
+                <div class="space-y-3">
+                    <h4 class="font-bold text-white text-sm uppercase tracking-wider">အသင်းခွဲရုံး တည်နေရာနှင့် ဆက်သွယ်ရန်</h4>
+                    <ul class="space-y-2.5 text-xs sm:text-sm text-slate-300">
+                        <li class="flex items-start gap-2.5">
+                            <i data-lucide="map-pin" class="w-4 h-4 text-crimson-500 shrink-0 mt-1"></i>
+                            <span>သင်္ဃန်းကျွန်းမြို့နယ်ကြက်ခြေနီအသင်းခွဲရုံး၊ ကြီးပွါးရေးရပ်ကွက်၊ သင်္ဃန်းကျွန်းမြို့နယ်၊ ရန်ကုန်တိုင်းဒေသကြီး။</span>
+                        </li>
+                        <li class="flex items-center gap-2.5">
+                            <i data-lucide="phone" class="w-4 h-4 text-crimson-500 shrink-0"></i>
+                            <a href="tel:09426060273" class="hover:text-white transition-colors">အရေးပေါ် Hotline: ၀၉၄၂၆၀၆၀၂၇၃</a>
+                        </li>
+                        <li class="flex items-center gap-2.5">
+                            <i data-lucide="clock" class="w-4 h-4 text-crimson-500 shrink-0"></i>
+                            <span>အရေးပေါ်သွေးလိုအပ်ချက်များအတွက် ၂၄ နာရီ ဆက်သွယ်နိုင်ပါသည်</span>
+                        </li>
+                    </ul>
+                </div>
+
+                <div class="space-y-3">
+                    <h4 class="font-bold text-white text-sm uppercase tracking-wider">အမြန်လင့်ခ်များ</h4>
+                    <div class="flex flex-col space-y-2 text-xs sm:text-sm">
+                        <a href="#register-section" class="hover:text-white transition-colors">• စေတနာသွေးလှူရှင် စာရင်းသွင်းခြင်း</a>
+                        <a href="#emergency-admin-contact" class="hover:text-white transition-colors">• အရေးပေါ်သွေးတောင်းခံခြင်း</a>
+                        <a href="tel:09426060273" class="hover:text-white transition-colors">• Admin ဖုန်း (၀၉၄၂၆၀၆၀၂၇၃) ခေါ်ဆိုရန်</a>
+                        <button type="button" onclick="openAdminModal('DIRECTORY')" class="text-left text-slate-400 hover:text-white transition-colors pt-1 inline-flex items-center gap-1.5">
+                            <i data-lucide="shield-check" class="w-3.5 h-3.5 text-crimson-500"></i>
+                            <span>Admin စီမံခန့်ခွဲမှု စာမျက်နှာ (Donor Directory & Settings)</span>
+                        </button>
+                    </div>
+                </div>
+            </div>
+
+            <div class="border-t border-slate-800 mt-10 pt-6 flex flex-col sm:flex-row justify-between items-center gap-3 text-xs text-slate-500">
+                <p>© 2026 Thingangyun Township Red Cross Branch. All rights reserved.</p>
+                <div class="flex items-center gap-4">
+                    <span>Humanity • Impartiality • Neutrality • Independence • Voluntary Service • Unity • Universality</span>
+                    <button type="button" onclick="openAdminModal('SETTINGS')" class="text-slate-400 hover:text-white underline">Admin</button>
+                </div>
+            </div>
         </div>
     </footer>
 
+    <!-- MODAL 1: Digital Donor Card Confirmation Modal -->
+    <div id="donor-card-modal" class="fixed inset-0 z-50 hidden items-center justify-center bg-slate-900/75 backdrop-blur-sm p-4 overflow-y-auto">
+        <div class="bg-white rounded-3xl max-w-md w-full p-5 sm:p-6 shadow-2xl border border-slate-200 text-center space-y-4 my-auto max-h-[90vh] overflow-y-auto">
+            <div class="w-12 h-12 rounded-full bg-emerald-100 text-emerald-600 flex items-center justify-center mx-auto shrink-0">
+                <i data-lucide="check-circle" class="w-7 h-7"></i>
+            </div>
+            <div>
+                <h3 class="text-xl font-bold text-slate-900">စာရင်းပေးသွင်းခြင်း အောင်မြင်ပါသည်!</h3>
+                <p class="text-xs sm:text-sm text-slate-500 mt-1">သင်္ဃန်းကျွန်းမြို့နယ်ကြက်ခြေနီအသင်းခွဲမှ အထူးကျေးဇူးတင်ရှိပါသည်။</p>
+            </div>
+
+            <!-- Digital Red Cross Donor ID Card -->
+            <div id="digital-card-preview" class="relative overflow-hidden rounded-2xl bg-gradient-to-br from-crimson-700 via-crimson-600 to-red-800 text-white p-5 text-left shadow-xl">
+                <div class="flex items-center justify-between border-b border-white/20 pb-3">
+                    <div class="flex items-center gap-2">
+                        <div class="w-7 h-7 rounded-lg bg-white flex items-center justify-center">
+                            <svg viewBox="0 0 100 100" class="w-5 h-5">
+                                <rect x="38" y="15" width="24" height="70" rx="3" fill="#D32F2F"/>
+                                <rect x="15" y="38" width="70" height="24" rx="3" fill="#D32F2F"/>
+                            </svg>
+                        </div>
+                        <div>
+                            <p class="text-[11px] font-bold leading-tight">သင်္ဃန်းကျွန်းမြို့နယ်ကြက်ခြေနီအသင်းခွဲ</p>
+                            <p class="text-[9px] text-red-100 uppercase tracking-wider">VOLUNTARY BLOOD DONOR CARD</p>
+                        </div>
+                    </div>
+                    <span id="card-blood-badge" class="text-xl font-extrabold bg-white text-crimson-700 px-2.5 py-0.5 rounded-lg">O+</span>
+                </div>
+
+                <div class="mt-4 space-y-1.5">
+                    <p class="text-[10px] text-red-200 uppercase">စေတနာသွေးလှူရှင် အမည်</p>
+                    <p id="card-name" class="text-lg font-bold tracking-wide">မောင်အောင်ကျော်</p>
+                    <div class="grid grid-cols-2 gap-2 pt-2 text-xs">
+                        <div>
+                            <p class="text-[10px] text-red-200">ရပ်ကွက်</p>
+                            <p id="card-ward" class="font-semibold">ကြီးပွါးရေးရပ်ကွက်</p>
+                        </div>
+                        <div>
+                            <p class="text-[10px] text-red-200">လှူဒါန်းနိုင်မှု အခြေအနေ</p>
+                            <p id="card-eligibility" class="font-semibold">လှူဒါန်းနိုင်သည်</p>
+                        </div>
+                    </div>
+                </div>
+
+                <div class="mt-4 pt-2.5 border-t border-white/20 flex items-center justify-between text-[10px] text-red-100">
+                    <span id="card-id">ID: TGY-001</span>
+                    <span id="card-last-date">နောက်ဆုံးလှူရက်: ပထမဆုံးအကြိမ်</span>
+                </div>
+            </div>
+
+            <!-- Telegram Notification Status Banner inside Donor Card Modal -->
+            <div id="donor-card-tg-status" class="p-3 rounded-2xl text-xs font-medium text-left myanmar-text bg-slate-50 border border-slate-200 text-slate-700">
+                Admin Telegram အကြောင်းကြားမှု အခြေအနေကို စစ်ဆေးနေပါသည်...
+            </div>
+
+            <button type="button" onclick="closeDonorCardModal()" class="w-full py-3 rounded-xl bg-slate-900 hover:bg-slate-800 text-white font-bold text-sm">
+                ကောင်းပါပြီ (ပိတ်မည်)
+            </button>
+        </div>
+    </div>
+
+    <!-- MODAL 2: Admin View Modal (Donor Directory Search, Requests, CSV Export, Google Sheets & Telegram Bot) -->
+    <div id="admin-modal" class="fixed inset-0 z-50 hidden items-center justify-center bg-slate-900/75 backdrop-blur-sm p-3 sm:p-5 overflow-y-auto">
+        <div class="bg-white rounded-3xl max-w-5xl w-full p-5 sm:p-8 shadow-2xl border border-slate-200 my-auto max-h-[92vh] overflow-y-auto space-y-6">
+
+            <!-- Admin Modal Header -->
+            <div class="flex flex-wrap items-center justify-between gap-3 pb-4 border-b border-slate-200 sticky top-0 bg-white z-20">
+                <div class="flex items-center gap-3">
+                    <div class="w-10 h-10 rounded-xl bg-crimson-100 text-crimson-700 flex items-center justify-center">
+                        <i data-lucide="shield-check" class="w-6 h-6"></i>
+                    </div>
+                    <div>
+                        <h3 class="text-lg sm:text-xl font-bold text-slate-900">Admin စီမံခန့်ခွဲမှု • သင်္ဃန်းကျွန်းမြို့နယ်ကြက်ခြေနီအသင်းခွဲ</h3>
+                        <p class="text-xs text-slate-500">သွေးအုပ်စုနှင့် ရပ်ကွက်အလိုက် ရှာဖွေမှု၊ အရေးပေါ်တောင်းခံချက်များ၊ CSV Export နှင့် Telegram Bot ဆက်တင်</p>
+                    </div>
+                </div>
+                <div class="flex items-center gap-2">
+                    <button type="button" onclick="lockAdminSession()" class="px-3 py-1.5 rounded-xl border border-slate-200 hover:bg-slate-50 text-xs font-semibold text-slate-600">
+                        Lock Admin
+                    </button>
+                    <button type="button" onclick="closeAdminModal()" class="p-2 rounded-xl text-slate-400 hover:text-slate-700 hover:bg-slate-100">
+                        <i data-lucide="x" class="w-5 h-5"></i>
+                    </button>
+                </div>
+            </div>
+
+            <!-- Admin Sub-Tabs -->
+            <div class="flex flex-wrap items-center gap-2 border-b border-slate-100 pb-3">
+                <button type="button" id="admin-tab-directory" onclick="switchAdminTab('DIRECTORY')" class="px-4 py-2 rounded-xl text-xs sm:text-sm font-bold bg-crimson-600 text-white shadow-sm">
+                    သွေးလှူရှင်စာရင်း (Donor Directory)
+                </button>
+                <button type="button" id="admin-tab-requests" onclick="switchAdminTab('REQUESTS')" class="px-4 py-2 rounded-xl text-xs sm:text-sm font-bold bg-slate-100 text-slate-700 hover:bg-slate-200">
+                    အရေးပေါ်တောင်းခံချက်များ (<span id="admin-req-count">0</span>)
+                </button>
+                <button type="button" id="admin-tab-settings" onclick="switchAdminTab('SETTINGS')" class="px-4 py-2 rounded-xl text-xs sm:text-sm font-bold bg-slate-100 text-slate-700 hover:bg-slate-200">
+                    Telegram Bot / Google Sheet / Banner ဆက်တင်
+                </button>
+            </div>
+
+            <!-- ADMIN TAB 1: Donor Directory & Stats -->
+            <div id="admin-panel-directory" class="space-y-5">
+                <!-- Admin Summary Stats -->
+                <div class="grid grid-cols-2 sm:grid-cols-4 gap-3">
+                    <div class="p-3.5 rounded-2xl bg-slate-50 border border-slate-200">
+                        <p class="text-[11px] font-bold text-slate-500">စုစုပေါင်း သွေးလှူရှင်</p>
+                        <p id="admin-total-donors" class="text-2xl font-extrabold text-slate-900 mt-0.5">0</p>
+                    </div>
+                    <div class="p-3.5 rounded-2xl bg-emerald-50 border border-emerald-200">
+                        <p class="text-[11px] font-bold text-emerald-700">ရက် ၁၂၀ ပြည့် (လှူနိုင်သူ)</p>
+                        <p id="admin-eligible-donors" class="text-2xl font-extrabold text-emerald-700 mt-0.5">0</p>
+                    </div>
+                    <div class="p-3.5 rounded-2xl bg-amber-50 border border-amber-200">
+                        <p class="text-[11px] font-bold text-amber-800">စောင့်ဆိုင်းဆဲ (ရက်မပြည့်)</p>
+                        <p id="admin-waiting-donors" class="text-2xl font-extrabold text-amber-800 mt-0.5">0</p>
+                    </div>
+                    <div class="p-3.5 rounded-2xl bg-white border border-slate-200 flex items-center justify-center">
+                        <button type="button" onclick="exportDonorsCSV()" class="w-full inline-flex items-center justify-center gap-2 bg-slate-900 hover:bg-slate-800 text-white text-xs font-bold px-3.5 py-2.5 rounded-xl transition-colors">
+                            <i data-lucide="download" class="w-4 h-4"></i>
+                            <span>CSV / Excel ထုတ်ယူရန်</span>
+                        </button>
+                    </div>
+                </div>
+
+                <!-- Blood Group Filter Pills -->
+                <div>
+                    <label class="block text-xs font-bold text-slate-600 mb-2">သွေးအုပ်စုအလိုက် စစ်ထုတ်ရန် (Blood Group)</label>
+                    <div id="admin-blood-filter-pills" class="flex items-center gap-2 overflow-x-auto no-scrollbar pb-1">
+                        <!-- Populated via JS -->
+                    </div>
+                </div>
+
+                <!-- Ward, Eligibility & Search Filters -->
+                <div class="grid grid-cols-1 sm:grid-cols-3 gap-3">
+                    <div>
+                        <label for="admin-ward-filter" class="block text-xs font-bold text-slate-600 mb-1">ရပ်ကွက်အလိုက် ရှာဖွေရန် (Ward)</label>
+                        <select id="admin-ward-filter" onchange="renderAdminDirectory()" class="w-full rounded-xl border border-slate-300 bg-slate-50 px-3.5 py-2 text-xs sm:text-sm text-slate-800 focus:border-crimson-600 focus:bg-white focus:outline-none">
+                            <option value="ALL">ရပ်ကွက်အားလုံး (All Wards)</option>
+                        </select>
+                    </div>
+                    <div>
+                        <label for="admin-status-filter" class="block text-xs font-bold text-slate-600 mb-1">ရက် ၁၂၀ (၄ လ) အခြေအနေ</label>
+                        <select id="admin-status-filter" onchange="renderAdminDirectory()" class="w-full rounded-xl border border-slate-300 bg-slate-50 px-3.5 py-2 text-xs sm:text-sm text-slate-800 focus:border-crimson-600 focus:bg-white focus:outline-none">
+                            <option value="ALL">အားလုံးပြသရန်</option>
+                            <option value="ELIGIBLE">လှူဒါန်းနိုင်သူ (ရက်ပြည့်ပြီး)</option>
+                            <option value="WAITING">ရက်မပြည့်သေးပါ</option>
+                        </select>
+                    </div>
+                    <div>
+                        <label for="admin-search-input" class="block text-xs font-bold text-slate-600 mb-1">အမည် သို့မဟုတ် ဖုန်းဖြင့် ရှာရန်</label>
+                        <div class="relative">
+                            <i data-lucide="search" class="w-4 h-4 text-slate-400 absolute left-3 top-2.5"></i>
+                            <input type="text" id="admin-search-input" oninput="renderAdminDirectory()" placeholder="အမည် / 09..." class="w-full rounded-xl border border-slate-300 bg-slate-50 pl-9 pr-3.5 py-2 text-xs sm:text-sm text-slate-800 focus:border-crimson-600 focus:bg-white focus:outline-none">
+                        </div>
+                    </div>
+                </div>
+
+                <div class="flex items-center justify-between text-xs text-slate-500">
+                    <span id="admin-directory-count">ပြသနေသော စာရင်း: ၀ ဦး</span>
+                    <span>၁၂၀ ရက် ပြည့်ပြီးသူများကို အစိမ်းရောင် Status Badge ဖြင့် ပြသထားပါသည်</span>
+                </div>
+
+                <!-- Admin Donor Cards Grid -->
+                <div id="admin-donor-grid" class="grid grid-cols-1 md:grid-cols-2 lg:grid-cols-3 gap-4">
+                    <!-- Populated via JS -->
+                </div>
+
+                <div id="admin-empty-state" class="hidden text-center py-10 px-4 bg-slate-50 rounded-2xl border border-dashed border-slate-300 text-xs sm:text-sm text-slate-500">
+                    ရွေးချယ်ထားသော စစ်ထုတ်မှုနှင့် ကိုက်ညီသည့် သွေးလှူရှင် မတွေ့ရှိပါ။
+                </div>
+            </div>
+
+            <!-- ADMIN TAB 2: Emergency Requests Log -->
+            <div id="admin-panel-requests" class="hidden space-y-4">
+                <div class="flex items-center justify-between">
+                    <h4 class="font-bold text-slate-900 text-sm sm:text-base">အရေးပေါ် သွေးတောင်းခံချက် မှတ်တမ်းများ</h4>
+                    <span class="text-xs text-slate-500">Admin အဖွဲ့မှ ဆက်သွယ်ကူညီပြီးပါက "သွေးရရှိပြီး" နှိပ်နိုင်ပါသည်</span>
+                </div>
+                <div id="admin-requests-grid" class="grid grid-cols-1 md:grid-cols-2 gap-4">
+                    <!-- Populated via JS -->
+                </div>
+            </div>
+
+            <!-- ADMIN TAB 3: Telegram Bot, Google Sheets & Banner Settings -->
+            <div id="admin-panel-settings" class="hidden space-y-5">
+                <!-- Step-by-Step Guide for @BotFather & Chat ID -->
+                <div class="p-4 rounded-2xl bg-sky-50/80 border border-sky-200 space-y-2 text-xs sm:text-[13px] text-slate-800 myanmar-text">
+                    <div class="flex items-center justify-between">
+                        <span class="font-bold text-sky-900 flex items-center gap-1.5">
+                            <i data-lucide="book-open" class="w-4 h-4 text-sky-700"></i>
+                            Telegram Bot နှင့် Admin Group ချိတ်ဆက်နည်း (အဆင့်ဆင့် လမ်းညွှန်)
+                        </span>
+                        <span id="tg-connection-badge" class="px-2.5 py-0.5 rounded-full text-[11px] font-bold bg-slate-200 text-slate-700">မချိတ်ဆက်ရသေးပါ</span>
+                    </div>
+                    <ol class="list-decimal list-inside space-y-1 text-slate-700">
+                        <li>Telegram တွင် <strong>@BotFather</strong> ကို ဖွင့်ပြီး <code class="bg-white px-1.5 py-0.5 rounded border border-sky-200">/newbot</code> ရိုက်ကာ Bot အသစ်ဖန်တီးပြီး <strong>Bot Token</strong> (ဥပမာ <code class="bg-white px-1 rounded">123456:ABC-xyz...</code>) ကို ကူးယူပါ။</li>
+                        <li>Admin အဖွဲ့ဝင်များ ရှိသော <strong>Telegram Group</strong> သို့မဟုတ် <strong>Channel</strong> ထဲသို့ Bot ကို ထည့်ပြီး <strong>Admin</strong> အဖြစ် ခန့်အပ်ပါ၊ Group ထဲတွင် <code class="bg-white px-1 rounded">/start</code> သို့မဟုတ် စာတစ်ကြောင်း ပို့ပါ။</li>
+                        <li>Group / Channel ၏ <strong>Chat ID</strong> ကို ရယူရန် Browser တွင် <code class="bg-white px-1 rounded break-all">https://api.telegram.org/bot&lt;BOT_TOKEN&gt;/getUpdates</code> ကို ဖွင့်ပြီး <code class="bg-white px-1 rounded">"chat":{"id": -100...}</code> မှ <strong>-100</strong> ရှေ့ဆက်ပါသော ဂဏန်းအပြည့် (ဥပမာ <code class="bg-white px-1 rounded">-1001234567890</code>) ကို ကူးယူထည့်သွင်းပါ။</li>
+                    </ol>
+                </div>
+
+                <form onsubmit="saveIntegrationSettings(event)" class="space-y-4">
+                    <div class="grid grid-cols-1 sm:grid-cols-2 gap-4">
+                        <div>
+                            <label class="block text-xs font-bold text-slate-700 mb-1">Telegram Bot Token</label>
+                            <input type="text" id="cfg-tg-token" oninput="syncTelegramInputsToConfig()" placeholder="123456789:ABCdefGhIJKlmNoPQRsTUVwxyZ" class="w-full rounded-xl border border-slate-300 px-3.5 py-2 text-xs font-mono focus:border-sky-600 focus:outline-none">
+                        </div>
+                        <div>
+                            <label class="block text-xs font-bold text-slate-700 mb-1">Admin Group / Channel Chat ID</label>
+                            <input type="text" id="cfg-tg-chat" oninput="syncTelegramInputsToConfig()" placeholder="-1001234567890" class="w-full rounded-xl border border-slate-300 px-3.5 py-2 text-xs font-mono focus:border-sky-600 focus:outline-none">
+                        </div>
+                    </div>
+
+                    <!-- Notification Toggles -->
+                    <div class="grid grid-cols-1 sm:grid-cols-3 gap-2.5 p-3.5 rounded-2xl bg-slate-50 border border-slate-200 text-xs">
+                        <label class="flex items-center gap-2 cursor-pointer font-semibold text-slate-700">
+                            <input type="checkbox" id="cfg-notify-donor" onchange="syncTelegramInputsToConfig()" class="rounded text-sky-600 focus:ring-sky-600 w-4 h-4">
+                            <span>သွေးလှူရှင်သစ် ပို့မည်</span>
+                        </label>
+                        <label class="flex items-center gap-2 cursor-pointer font-semibold text-slate-700">
+                            <input type="checkbox" id="cfg-notify-emergency" onchange="syncTelegramInputsToConfig()" class="rounded text-crimson-600 focus:ring-crimson-600 w-4 h-4">
+                            <span>အရေးပေါ်သွေး ပို့မည်</span>
+                        </label>
+                        <label class="flex items-center gap-2 cursor-pointer font-semibold text-slate-700">
+                            <input type="checkbox" id="cfg-auto-send" onchange="syncTelegramInputsToConfig()" class="rounded text-emerald-600 focus:ring-emerald-600 w-4 h-4">
+                            <span>Form တင်ချိန် အလိုအလျောက်ပို့မည်</span>
+                        </label>
+                    </div>
+
+                    <div class="flex flex-wrap items-center justify-between gap-2.5">
+                        <button type="button" id="btn-test-tg" onclick="testTelegramConnection()" class="inline-flex items-center gap-2 px-4 py-2 rounded-xl bg-sky-600 hover:bg-sky-700 text-white text-xs font-bold shadow-sm transition-colors">
+                            <i data-lucide="send" class="w-3.5 h-3.5"></i>
+                            <span>Send Test Alert</span>
+                        </button>
+                        <button type="button" onclick="toggleAlertPreview()" class="inline-flex items-center gap-1.5 px-3.5 py-2 rounded-xl bg-slate-100 hover:bg-slate-200 text-slate-800 text-xs font-bold transition-colors">
+                            <i data-lucide="eye" class="w-3.5 h-3.5"></i>
+                            <span id="btn-preview-label">Preview Alert Format</span>
+                        </button>
+                    </div>
+
+                    <div id="tg-test-feedback" class="hidden p-3 rounded-xl text-xs font-medium myanmar-text"></div>
+
+                    <!-- Preview Alert Format & Copy Template -->
+                    <div id="tg-preview-panel" class="hidden p-4 rounded-2xl bg-slate-900 text-slate-100 space-y-3 border border-slate-800">
+                        <div class="flex flex-wrap items-center justify-between gap-2 border-b border-slate-700 pb-2">
+                            <div class="flex items-center gap-2">
+                                <span class="text-xs font-bold text-sky-400">Telegram Alert Format Preview</span>
+                                <div class="inline-flex rounded-lg bg-slate-800 p-0.5 text-[11px]">
+                                    <button type="button" id="tpl-tab-donor" onclick="switchAlertPreviewTab('DONOR')" class="px-2.5 py-1 rounded-md bg-sky-600 text-white font-semibold">သွေးလှူရှင်သစ်</button>
+                                    <button type="button" id="tpl-tab-emergency" onclick="switchAlertPreviewTab('EMERGENCY')" class="px-2.5 py-1 rounded-md text-slate-300 hover:text-white font-semibold">အရေးပေါ်သွေး</button>
+                                </div>
+                            </div>
+                            <button type="button" onclick="copyAlertTemplate()" class="inline-flex items-center gap-1.5 px-3 py-1 rounded-lg bg-emerald-600 hover:bg-emerald-700 text-white text-[11px] font-bold transition-colors">
+                                <i data-lucide="copy" class="w-3 h-3"></i>
+                                <span>Copy Message Template</span>
+                            </button>
+                        </div>
+                        <pre id="tg-preview-text" class="text-xs font-mono whitespace-pre-wrap text-slate-200 leading-relaxed bg-slate-950/70 p-3 rounded-xl border border-slate-800"></pre>
+                    </div>
+
+                    <!-- Notification Delivery Log -->
+                    <div class="p-3.5 rounded-2xl bg-slate-50 border border-slate-200 space-y-2.5">
+                        <div class="flex items-center justify-between">
+                            <span class="text-xs font-bold text-slate-800 flex items-center gap-1.5">
+                                <i data-lucide="history" class="w-4 h-4 text-slate-600"></i>
+                                <span>Telegram ပို့ပြီး / မပို့နိုင် မှတ်တမ်း (Delivery Log)</span>
+                            </span>
+                            <button type="button" onclick="clearTelegramDeliveryLogs()" class="text-[11px] font-semibold text-slate-500 hover:text-crimson-600">မှတ်တမ်းရှင်းရန်</button>
+                        </div>
+                        <div id="tg-delivery-log-list" class="space-y-2 max-h-48 overflow-y-auto text-xs">
+                            <!-- Populated via JS -->
+                        </div>
+                    </div>
+
+                    <div>
+                        <label class="block text-xs font-bold text-slate-700 mb-1">Google Apps Script Webhook URL (Optional)</label>
+                        <div class="flex flex-col sm:flex-row gap-2">
+                            <input type="url" id="cfg-gsheet-url" oninput="syncTelegramInputsToConfig()" placeholder="https://script.google.com/macros/s/..." class="flex-1 rounded-xl border border-slate-300 px-3.5 py-2 text-xs font-mono focus:border-crimson-600 focus:outline-none">
+                            <button type="button" id="btn-test-gsheet" onclick="testGoogleSheetWebhook()" class="inline-flex items-center justify-center gap-1.5 px-3.5 py-2 rounded-xl bg-emerald-600 hover:bg-emerald-700 text-white text-xs font-bold shrink-0 transition-colors">
+                                <i data-lucide="sheet" class="w-3.5 h-3.5"></i>
+                                <span>Test Google Sheet</span>
+                            </button>
+                        </div>
+                        <p id="gsheet-test-status" class="hidden mt-1.5 text-xs font-medium myanmar-text"></p>
+                    </div>
+
+                    <!-- Admin Password Change Setting -->
+                    <div class="p-3.5 rounded-2xl bg-amber-50/70 border border-amber-200 space-y-1.5">
+                        <label class="block text-xs font-bold text-slate-800">Admin ဝင်ရောက်ရန် Password အသစ် (Optional)</label>
+                        <input type="text" id="cfg-admin-password" placeholder="မူလ Password: tgkn2026" class="w-full rounded-xl border border-amber-300 bg-white px-3.5 py-2 text-xs font-mono focus:border-crimson-600 focus:outline-none">
+                        <p class="text-[11px] text-slate-600">အလွတ်ထားပါက မူလ Password <code class="bg-white px-1 rounded border border-amber-200">tgkn2026</code> ကို ဆက်လက်အသုံးပြုပါမည်။</p>
+                    </div>
+
+                    <!-- Banner Image Re-select / Upload -->
+                    <div class="p-3.5 rounded-2xl bg-slate-50 border border-slate-200 space-y-2">
+                        <div class="flex items-center justify-between">
+                            <label class="block text-xs font-bold text-slate-700">Campaign Banner ပုံ ပြန်လည်ရွေးချယ်တင်ရန်</label>
+                            <button type="button" onclick="resetBannerImage()" class="text-[11px] font-semibold text-crimson-600 hover:underline">မူလပုံ ပြန်ထားရန်</button>
+                        </div>
+                        <input type="file" id="cfg-banner-file" accept="image/*" onchange="handleBannerFileUpload(event)" class="block w-full text-xs text-slate-600 file:mr-3 file:py-1.5 file:px-3 file:rounded-lg file:border-0 file:text-xs file:font-bold file:bg-crimson-50 file:text-crimson-700 hover:file:bg-crimson-100">
+                        <p class="text-[11px] text-slate-500">မူရင်းဖိုင် <code class="bg-white px-1 rounded border border-slate-200">Gemini_Generated_Image_uy3fzsuy3fzsuy3f.jpeg</code> ကို အသုံးပြုထားပါသည်။</p>
+                    </div>
+
+                    <div class="pt-3 flex items-center justify-between gap-3 border-t border-slate-100">
+                        <button type="button" onclick="resetDemoData()" class="text-xs font-semibold text-crimson-600 hover:underline">
+                            နမူနာဒေတာ ပြန်လည်ထည့်သွင်းရန်
+                        </button>
+                        <div class="flex gap-2">
+                            <button type="button" onclick="closeAdminModal()" class="px-4 py-2 rounded-xl border border-slate-300 text-xs font-semibold">ပိတ်မည်</button>
+                            <button type="submit" class="px-4 py-2 rounded-xl bg-slate-900 hover:bg-slate-800 text-white text-xs font-bold">သိမ်းဆည်းမည်</button>
+                        </div>
+                    </div>
+                </form>
+            </div>
+        </div>
+    </div>
+
+    <!-- Custom Toast Notification Banner -->
+    <div id="toast-banner" class="fixed bottom-5 right-5 z-50 hidden max-w-sm bg-slate-900 text-white px-4 py-3 rounded-2xl shadow-xl border border-slate-700 items-center gap-3 text-xs sm:text-sm">
+        <i data-lucide="info" class="w-5 h-5 text-emerald-400 shrink-0"></i>
+        <span id="toast-message">လုပ်ဆောင်ချက် အောင်မြင်ပါသည်။</span>
+    </div>
+
+    <!-- MODAL 3: Admin Password Prompt Modal -->
+    <div id="admin-password-modal" class="fixed inset-0 z-50 hidden items-center justify-center bg-slate-900/75 backdrop-blur-sm p-4">
+        <div class="bg-white rounded-3xl max-w-sm w-full p-6 shadow-2xl border border-slate-200 space-y-4">
+            <div class="flex items-center justify-between border-b border-slate-100 pb-3">
+                <div class="flex items-center gap-2.5">
+                    <div class="w-10 h-10 rounded-xl bg-crimson-100 text-crimson-700 flex items-center justify-center">
+                        <i data-lucide="lock" class="w-5 h-5"></i>
+                    </div>
+                    <div>
+                        <h3 class="text-base font-bold text-slate-900">Admin Password လိုအပ်ပါသည်</h3>
+                        <p class="text-xs text-slate-500">စီမံခန့်ခွဲမှု စာမျက်နှာသို့ ဝင်ရန် Password ရိုက်ထည့်ပါ</p>
+                    </div>
+                </div>
+                <button type="button" onclick="closeAdminPasswordModal()" class="p-1.5 rounded-lg text-slate-400 hover:text-slate-700 hover:bg-slate-100">
+                    <i data-lucide="x" class="w-4 h-4"></i>
+                </button>
+            </div>
+
+            <form onsubmit="verifyAdminPassword(event)" class="space-y-3">
+                <div>
+                    <label for="admin-password-input" class="block text-xs font-bold text-slate-700 mb-1">Admin Password</label>
+                    <input type="password" id="admin-password-input" required placeholder="Password ရိုက်ထည့်ပါ..." class="w-full rounded-xl border border-slate-300 px-3.5 py-2.5 text-sm focus:border-crimson-600 focus:outline-none">
+                </div>
+                <p id="admin-password-error" class="hidden text-xs font-semibold text-crimson-600"></p>
+                <div class="flex items-center justify-end gap-2 pt-1">
+                    <button type="button" onclick="closeAdminPasswordModal()" class="px-4 py-2 rounded-xl border border-slate-300 text-xs font-semibold text-slate-700">မလုပ်တော့ပါ</button>
+                    <button type="submit" class="px-4 py-2 rounded-xl bg-crimson-600 hover:bg-crimson-700 text-white text-xs font-bold">ဝင်ရောက်မည်</button>
+                </div>
+            </form>
+        </div>
+    </div>
+
     <script>
-        let currentLang = 'my';
-        let activePrinciple = 0;
-        const openNewsIds = new Set();
+        // Thingangyun Township Wards List
+        const THINGANGYUN_WARDS = [
+            "ကြီးပွါးရေးရပ်ကွက်",
+            "သုဝဏ္ဏရပ်ကွက်",
+            "ဇဝနရပ်ကွက်",
+            "ငမိုးရိပ်ရပ်ကွက်",
+            "ဘဝမြင့်ရပ်ကွက်",
+            "စံပြရပ်ကွက်",
+            "ရန်ကုန်သစ်ရပ်ကွက်",
+            "၁၆/၁ ရပ်ကွက်",
+            "၁၆/၂ ရပ်ကွက်",
+            "၁၆/၃ ရပ်ကွက်",
+            "၁၆/၄ ရပ်ကွက်",
+            "က ရပ်ကွက်",
+            "ခ ရပ်ကွက်",
+            "ဂ ရပ်ကွက်",
+            "ဃ ရပ်ကွက်",
+            "မိချောင်းကန် (၁/၂/၃) ရပ်ကွက်",
+            "ဆ/က ရပ်ကွက်",
+            "ဆ/ခ ရပ်ကွက်",
+            "လေးထောင့်ကန်ရပ်ကွက်",
+            "သုမင်္ဂလာရပ်ကွက်"
+        ];
 
-        // Seven Fundamental Principles with custom circular SVG icons matching the mockup
-        const principles = [
+        const BLOOD_GROUPS = ["ALL", "O+", "O-", "A+", "A-", "B+", "B-", "AB+", "AB-"];
+        let adminBloodFilter = "ALL";
+        let activePreviewTab = 'DONOR';
+
+        function getDateDaysAgo(days) {
+            const d = new Date();
+            d.setDate(d.getDate() - days);
+            return d.toISOString().split('T')[0];
+        }
+
+        // Pre-loaded Realistic Donor Records for Admin View
+        const DEFAULT_DONORS = [
+            { id: "TGY-001", name: "ဦးကျော်ဇင်လတ်", age: 32, gender: "ကျား", blood: "O+", phone: "09-421055812", ward: "ကြီးပွါးရေးရပ်ကွက်", lastDonation: getDateDaysAgo(165), firstTime: false },
+            { id: "TGY-002", name: "မသီရိမွန်", age: 26, gender: "မ", blood: "A+", phone: "09-795412308", ward: "သုဝဏ္ဏရပ်ကွက်", lastDonation: getDateDaysAgo(140), firstTime: false },
+            { id: "TGY-003", name: "ကိုထက်အောင်လင်း", age: 29, gender: "ကျား", blood: "B+", phone: "09-250148963", ward: "စံပြရပ်ကွက်", lastDonation: getDateDaysAgo(60), firstTime: false },
+            { id: "TGY-004", name: "ဒေါ်နွယ်နီဝင်း", age: 38, gender: "မ", blood: "O-", phone: "09-450087412", ward: "ဇဝနရပ်ကွက်", lastDonation: getDateDaysAgo(210), firstTime: false },
+            { id: "TGY-005", name: "မောင်ဖြိုးဝေယံ", age: 23, gender: "ကျား", blood: "AB+", phone: "09-974125890", ward: "ငမိုးရိပ်ရပ်ကွက်", lastDonation: "", firstTime: true },
+            { id: "TGY-006", name: "ဦးသန်းထိုက်အောင်", age: 41, gender: "ကျား", blood: "B-", phone: "09-5147892", ward: "ဘဝမြင့်ရပ်ကွက်", lastDonation: getDateDaysAgo(135), firstTime: false },
+            { id: "TGY-007", name: "မအိသန္တာကျော်", age: 27, gender: "မ", blood: "O+", phone: "09-785412963", ward: "၁၆/၁ ရပ်ကွက်", lastDonation: getDateDaysAgo(45), firstTime: false },
+            { id: "TGY-008", name: "ကိုရဲရင့်နောင်", age: 30, gender: "ကျား", blood: "A-", phone: "09-420098741", ward: "ရန်ကုန်သစ်ရပ်ကွက်", lastDonation: getDateDaysAgo(190), firstTime: false },
+            { id: "TGY-009", name: "မဇင်မာထွေး", age: 24, gender: "မ", blood: "AB-", phone: "09-965412387", ward: "၁၆/၃ ရပ်ကွက်", lastDonation: "", firstTime: true }
+        ];
+
+        const DEFAULT_REQUESTS = [
             {
-                key: 'Humanity',
-                myTitle: 'လူသားချင်းစာနာထောက်ထားခြင်း (Humanity)',
-                enTitle: 'Humanity',
-                myDesc: 'မည်သည့်နေရာတွင်မဆို ဖြစ်ပေါ်နေသော လူသားတို့၏ ဆင်းရဲဒုက္ခများကို ကာကွယ်ရန်နှင့် လျော့ပါးသက်သာစေရန် အစွမ်းကုန် ကြိုးပမ်းဆောင်ရွက်ခြင်း ဖြစ်ပါသည်။',
-                enDesc: 'The International Red Cross and Red Crescent Movement endeavours, in its international and national capacity, to prevent and alleviate human suffering wherever it may be found.',
-                icon: `<svg class="w-10 h-10 text-rcRed-600" viewBox="0 0 48 48" fill="currentColor" aria-hidden="true">
-                        <circle cx="17" cy="14" r="3.5"/>
-                        <circle cx="31" cy="14" r="3.5"/>
-                        <circle cx="24" cy="21" r="3"/>
-                        <path d="M11 24c0-2.5 2-4.5 4.5-4.5h3c1.5 0 2.8.8 3.5 2h4c.7-1.2 2-2 3.5-2h3c2.5 0 4.5 2 4.5 4.5v9h-4v-7h-2v12h-14v-12h-2v7h-4v-9z"/>
-                       </svg>`
-            },
-            {
-                key: 'Impartiality',
-                myTitle: 'ခွဲခြားမှုမရှိခြင်း (Impartiality)',
-                enTitle: 'Impartiality',
-                myDesc: 'လူမျိုး၊ ဘာသာ၊ နိုင်ငံသား၊ အဆင့်အတန်းနှင့် နိုင်ငံရေးအယူဝါဒ မခွဲခြားဘဲ အကူအညီ အလိုအပ်ဆုံးသူများကို ဦးစားပေး ကူညီစောင့်ရှောက်ခြင်း ဖြစ်ပါသည်။',
-                enDesc: 'It makes no discrimination as to nationality, race, religious beliefs, class or political opinions, being guided solely by needs and giving priority to the most urgent cases.',
-                icon: `<svg class="w-10 h-10 text-rcRed-600" viewBox="0 0 48 48" fill="none" stroke="currentColor" stroke-width="2.5" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true">
-                        <path d="M24 10v26M16 36h16M12 16h24"/>
-                        <path d="M12 16l-5 10h10l-5-10zM36 16l-5 10h10l-5-10z"/>
-                       </svg>`
-            },
-            {
-                key: 'Neutrality',
-                myTitle: 'ကြားနေခြင်း (Neutrality)',
-                enTitle: 'Neutrality',
-                myDesc: 'အားလုံး၏ ယုံကြည်ကိုးစားမှုကို ဆက်လက်ရရှိနိုင်ရန် ပဋိပက္ခများနှင့် နိုင်ငံရေး၊ လူမျိုးရေး၊ ဘာသာရေး အငြင်းပွားမှုများတွင် မည်သည့်ဘက်မှ မပါဝင်ဘဲ ကြားနေခြင်း ဖြစ်ပါသည်။',
-                enDesc: 'In order to continue to enjoy the confidence of all, the Movement may not take sides in hostilities or engage at any time in controversies of a political, racial, religious or ideological nature.',
-                icon: `<svg class="w-10 h-10 text-rcRed-600" viewBox="0 0 48 48" fill="currentColor" aria-hidden="true">
-                        <rect x="20" y="11" width="8" height="26" rx="1"/>
-                        <rect x="11" y="20" width="26" height="8" rx="1"/>
-                       </svg>`
-            },
-            {
-                key: 'Independence',
-                myTitle: 'လွတ်လပ်ခြင်း (Independence)',
-                enTitle: 'Independence',
-                myDesc: 'အစိုးရ၏ လူသားချင်းစာနာမှုဆိုင်ရာ အရန်အင်အားစုအဖြစ် ဆောင်ရွက်သော်လည်း ကြက်ခြေနီ အခြေခံမူများနှင့်အညီ လွတ်လပ်စွာ ရပ်တည်ဆောင်ရွက်ခြင်း ဖြစ်ပါသည်။',
-                enDesc: 'The Movement is independent. National Societies must always maintain their autonomy so that they may be able at all times to act in accordance with the principles of the Movement.',
-                icon: `<svg class="w-10 h-10 text-rcRed-600" viewBox="0 0 48 48" fill="none" stroke="currentColor" stroke-width="2.5" stroke-linecap="round" aria-hidden="true">
-                        <circle cx="24" cy="13" r="3.5" fill="currentColor" stroke="none"/>
-                        <path d="M24 18v11l-4 9M24 29l4 9" stroke-width="3"/>
-                        <path d="M13 15l22 18" stroke-width="2.5"/>
-                       </svg>`
-            },
-            {
-                key: 'Voluntary Service',
-                myTitle: 'စေတနာ့ဝန်ထမ်းအကျိုးဆောင်ခြင်း (Voluntary Service)',
-                enTitle: 'Voluntary Service',
-                myDesc: 'ကိုယ်ကျိုးအမြတ်အစွန်း တစ်စုံတစ်ရာ မမျှော်ကိုးဘဲ စေတနာသက်သက်ဖြင့် ကူညီဆောင်ရွက်သော လူသားချင်းစာနာမှု လှုပ်ရှားမှု ဖြစ်ပါသည်။',
-                enDesc: 'It is a voluntary relief movement not prompted in any manner by desire for gain.',
-                icon: `<svg class="w-10 h-10 text-rcRed-600" viewBox="0 0 48 48" fill="currentColor" aria-hidden="true">
-                        <path d="M24 26c-3.5-2.8-6.5-5.3-6.5-8.2 0-2.1 1.6-3.8 3.7-3.8 1.2 0 2.3.6 2.8 1.5.5-.9 1.6-1.5 2.8-1.5 2.1 0 3.7 1.7 3.7 3.8 0 2.9-3 5.4-6.5 8.2z"/>
-                        <path d="M12 24c1.8 0 3.2 1.3 3.5 3l1 5.5H21v3h-6.5c-1.5 0-2.8-1-3.1-2.5L10 26.2c-.2-1.2.7-2.2 2-2.2zm24 0c-1.8 0-3.2 1.3-3.5 3l-1 5.5H27v3h6.5c1.5 0 2.8-1 3.1-2.5l1.4-6.8c.2-1.2-.7-2.2-2-2.2z"/>
-                       </svg>`
-            },
-            {
-                key: 'Unity',
-                myTitle: 'စည်းလုံးညီညွတ်ခြင်း (Unity)',
-                enTitle: 'Unity',
-                myDesc: 'နိုင်ငံတစ်နိုင်ငံတွင် ကြက်ခြေနီ သို့မဟုတ် လခြမ်းနီအသင်း တစ်သင်းတည်းသာ ရှိရမည်ဖြစ်ပြီး လူတိုင်းပါဝင်ခွင့်ရှိကာ နိုင်ငံတစ်ဝန်းလုံးတွင် လုပ်ငန်းများ ဆောင်ရွက်ခြင်း ဖြစ်ပါသည်။',
-                enDesc: 'There can be only one Red Cross or Red Crescent Society in any one country. It must be open to all and carry on its humanitarian work throughout its territory.',
-                icon: `<svg class="w-10 h-10 text-rcRed-600" viewBox="0 0 48 48" fill="none" stroke="currentColor" stroke-width="2.5" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true">
-                        <path d="M12 23l6-6 6 5 6-5 6 6"/>
-                        <path d="M14 25l7 7c1.5 1.5 4.5 1.5 6 0l7-7"/>
-                        <path d="M19 28l3 3M22 25l4 4"/>
-                       </svg>`
-            },
-            {
-                key: 'Universality',
-                myTitle: 'ကမ္ဘာတစ်ဝန်း ပျံ့နှံ့ခြင်း (Universality)',
-                enTitle: 'Universality',
-                myDesc: 'ကမ္ဘာတစ်ဝန်းရှိ အမျိုးသားအသင်းအားလုံးသည် တန်းတူညီမျှ အဆင့်အတန်းရှိပြီး အချင်းချင်း အပြန်အလှန် ကူညီရန် တာဝန်ရှိကြပါသည်။',
-                enDesc: 'The International Red Cross and Red Crescent Movement, in which all Societies have equal status and share equal responsibilities and duties in helping each other, is worldwide.',
-                icon: `<svg class="w-10 h-10 text-rcRed-600" viewBox="0 0 48 48" fill="none" stroke="currentColor" stroke-width="2.2" aria-hidden="true">
-                        <circle cx="24" cy="24" r="13"/>
-                        <ellipse cx="24" cy="24" rx="6.5" ry="13"/>
-                        <path d="M11 24h26M13.5 17.5h21M13.5 30.5h21"/>
-                       </svg>`
+                id: "REQ-101",
+                patient: "ဦးမြင့်သိန်း (အသက် ၅၈ နှစ်)",
+                blood: "O+",
+                units: 2,
+                hospital: "သင်္ဃန်းကျွန်းစံပြဆေးရုံကြီး (ခွဲစိတ်ဆောင်)",
+                ward: "ကြီးပွါးရေးရပ်ကွက်",
+                phone: "09-421188990",
+                urgency: "အရေးပေါ် (ယနေ့အတွင်း)",
+                notes: "သွေးအရေးပေါ်လိုအပ်ပါသည်",
+                createdAt: "ယနေ့ နံနက် ၁၀:၃၀"
             }
         ];
 
-        const newsItems = [
-            {
-                id: 'n1',
-                my: {
-                    tag: 'သင်တန်းမှတ်တမ်း',
-                    date: 'နိုဝင်ဘာ ၂၀၂၆',
-                    title: 'အခြေခံ ရှေးဦးသူနာပြုစုခြင်း (BFA) သင်တန်း အောင်မြင်စွာ ဖွင့်လှစ်ပြီးစီးခြင်း',
-                    summary: 'သင်္ဃန်းကျွန်းမြို့နယ်အတွင်းရှိ လူငယ်များနှင့် ရပ်ရွာပြည်သူများအား အခြေခံ ရှေးဦးသူနာပြုစုခြင်း နည်းစနစ်များ သင်ကြားပေးခဲ့ပါသည်။',
-                    detail: 'သွေးထွက်ခြင်း ထိန်းချုပ်နည်း၊ အသက်ကယ် CPR နည်းစနစ်၊ အရိုးကျိုး/အဆစ်လွဲ ထိန်းသိမ်းနည်းနှင့် အရေးပေါ် လူနာသယ်ယူနည်းများကို လက်တွေ့ လေ့ကျင့် သင်ကြားပေးခဲ့ပါသည်။',
-                    more: 'အသေးစိတ် ဖတ်ရန်',
-                    less: 'ပြန်ပိတ်ရန်'
-                },
-                en: {
-                    tag: 'Training Update',
-                    date: 'Nov 2026',
-                    title: 'Basic First Aid (BFA) Community Training Completed',
-                    summary: 'Youth and community members in Thingangyun Township completed practical first aid sessions.',
-                    detail: 'Training covered bleeding control, CPR, fracture splinting, and safe emergency patient transport.',
-                    more: 'Read More',
-                    less: 'Show Less'
-                }
-            },
-            {
-                id: 'n2',
-                my: {
-                    tag: 'အရေးပေါ် ဝန်ဆောင်မှု',
-                    date: '၂၄/၇ ဝန်ဆောင်မှု',
-                    title: '၂၄ နာရီ အရေးပေါ် လူနာတင်ယာဉ်နှင့် ရှေးဦးသူနာပြု စောင့်ရှောက်မှု',
-                    summary: 'အရေးပေါ် ကျန်းမာရေးနှင့် ထိခိုက်ဒဏ်ရာရမှုများအတွက် ဖုန်း ၀၉၄၂၆၀၆၀၂၇၃ သို့ ဆက်သွယ်နိုင်ပါသည်။',
-                    detail: 'တာဝန်ကျ ကြက်ခြေနီ စေတနာ့ဝန်ထမ်း တပ်ဖွဲ့ဝင်များမှ အရေးပေါ် လူနာကူညီပို့ဆောင်ရေးနှင့် ရှေးဦးသူနာပြုစုမှုများကို အဆင်သင့် ဆောင်ရွက်လျက်ရှိပါသည်။',
-                    more: 'အသေးစိတ် ဖတ်ရန်',
-                    less: 'ပြန်ပိတ်ရန်'
-                },
-                en: {
-                    tag: 'Emergency EMS',
-                    date: '24/7 Service',
-                    title: 'Round-the-Clock Emergency Ambulance & First Aid',
-                    summary: 'Call 09-426060273 for urgent medical and injury assistance across Thingangyun Township.',
-                    detail: 'On-duty Red Cross brigade volunteers remain on standby for rapid first aid response and safe hospital transfer.',
-                    more: 'Read More',
-                    less: 'Show Less'
-                }
-            },
-            {
-                id: 'n3',
-                my: {
-                    tag: 'လူထုကျန်းမာရေး',
-                    date: 'ရပ်ရွာလှုပ်ရှားမှု',
-                    title: 'ရပ်ရွာကျန်းမာရေး အသိပညာပေးနှင့် ဘေးအန္တရာယ် ကြိုတင်ပြင်ဆင်ရေး',
-                    summary: 'ဘေးအန္တရာယ် ကြိုတင်ကာကွယ်ရေးနှင့် ကျန်းမာရေး အသိပညာပေး လုပ်ငန်းများကို ဆောင်ရွက်လျက်ရှိပါသည်။',
-                    detail: 'ရပ်ကွက်အလိုက် ဘေးကင်းလုံခြုံရေး အသိပညာပေးခြင်းနှင့် ကျန်းမာရေး စောင့်ရှောက်မှု လှုပ်ရှားမှုများကို ဆက်လက် ဆောင်ရွက်သွားမည် ဖြစ်ပါသည်။',
-                    more: 'အသေးစိတ် ဖတ်ရန်',
-                    less: 'ပြန်ပိတ်ရန်'
-                },
-                en: {
-                    tag: 'Community Health',
-                    date: 'Field Activity',
-                    title: 'Community Health Awareness & Disaster Preparedness',
-                    summary: 'Ongoing outreach supporting household safety, hygiene, and disaster readiness.',
-                    detail: 'Branch volunteers conduct ward-level awareness and preparedness activities in alignment with MRCS guidelines.',
-                    more: 'Read More',
-                    less: 'Show Less'
-                }
-            }
-        ];
+        let donors = JSON.parse(localStorage.getItem('tgy_rc_donors')) || DEFAULT_DONORS;
+        let emergencyRequests = JSON.parse(localStorage.getItem('tgy_rc_requests')) || DEFAULT_REQUESTS;
 
-        const i18n = {
-            my: {
-                brand_title: 'သင်္ဃန်းကျွန်းမြို့နယ်ကြက်ခြေနီအသင်းခွဲ',
-                brand_subtitle: 'Thingangyun Township Red Cross Branch',
-                emergency_label: '24/7 Emergency Ambulance',
-                nav_home: 'ပင်မစာမျက်နှာ',
-                nav_about: 'ကျွန်ုပ်တို့အကြောင်း',
-                nav_programs: 'လုပ်ငန်းစဉ်များ',
-                nav_news: 'သတင်းများ',
-                nav_join: 'ပူးပေါင်းပါဝင်ရန်',
-                nav_contact: 'ဆက်သွယ်ရန်',
-                hero_headline: 'လူသားချင်းစာနာမှု စိတ်ဓာတ်ဖြင့် ရပ်ရွာအကျိုး သယ်ပိုးဆောင်ရွက်လျက်ရှိသည်',
-                hero_subheadline: '(Serving Our Community Through the Power of Humanity)',
-                hero_btn_volunteer: 'စေတနာ့ဝန်ထမ်းအဖြစ် ပါဝင်ရန်',
-                hero_btn_programs: 'လုပ်ငန်းစဉ်များ ကြည့်ရှုရန်',
-                stat_1_num: '၅၀၀+',
-                stat_1_lbl: 'အရေးပေါ် လူနာကူညီပို့ဆောင်မှုများ',
-                stat_2_num: '၁,၂၀၀+',
-                stat_2_lbl: 'ရှေးဦးသူနာပြုစုခြင်း သင်တန်းဆင်းများ',
-                stat_3_num: '၁၅၀+',
-                stat_3_lbl: 'တက်ကြွစေတနာ့ဝန်ထမ်း တပ်ဖွဲ့ဝင်များ',
-                stat_4_num: '၂၄/၇',
-                stat_4_lbl: 'အရေးပေါ် တုံ့ပြန်ဆောင်ရွက်မှု',
-                principles_heading: 'ကြက်ခြေနီအခြေခံမူ (၇) ချက်',
-                prog_kicker: 'Our Work',
-                prog_title: 'အဓိက လုပ်ငန်းစဉ်များ',
-                prog_subtitle: 'သင်္ဃန်းကျွန်းမြို့နယ်အတွင်း လူသားချင်းစာနာထောက်ထားမှုနှင့် အရေးပေါ် ကယ်ဆယ်ရေး ဝန်ဆောင်မှုများ',
-                p1_title: 'ရှေးဦးသူနာပြုစုခြင်းနှင့် EMS',
-                p1_desc: '၂၄ နာရီ အရေးပေါ် လူနာတင်ယာဉ် ဝန်ဆောင်မှုနှင့် မြေပြင် ရှေးဦးသူနာပြုစုပေးခြင်း။',
-                p2_title: 'BFA ရှေးဦးသူနာပြု သင်တန်း',
-                p2_desc: 'ရပ်ရွာပြည်သူများ၊ ကျောင်းသားလူငယ်များနှင့် လုပ်ငန်းခွင်များအတွက် အခြေခံ ရှေးဦးသူနာပြုစုခြင်း သင်တန်းများ ပို့ချခြင်း။',
-                p3_title: 'ဘေးအန္တရာယ် ကြိုတင်ပြင်ဆင်ရေး',
-                p3_desc: 'သဘာဝဘေးအန္တရာယ် ကြိုတင်ကာကွယ်ရေး၊ အရေးပေါ် တုံ့ပြန်ကယ်ဆယ်ရေးနှင့် ကယ်ဆယ်ရေးပစ္စည်း ဖြန့်ဝေခြင်း။',
-                p4_title: 'လူထုကျန်းမာရေးနှင့် သွေးလှူပွဲ',
-                p4_desc: 'ရပ်ရွာကျန်းမာရေး အသိပညာပေးခြင်း၊ သန့်ရှင်းရေး လှုပ်ရှားမှုများနှင့် စုပေါင်းသွေးလှူဒါန်းပွဲများ စီစဉ်ခြင်း။',
-                news_kicker: 'News & Updates',
-                news_title: 'နောက်ဆုံးရ သတင်းနှင့် မြေပြင်မှတ်တမ်းများ',
-                join_kicker: 'Get Involved',
-                join_title: 'စေတနာ့ဝန်ထမ်းနှင့် BFA သင်တန်း လျှောက်လွှာ',
-                join_subtitle: 'သင်္ဃန်းကျွန်းမြို့နယ်ကြက်ခြေနီအသင်းခွဲတွင် စေတနာ့ဝန်ထမ်းအဖြစ် ပါဝင်ရန် သို့မဟုတ် BFA သင်တန်းတက်ရောက်ရန် လျှောက်ထားနိုင်ပါသည်။',
-                tab_vol: 'စေတနာ့ဝန်ထမ်း လျှောက်လွှာ',
-                tab_trn: 'BFA သင်တန်း လျှောက်လွှာ',
-                lbl_name: 'အမည် အပြည့်အစုံ *',
-                lbl_phone: 'ဖုန်းနံပါတ် *',
-                lbl_ward: 'ရပ်ကွက် / နေရပ်လိပ်စာ *',
-                lbl_vol_opt: 'ပါဝင်လိုသည့် ကဏ္ဍ',
-                lbl_trn_opt: 'တက်ရောက်လိုသည့် သင်တန်းအချိန်',
-                lbl_notes: 'မှတ်ချက် / အတွေ့အကြုံ (ရှိပါက)',
-                btn_submit: 'လျှောက်လွှာ ပေးပို့မည်',
-                err_req: 'ကျေးဇူးပြု၍ အမည်၊ ဖုန်းနံပါတ်နှင့် ရပ်ကွက်/နေရပ်လိပ်စာတို့ကို ဖြည့်သွင်းပါ။',
-                err_phone: 'ကျေးဇူးပြု၍ မှန်ကန်သော ဖုန်းနံပါတ် ထည့်သွင်းပါ။',
-                ok_vol_title: 'စေတနာ့ဝန်ထမ်း လျှောက်လွှာ လက်ခံရရှိပါသည်',
-                ok_trn_title: 'BFA သင်တန်း လျှောက်လွှာ လက်ခံရရှိပါသည်',
-                ok_prefix: 'သင်္ဃန်းကျွန်းမြို့နယ်ကြက်ခြေနီအသင်းခွဲသို့ လျှောက်လွှာ ပေးပို့ပြီးပါပြီ။ လျှောက်ထားသူ - ',
-                ok_suffix: '။ တာဝန်ရှိသူများမှ ပြန်လည်ဆက်သွယ်ပေးပါမည်။',
-                ok_reset: 'နောက်ထပ် လျှောက်လွှာ ဖြည့်သွင်းရန်',
-                footer_address: 'အမှတ်(၅၂၄)၊ ဘုရင့်နောင်(၁)လမ်း၊ ကြီးပွါးရေးရပ်ကွက်၊ သင်္ဃန်းကျွန်းမြို့နယ်၊ ရန်ကုန်တိုင်းဒေသကြီး'
-            },
-            en: {
-                brand_title: 'Thingangyun Township Red Cross Branch',
-                brand_subtitle: 'Myanmar Red Cross Society',
-                emergency_label: '24/7 Emergency Ambulance',
-                nav_home: 'Home',
-                nav_about: 'About Us',
-                nav_programs: 'Our Work',
-                nav_news: 'News',
-                nav_join: 'Get Involved',
-                nav_contact: 'Contact Us',
-                hero_headline: 'Serving Our Community Through the Power of Humanity',
-                hero_subheadline: 'Thingangyun Township Red Cross Branch delivers impartial first aid, emergency ambulance response, and community health support.',
-                hero_btn_volunteer: 'Join as a Volunteer',
-                hero_btn_programs: 'Explore Our Work',
-                stat_1_num: '500+',
-                stat_1_lbl: 'Emergency Ambulance Responses',
-                stat_2_num: '1,200+',
-                stat_2_lbl: 'Basic First Aid Graduates',
-                stat_3_num: '150+',
-                stat_3_lbl: 'Active Red Cross Volunteers',
-                stat_4_num: '24/7',
-                stat_4_lbl: 'Emergency Response Readiness',
-                principles_heading: 'The Seven Fundamental Principles',
-                prog_kicker: 'Our Work',
-                prog_title: 'Core Humanitarian Programs',
-                prog_subtitle: 'Impartial emergency response, first aid training, and community resilience across Thingangyun Township',
-                p1_title: 'First Aid & EMS',
-                p1_desc: '24/7 emergency ambulance transport and rapid on-site first aid assistance.',
-                p2_title: 'Basic First Aid (BFA) Training',
-                p2_desc: 'Certified basic first aid training courses for residents, students, and workplaces.',
-                p3_title: 'Disaster Preparedness',
-                p3_desc: 'Community disaster risk reduction, emergency rescue, and relief distribution.',
-                p4_title: 'Community Health & Blood Drives',
-                p4_desc: 'Public health education, hygiene campaigns, and voluntary blood donation drives.',
-                news_kicker: 'News & Updates',
-                news_title: 'Latest News & Field Updates',
-                join_kicker: 'Get Involved',
-                join_title: 'Volunteer & BFA Training Registration',
-                join_subtitle: 'Apply to serve as a Red Cross volunteer or register for a Basic First Aid (BFA) course with Thingangyun Township Red Cross Branch.',
-                tab_vol: 'Volunteer Application',
-                tab_trn: 'BFA Training Application',
-                lbl_name: 'Full Name *',
-                lbl_phone: 'Phone Number *',
-                lbl_ward: 'Ward / Address *',
-                lbl_vol_opt: 'Preferred Service Area',
-                lbl_trn_opt: 'Preferred Training Batch',
-                lbl_notes: 'Notes / Experience (Optional)',
-                btn_submit: 'Submit Application',
-                err_req: 'Please complete your full name, phone number, and ward/address.',
-                err_phone: 'Please enter a valid phone number.',
-                ok_vol_title: 'Volunteer Application Received',
-                ok_trn_title: 'BFA Training Application Received',
-                ok_prefix: 'Thingangyun Township Red Cross Branch has received your application for ',
-                ok_suffix: '. Our team will contact you shortly.',
-                ok_reset: 'Submit Another Application',
-                footer_address: 'No. (524), Bayintnaung (1st) Street, Gyi Pwar Yay Ward, Thingangyun Township, Yangon Region'
-            }
+        const DEFAULT_TELEGRAM_CONFIG = {
+            botToken: '9037419888:AAER1sDrlab4w8MrQyLChK0UOOh6jw5U7nY',
+            chatId: '-1005658811908',
+            notifyOnDonor: true,
+            notifyOnEmergency: true,
+            autoSendOnSubmit: true,
+            gsheetUrl: 'https://script.google.com/macros/s/AKfycbzN4TxpgtkBu_uSyWMT7CvyE7K0Djrsj_NYucpMZCTjp6rqYSijpXhk5U9KY5cSTuI1/exec',
+            adminPassword: ''
         };
 
-        const selectOptions = {
-            volunteer: {
-                my: [
-                    'ရှေးဦးသူနာပြုစုခြင်းနှင့် လူနာတင်ယာဉ် (First Aid & EMS)',
-                    'ဘေးအန္တရာယ် ကြိုတင်ပြင်ဆင်ရေးနှင့် တုံ့ပြန်ရေး',
-                    'လူထုကျန်းမာရေးနှင့် သွေးလှူဒါန်းခြင်း',
-                    'လူငယ်နှင့် ရပ်ရွာအသိပညာပေး လုပ်ငန်းများ'
-                ],
-                en: [
-                    'First Aid & Ambulance (EMS)',
-                    'Disaster Preparedness & Response',
-                    'Community Health & Blood Drives',
-                    'Youth & Community Outreach'
-                ]
-            },
-            training: {
-                my: [
-                    'စနေ၊ တနင်္ဂနွေ သင်တန်းအုပ်စု (Weekend Batch)',
-                    'ကြားရက် သင်တန်းအုပ်စု (Weekday Batch)',
-                    'အဖွဲ့အစည်း / လုပ်ငန်းခွင် အထူးသင်တန်း'
-                ],
-                en: [
-                    'Weekend Batch (Sat & Sun)',
-                    'Weekday Batch',
-                    'Group / Workplace Training'
-                ]
+        const DEFAULT_ADMIN_PASSWORD = 'tgkn2026';
+        let pendingAdminTab = 'DIRECTORY';
+        let isAdminUnlockedThisSession = false;
+
+        function getActiveAdminPassword() {
+            const customPass = (integrationConfig.adminPassword || '').trim();
+            return customPass || DEFAULT_ADMIN_PASSWORD;
+        }
+
+        function openAdminPasswordModal(targetTab = 'DIRECTORY') {
+            pendingAdminTab = targetTab;
+            const modal = document.getElementById('admin-password-modal');
+            const input = document.getElementById('admin-password-input');
+            const errEl = document.getElementById('admin-password-error');
+            if (!modal) return;
+            if (errEl) {
+                errEl.classList.add('hidden');
+                errEl.textContent = '';
             }
-        };
-
-        function renderPrinciples() {
-            const row = document.getElementById('principles-row');
-            if (!row) return;
-            row.innerHTML = '';
-
-            principles.forEach((item, idx) => {
-                const isSelected = idx === activePrinciple;
-                const btn = document.createElement('button');
-                btn.type = 'button';
-                btn.className = 'group flex flex-col items-center gap-2.5 focus:outline-none cursor-pointer';
-                btn.setAttribute('aria-selected', String(isSelected));
-                btn.onclick = () => {
-                    activePrinciple = idx;
-                    renderPrinciples();
-                };
-
-                const circle = document.createElement('div');
-                circle.className = isSelected
-                    ? 'w-20 h-20 rounded-full border-2 border-rcRed-600 bg-rcRed-50 ring-4 ring-rcRed-600/15 flex items-center justify-center transition'
-                    : 'w-20 h-20 rounded-full border-2 border-rcRed-600 bg-white group-hover:bg-rcRed-50 flex items-center justify-center transition';
-                circle.innerHTML = item.icon;
-
-                const label = document.createElement('span');
-                label.className = isSelected
-                    ? 'text-xs sm:text-sm font-extrabold text-rcRed-600 text-center'
-                    : 'text-xs sm:text-sm font-bold text-slate-900 group-hover:text-rcRed-600 text-center transition';
-                label.textContent = item.key;
-
-                btn.append(circle, label);
-                row.appendChild(btn);
-            });
-
-            const current = principles[activePrinciple] || principles[0];
-            document.getElementById('prin-badge').textContent = String(activePrinciple + 1);
-            document.getElementById('prin-title').textContent = currentLang === 'my' ? current.myTitle : current.enTitle;
-            document.getElementById('prin-desc').textContent = currentLang === 'my' ? current.myDesc : current.enDesc;
-        }
-
-        function renderNews() {
-            const grid = document.getElementById('news-grid');
-            if (!grid) return;
-            grid.innerHTML = '';
-
-            newsItems.forEach(item => {
-                const content = item[currentLang] || item.my;
-                const isOpen = openNewsIds.has(item.id);
-
-                const card = document.createElement('article');
-                card.className = 'bg-slate-50 rounded-2xl border border-slate-200/90 p-6 flex flex-col justify-between space-y-4 hover:shadow-md transition';
-
-                const top = document.createElement('div');
-                top.className = 'space-y-2.5';
-
-                const meta = document.createElement('div');
-                meta.className = 'flex items-center justify-between text-xs font-bold';
-                meta.innerHTML = `<span class="px-2.5 py-1 rounded-full bg-rcRed-50 text-rcRed-600">${content.tag}</span><span class="text-slate-500">${content.date}</span>`;
-
-                const title = document.createElement('h3');
-                title.className = 'text-lg font-bold text-slate-900 leading-snug';
-                title.textContent = content.title;
-
-                const summary = document.createElement('p');
-                summary.className = 'text-sm text-slate-600 myanmar-prose';
-                summary.textContent = content.summary;
-
-                top.append(meta, title, summary);
-
-                if (isOpen) {
-                    const detail = document.createElement('p');
-                    detail.className = 'text-sm text-slate-700 bg-white p-3.5 rounded-xl border border-slate-200 myanmar-prose';
-                    detail.textContent = content.detail;
-                    top.appendChild(detail);
-                }
-
-                const btn = document.createElement('button');
-                btn.type = 'button';
-                btn.className = 'text-sm font-bold text-rcRed-600 hover:underline self-start cursor-pointer';
-                btn.textContent = isOpen ? content.less : content.more;
-                btn.onclick = () => {
-                    if (openNewsIds.has(item.id)) {
-                        openNewsIds.delete(item.id);
-                    } else {
-                        openNewsIds.add(item.id);
-                    }
-                    renderNews();
-                };
-
-                card.append(top, btn);
-                grid.appendChild(card);
-            });
-        }
-
-        function switchTab(mode) {
-            const safeMode = mode === 'training' ? 'training' : 'volunteer';
-            document.getElementById('join-mode').value = safeMode;
-
-            const tabVol = document.getElementById('tab-volunteer');
-            const tabTrn = document.getElementById('tab-training');
-            const lblOpt = document.getElementById('lbl-option');
-            const dict = i18n[currentLang];
-
-            if (safeMode === 'volunteer') {
-                tabVol.className = 'py-2.5 px-3 rounded-lg text-xs sm:text-sm font-bold bg-rcRed-600 text-white shadow-xs transition cursor-pointer';
-                tabTrn.className = 'py-2.5 px-3 rounded-lg text-xs sm:text-sm font-bold text-slate-700 hover:text-slate-900 transition cursor-pointer';
-                lblOpt.textContent = dict.lbl_vol_opt;
-            } else {
-                tabTrn.className = 'py-2.5 px-3 rounded-lg text-xs sm:text-sm font-bold bg-rcRed-600 text-white shadow-xs transition cursor-pointer';
-                tabVol.className = 'py-2.5 px-3 rounded-lg text-xs sm:text-sm font-bold text-slate-700 hover:text-slate-900 transition cursor-pointer';
-                lblOpt.textContent = dict.lbl_trn_opt;
+            if (input) {
+                input.value = '';
             }
-
-            populateOptions();
+            modal.classList.remove('hidden');
+            modal.classList.add('flex');
+            if (typeof lucide !== 'undefined' && lucide.createIcons) {
+                lucide.createIcons();
+            }
+            setTimeout(() => input && input.focus(), 50);
         }
 
-        function populateOptions() {
-            const mode = document.getElementById('join-mode').value || 'volunteer';
-            const sel = document.getElementById('inp-option');
-            if (!sel) return;
-
-            const prev = sel.selectedIndex >= 0 ? sel.selectedIndex : 0;
-            const list = (selectOptions[mode] && selectOptions[mode][currentLang]) || selectOptions.volunteer.my;
-
-            sel.innerHTML = '';
-            list.forEach((txt, idx) => {
-                const o = document.createElement('option');
-                o.value = String(idx);
-                o.textContent = txt;
-                sel.appendChild(o);
-            });
-            sel.selectedIndex = Math.min(prev, list.length - 1);
+        function closeAdminPasswordModal() {
+            const modal = document.getElementById('admin-password-modal');
+            if (!modal) return;
+            modal.classList.add('hidden');
+            modal.classList.remove('flex');
         }
 
-        function handleJoinSubmit(e) {
+        function verifyAdminPassword(e) {
             e.preventDefault();
-            const errEl = document.getElementById('form-error');
-            errEl.classList.add('hidden');
-            errEl.textContent = '';
+            const input = document.getElementById('admin-password-input');
+            const errEl = document.getElementById('admin-password-error');
+            const entered = (input?.value || '').trim();
+            const expected = getActiveAdminPassword();
+
+            if (entered === expected) {
+                isAdminUnlockedThisSession = true;
+                closeAdminPasswordModal();
+                showAdminModalDirect(pendingAdminTab);
+                showToast("Admin စီမံခန့်ခွဲမှု စာမျက်နှာသို့ ဝင်ရောက်ပြီးပါပြီ။");
+            } else if (errEl) {
+                errEl.textContent = "Password မှားယွင်းနေပါသည်။ ထပ်မံစမ်းသပ်ကြည့်ပါ။";
+                errEl.classList.remove('hidden');
+                input?.select();
+            }
+        }
+
+        function lockAdminSession() {
+            isAdminUnlockedThisSession = false;
+            closeAdminModal();
+            showToast("Admin Session ကို Lock ချပြီးပါပြီ။");
+        }
+
+        function loadSavedTelegramConfig() {
+            const raw = JSON.parse(localStorage.getItem('tgy_rc_config')) || {};
+            return {
+                botToken: (raw.botToken ?? raw.tgToken ?? DEFAULT_TELEGRAM_CONFIG.botToken).trim(),
+                chatId: (raw.chatId ?? raw.tgChat ?? DEFAULT_TELEGRAM_CONFIG.chatId).trim(),
+                notifyOnDonor: raw.notifyOnDonor !== undefined ? Boolean(raw.notifyOnDonor) : DEFAULT_TELEGRAM_CONFIG.notifyOnDonor,
+                notifyOnEmergency: raw.notifyOnEmergency !== undefined ? Boolean(raw.notifyOnEmergency) : DEFAULT_TELEGRAM_CONFIG.notifyOnEmergency,
+                autoSendOnSubmit: raw.autoSendOnSubmit !== undefined ? Boolean(raw.autoSendOnSubmit) : DEFAULT_TELEGRAM_CONFIG.autoSendOnSubmit,
+                gsheetUrl: (raw.gsheetUrl ?? DEFAULT_TELEGRAM_CONFIG.gsheetUrl).trim(),
+                adminPassword: (raw.adminPassword ?? DEFAULT_TELEGRAM_CONFIG.adminPassword).trim()
+            };
+        }
+
+        let integrationConfig = loadSavedTelegramConfig();
+        let telegramDeliveryLogs = JSON.parse(localStorage.getItem('tgy_rc_tg_logs')) || [];
+
+        function persistTelegramConfig() {
+            localStorage.setItem('tgy_rc_config', JSON.stringify({
+                ...integrationConfig,
+                tgToken: integrationConfig.botToken,
+                tgChat: integrationConfig.chatId
+            }));
+        }
+
+        function appendTelegramDeliveryLog(entry) {
+            telegramDeliveryLogs.unshift({
+                id: 'LOG-' + Date.now() + '-' + Math.floor(Math.random() * 1000),
+                timestamp: new Date().toLocaleString('my-MM'),
+                ...entry
+            });
+            if (telegramDeliveryLogs.length > 30) {
+                telegramDeliveryLogs = telegramDeliveryLogs.slice(0, 30);
+            }
+            localStorage.setItem('tgy_rc_tg_logs', JSON.stringify(telegramDeliveryLogs));
+            renderTelegramDeliveryLogs();
+        }
+
+        function clearTelegramDeliveryLogs() {
+            telegramDeliveryLogs = [];
+            localStorage.setItem('tgy_rc_tg_logs', JSON.stringify(telegramDeliveryLogs));
+            renderTelegramDeliveryLogs();
+            showToast("Telegram ပို့ဆောင်မှု မှတ်တမ်းကို ရှင်းလင်းပြီးပါပြီ။");
+        }
+
+        function renderTelegramDeliveryLogs() {
+            const listEl = document.getElementById('tg-delivery-log-list');
+            if (!listEl) return;
+
+            if (telegramDeliveryLogs.length === 0) {
+                listEl.innerHTML = `<div class="p-3 rounded-xl bg-white border border-slate-200 text-slate-500 text-center">Telegram ပို့ဆောင်မှု မှတ်တမ်း မရှိသေးပါ။</div>`;
+                return;
+            }
+
+            listEl.innerHTML = telegramDeliveryLogs.map(item => {
+                const badgeClass = item.status === 'SENT'
+                    ? 'bg-emerald-100 text-emerald-800 border-emerald-200'
+                    : item.status === 'QUEUED'
+                        ? 'bg-amber-100 text-amber-800 border-amber-200'
+                        : 'bg-crimson-100 text-crimson-800 border-crimson-200';
+                const statusLabel = item.status === 'SENT'
+                    ? 'ပို့ပြီးပါပြီ (SENT)'
+                    : item.status === 'QUEUED'
+                        ? 'စောင့်ဆိုင်း / မပို့ရသေးပါ (QUEUED)'
+                        : 'မအောင်မြင်ပါ (FAILED)';
+                return `
+                    <div class="p-2.5 rounded-xl bg-white border border-slate-200 space-y-1">
+                        <div class="flex items-center justify-between gap-2">
+                            <span class="font-bold text-slate-800">${escapeHtml(item.label)}</span>
+                            <span class="px-2 py-0.5 rounded-full text-[10px] font-bold border ${badgeClass}">${statusLabel}</span>
+                        </div>
+                        <p class="text-[11px] text-slate-600 myanmar-text">${escapeHtml(item.detail)}</p>
+                        <p class="text-[10px] text-slate-400">${escapeHtml(item.timestamp)}</p>
+                    </div>
+                `;
+            }).join('');
+        }
+        // Donor Registration Submit & Digital Donor Card Preview
+        async function handleDonorSubmit(e) {
+            e.preventDefault();
+            const newDonor = {
+                id: "TGY-" + String(donors.length + 1).padStart(3, '0'),
+                name: document.getElementById('reg-name').value.trim(),
+                phone: document.getElementById('reg-phone').value.trim(),
+                age: parseInt(document.getElementById('reg-age').value, 10),
+                gender: document.getElementById('reg-gender').value,
+                blood: document.getElementById('reg-blood').value,
+                ward: document.getElementById('reg-ward').value,
+                lastDonation: document.getElementById('reg-last-date').value,
+                firstTime: document.getElementById('reg-first-time').checked
+            };
+
+            donors.unshift(newDonor);
+            saveState();
+
+            const status = checkDonorEligibility(newDonor);
+            const eligibilityLabel = status.eligible
+                ? "လှူဒါန်းနိုင်သည် (ရက် ၁၂၀ ပြည့်)"
+                : `နောက်ထပ် ${status.remainingDays} ရက်လိုသေးသည်`;
+            const lastDateLabel = newDonor.firstTime || !newDonor.lastDonation
+                ? "နောက်ဆုံးလှူရက်: ပထမဆုံးအကြိမ်"
+                : `နောက်ဆုံးလှူရက်: ${newDonor.lastDonation}`;
+
+            document.getElementById('card-blood-badge').textContent = newDonor.blood;
+            document.getElementById('card-name').textContent = newDonor.name;
+            document.getElementById('card-ward').textContent = newDonor.ward;
+            document.getElementById('card-eligibility').textContent = eligibilityLabel;
+            document.getElementById('card-id').textContent = `ID: ${newDonor.id}`;
+            document.getElementById('card-last-date').textContent = lastDateLabel;
+
+            const tgBanner = document.getElementById('donor-card-tg-status');
+            tgBanner.className = "p-3 rounded-2xl text-xs font-medium text-left myanmar-text bg-sky-50 border border-sky-200 text-sky-900";
+            tgBanner.textContent = "Admin Telegram သို့ စာရင်းသွင်းမှု အကြောင်းကြားနေပါသည်...";
+
+            const modal = document.getElementById('donor-card-modal');
+            modal.classList.remove('hidden');
+            modal.classList.add('flex');
+
+            e.target.reset();
+            document.getElementById('reg-last-date').disabled = false;
+            document.getElementById('reg-last-date').classList.remove('bg-slate-100', 'opacity-60');
+
+            const msg = formatDonorTelegramMessage(newDonor);
+            const result = await sendExternalNotification('NEW_DONOR', newDonor, msg);
+
+            if (result.status === 'SENT') {
+                tgBanner.className = "p-3 rounded-2xl text-xs font-semibold text-left myanmar-text bg-emerald-50 border border-emerald-200 text-emerald-900";
+                tgBanner.textContent = "✓ Admin Telegram Group သို့ သွေးလှူရှင်စာရင်း ပို့ပြီးပါပြီ။";
+            } else if (result.status === 'QUEUED') {
+                tgBanner.className = "p-3 rounded-2xl text-xs font-medium text-left myanmar-text bg-amber-50 border border-amber-200 text-amber-900";
+                tgBanner.textContent = `• ${result.detail} (Admin > Telegram Bot ဆက်တင်တွင် Bot Token နှင့် Chat ID ထည့်သွင်းနိုင်ပါသည်)`;
+            } else {
+                tgBanner.className = "p-3 rounded-2xl text-xs font-medium text-left myanmar-text bg-crimson-50 border border-crimson-200 text-crimson-900";
+                tgBanner.textContent = `⚠ Telegram ပို့ဆောင်မှု မအောင်မြင်ပါ: ${result.detail}`;
+            }
+        }
+
+        function closeDonorCardModal() {
+            const modal = document.getElementById('donor-card-modal');
+            modal.classList.add('hidden');
+            modal.classList.remove('flex');
+        }
+
+        // Emergency Blood Request Submitted Directly to Admin Team
+        async function handleEmergencySubmit(e) {
+            e.preventDefault();
+            const newReq = {
+                id: "REQ-" + Math.floor(100 + Math.random() * 900),
+                patient: document.getElementById('em-patient').value.trim(),
+                blood: document.getElementById('em-blood').value,
+                units: document.getElementById('em-units').value,
+                hospital: document.getElementById('em-hospital').value.trim(),
+                ward: document.getElementById('em-ward').value,
+                phone: document.getElementById('em-phone').value.trim(),
+                urgency: document.getElementById('em-urgency').value,
+                notes: document.getElementById('em-notes').value.trim(),
+                createdAt: "ယခုလေးတင်"
+            };
+
+            emergencyRequests.unshift(newReq);
+            saveState();
+            updateAdminRequestBadge();
+
+            const summaryBox = document.getElementById('emergency-submitted-box');
+            const summaryText = document.getElementById('emergency-submitted-summary');
+            const tgBadge = document.getElementById('emergency-tg-delivery-badge');
+            summaryText.textContent = `လူနာ "${newReq.patient}" အတွက် သွေးအုပ်စု ${newReq.blood} (${newReq.units} အိတ်)၊ ${newReq.hospital} (${newReq.ward}) တောင်းခံချက်ကို Admin အဖွဲ့ထံ ပေးပို့ပြီးပါပြီ။`;
+            tgBadge.className = "inline-flex items-center gap-1.5 px-3 py-1 rounded-xl text-xs font-bold bg-sky-50 text-sky-900 border border-sky-200";
+            tgBadge.textContent = "Telegram အကြောင်းကြားချက် ပို့နေပါသည်...";
+            summaryBox.classList.remove('hidden');
+
+            e.target.reset();
+            document.getElementById('em-hospital').value = "သင်္ဃန်းကျွန်းစံပြဆေးရုံကြီး";
+            showToast("အရေးပေါ်သွေးတောင်းခံချက်ကို Admin အဖွဲ့ထံ ပို့ပြီးပါပြီ။");
+
+            const msg = formatEmergencyTelegramMessage(newReq);
+            const result = await sendExternalNotification('EMERGENCY_REQUEST', newReq, msg);
+
+            if (result.status === 'SENT') {
+                tgBadge.className = "inline-flex items-center gap-1.5 px-3 py-1 rounded-xl text-xs font-bold bg-emerald-100 text-emerald-900 border border-emerald-300";
+                tgBadge.textContent = "✓ Telegram သို့ ပို့ပြီးပါပြီ (Admin Group Delivered)";
+            } else if (result.status === 'QUEUED') {
+                tgBadge.className = "inline-flex items-center gap-1.5 px-3 py-1 rounded-xl text-xs font-bold bg-amber-100 text-amber-900 border border-amber-300";
+                tgBadge.textContent = `• ${result.detail}`;
+            } else {
+                tgBadge.className = "inline-flex items-center gap-1.5 px-3 py-1 rounded-xl text-xs font-bold bg-crimson-100 text-crimson-900 border border-crimson-300";
+                tgBadge.textContent = `⚠ Telegram မအောင်မြင်ပါ: ${result.detail}`;
+            }
+        }
+
+        async function triggerDirectAdminTelegramAlert() {
+            const statusNote = document.getElementById('user-tg-status-note');
+            const alertMsg = [
+                "🚨 အရေးပေါ်သွေးအကူအညီ တောင်းခံမှု (User Quick Alert)",
+                "🏛 သင်္ဃန်းကျွန်းမြို့နယ်ကြက်ခြေနီအသင်းခွဲ",
+                "━━━━━━━━━━━━━━━",
+                "• Website မှ အရေးပေါ်သွေးတောင်းခံရန် နှိပ်ထားပါသည်။",
+                "• Admin ဖုန်း: ၀၉၄၂၆၀၆၀၂၇၃",
+                "• Admin အဖွဲ့မှ လူနာရှင်နှင့် အမြန်ဆုံး ဆက်သွယ်ကူညီပေးပါရန်။"
+            ].join("\n");
+
+            const result = await sendExternalNotification('EMERGENCY_REQUEST', { source: 'user_button' }, alertMsg);
+            if (result.status === 'SENT') {
+                statusNote.className = "p-3 rounded-xl text-xs font-semibold myanmar-text bg-emerald-50 text-emerald-900 border border-emerald-200";
+                statusNote.textContent = "✓ သင်္ဃန်းကျွန်းမြို့နယ်ကြက်ခြေနီအသင်းခွဲ Admin Telegram အဖွဲ့သို့ အရေးပေါ် အသိပေးပို့ပြီးပါပြီ။";
+            } else if (result.status === 'QUEUED') {
+                statusNote.className = "p-3 rounded-xl text-xs font-medium myanmar-text bg-amber-50 text-amber-900 border border-amber-200";
+                statusNote.textContent = `• ${result.detail} — Admin ဖုန်း ၀၉၄၂၆၀၆၀၂၇၃ သို့ တိုက်ရိုက်ခေါ်ဆိုနိုင်ပါသည်။`;
+            } else {
+                statusNote.className = "p-3 rounded-xl text-xs font-medium myanmar-text bg-crimson-50 text-crimson-900 border border-crimson-200";
+                statusNote.textContent = `⚠ Telegram ပို့ဆောင်မှု မအောင်မြင်ပါ (${result.detail})။ Admin ဖုန်း ၀၉၄၂၆၀၆၀၂၇၃ သို့ တိုက်ရိုက်ဆက်သွယ်ပါ။`;
+            }
+            statusNote.classList.remove('hidden');
+        }
+
+        function renderAdminStats() {
+            const total = donors.length;
+            const eligibleCount = donors.filter(d => checkDonorEligibility(d).eligible).length;
+            const waitingCount = total - eligibleCount;
+            document.getElementById('admin-total-donors').textContent = total;
+            document.getElementById('admin-eligible-donors').textContent = eligibleCount;
+            document.getElementById('admin-waiting-donors').textContent = waitingCount;
+        }
+
+        function renderAdminDirectory() {
+            const wardFilter = document.getElementById('admin-ward-filter').value;
+            const statusFilter = document.getElementById('admin-status-filter').value;
+            const searchQuery = document.getElementById('admin-search-input').value.trim().toLowerCase();
+
+            const filtered = donors.filter(donor => {
+                const st = checkDonorEligibility(donor);
+                if (adminBloodFilter !== "ALL" && donor.blood !== adminBloodFilter) return false;
+                if (wardFilter !== "ALL" && donor.ward !== wardFilter) return false;
+                if (statusFilter === "ELIGIBLE" && !st.eligible) return false;
+                if (statusFilter === "WAITING" && st.eligible) return false;
+                if (searchQuery && !donor.name.toLowerCase().includes(searchQuery) && !donor.phone.includes(searchQuery)) return false;
+                return true;
+            });
+
+            document.getElementById('admin-directory-count').textContent = `ပြသနေသော စာရင်း: ${filtered.length} ဦး`;
+
+            const grid = document.getElementById('admin-donor-grid');
+            const emptyEl = document.getElementById('admin-empty-state');
+
+            if (filtered.length === 0) {
+                grid.innerHTML = '';
+                emptyEl.classList.remove('hidden');
+                return;
+            }
+
+            emptyEl.classList.add('hidden');
+            grid.innerHTML = filtered.map(donor => {
+                const st = checkDonorEligibility(donor);
+                const badgeHtml = st.eligible
+                    ? `<span class="inline-flex items-center gap-1 px-2.5 py-1 rounded-full bg-emerald-50 text-emerald-700 border border-emerald-200 text-[11px] font-bold">
+                        <span class="w-1.5 h-1.5 rounded-full bg-emerald-600"></span> လှူဒါန်းနိုင်သည် (၁၂၀ ရက်ပြည့်)
+                       </span>`
+                    : `<span class="inline-flex items-center gap-1 px-2.5 py-1 rounded-full bg-amber-50 text-amber-800 border border-amber-200 text-[11px] font-bold">
+                        <i data-lucide="clock" class="w-3 h-3"></i> နောက်ထပ် ${st.remainingDays} ရက်လိုသေးသည်
+                       </span>`;
+
+                const lastDateText = donor.firstTime || !donor.lastDonation
+                    ? "ပထမဆုံးအကြိမ် လှူဒါန်းမည့်သူ"
+                    : `နောက်ဆုံးလှူရက်: ${donor.lastDonation}`;
+
+                return `
+                    <div class="rounded-2xl border border-slate-200 bg-white p-4 shadow-sm flex flex-col justify-between space-y-3">
+                        <div>
+                            <div class="flex items-start justify-between gap-2">
+                                <div class="flex items-center gap-3">
+                                    <div class="w-11 h-11 rounded-xl bg-crimson-50 border border-crimson-100 text-crimson-700 flex items-center justify-center font-extrabold text-base shrink-0">
+                                        ${donor.blood}
+                                    </div>
+                                    <div>
+                                        <h4 class="font-bold text-slate-900 text-sm sm:text-base">${donor.name}</h4>
+                                        <p class="text-xs text-slate-500">${donor.gender} • အသက် ${donor.age} နှစ် • ${donor.id}</p>
+                                    </div>
+                                </div>
+                            </div>
+
+                            <div class="mt-3 space-y-1 text-xs text-slate-600">
+                                <div class="flex items-center gap-1.5">
+                                    <i data-lucide="map-pin" class="w-3.5 h-3.5 text-slate-400 shrink-0"></i>
+                                    <span class="font-medium text-slate-800">${donor.ward}</span>
+                                </div>
+                                <div class="flex items-center gap-1.5">
+                                    <i data-lucide="calendar" class="w-3.5 h-3.5 text-slate-400 shrink-0"></i>
+                                    <span>${lastDateText}</span>
+                                </div>
+                            </div>
+                        </div>
+
+                        <div class="pt-2.5 border-t border-slate-100 flex items-center justify-between gap-2">
+                            ${badgeHtml}
+                            <a href="tel:${donor.phone}" class="inline-flex items-center gap-1 px-2.5 py-1.5 rounded-xl bg-slate-900 hover:bg-crimson-600 text-white text-xs font-bold transition-colors">
+                                <i data-lucide="phone" class="w-3 h-3"></i>
+                                <span>${donor.phone}</span>
+                            </a>
+                        </div>
+                    </div>
+                `;
+            }).join('');
+            lucide.createIcons();
+        }
+
+        function checkDonorEligibility(donor) {
+            if (donor.firstTime || !donor.lastDonation) {
+                return { eligible: true, daysSince: null, remainingDays: 0 };
+            }
+            const lastDate = new Date(donor.lastDonation);
+            if (isNaN(lastDate.getTime())) {
+                return { eligible: true, daysSince: null, remainingDays: 0 };
+            }
+            const now = new Date();
+            const diffTime = now.getTime() - lastDate.getTime();
+            const daysSince = Math.floor(diffTime / (1000 * 60 * 60 * 24));
+            const eligible = daysSince >= 120;
+            const remainingDays = eligible ? 0 : Math.max(1, 120 - daysSince);
+            return { eligible, daysSince, remainingDays };
+        }
+
+        function saveState() {
+            localStorage.setItem('tgy_rc_donors', JSON.stringify(donors));
+            localStorage.setItem('tgy_rc_requests', JSON.stringify(emergencyRequests));
+        }
+
+        function updateAdminRequestBadge() {
+            const badge = document.getElementById('admin-req-count');
+            if (badge) badge.textContent = emergencyRequests.length;
+        }
+
+        function resolveEmergencyRequest(reqId) {
+            emergencyRequests = emergencyRequests.filter(r => r.id !== reqId);
+            saveState();
+            updateAdminRequestBadge();
+            renderAdminRequests();
+            showToast("အရေးပေါ်တောင်းခံချက်ကို ပြီးမြောက်ကြောင်း မှတ်သားပြီးပါပြီ။");
+        }
+
+        function toggleFirstTimeDonor(checkbox) {
+            const dateInput = document.getElementById('reg-last-date');
+            if (!dateInput) return;
+            dateInput.disabled = checkbox.checked;
+            if (checkbox.checked) {
+                dateInput.value = '';
+                dateInput.classList.add('bg-slate-100', 'opacity-60');
+            } else {
+                dateInput.classList.remove('bg-slate-100', 'opacity-60');
+            }
+        }
+
+        function evaluateEligibility() {
+            const checks = Array.from(document.querySelectorAll('.elig-check'));
+            const allChecked = checks.length > 0 && checks.every(c => c.checked);
+            const box = document.getElementById('eligibility-result-box');
+            if (!box) return;
+
+            if (allChecked) {
+                box.className = "mt-5 p-4 rounded-2xl bg-emerald-50 border border-emerald-200 text-emerald-900";
+                box.innerHTML = `
+                    <div class="flex items-start gap-3">
+                        <i data-lucide="badge-check" class="w-6 h-6 text-emerald-600 shrink-0 mt-0.5"></i>
+                        <div>
+                            <h4 class="font-bold text-sm">သင်သည် သွေးလှူဒါန်းရန် သင့်လျော်သူ ဖြစ်ပါသည်!</h4>
+                            <p class="text-xs text-emerald-800/90 mt-1 myanmar-text">အခြေခံစံသတ်မှတ်ချက် ၅ ချက်လုံးနှင့် ကိုက်ညီပါသည်။ ဘေးဘက်ရှိ ပုံစံတွင် စေတနာသွေးလှူရှင်အဖြစ် စာရင်းပေးသွင်းနိုင်ပါသည်။</p>
+                        </div>
+                    </div>
+                `;
+            } else {
+                box.className = "mt-5 p-4 rounded-2xl bg-amber-50 border border-amber-200 text-amber-900";
+                box.innerHTML = `
+                    <div class="flex items-start gap-3">
+                        <i data-lucide="alert-triangle" class="w-6 h-6 text-amber-600 shrink-0 mt-0.5"></i>
+                        <div>
+                            <h4 class="font-bold text-sm">လတ်တလော သွေးလှူဒါန်းရန် မသင့်လျော်သေးပါ</h4>
+                            <p class="text-xs text-amber-800/90 mt-1 myanmar-text">ကျန်းမာရေးစံသတ်မှတ်ချက် အပြည့်အစုံ ကိုက်ညီသည့်အချိန်မှသာ သွေးလှူဒါန်းရန် အကြံပြုပါသည်။</p>
+                        </div>
+                    </div>
+                `;
+            }
+            lucide.createIcons();
+        }
+
+        function populateWardSelects() {
+            const regWard = document.getElementById('reg-ward');
+            const emWard = document.getElementById('em-ward');
+            const adminWard = document.getElementById('admin-ward-filter');
+
+            if (regWard) {
+                regWard.innerHTML = THINGANGYUN_WARDS.map(w => `<option value="${escapeHtml(w)}">${escapeHtml(w)}</option>`).join('');
+            }
+            if (emWard) {
+                emWard.innerHTML = `<option value="သင်္ဃန်းကျွန်းမြို့နယ်">သင်္ဃန်းကျွန်းမြို့နယ် (အထွေထွေ)</option>` +
+                    THINGANGYUN_WARDS.map(w => `<option value="${escapeHtml(w)}">${escapeHtml(w)}</option>`).join('');
+            }
+            if (adminWard) {
+                adminWard.innerHTML = `<option value="ALL">ရပ်ကွက်အားလုံး (All Wards)</option>` +
+                    THINGANGYUN_WARDS.map(w => `<option value="${escapeHtml(w)}">${escapeHtml(w)}</option>`).join('');
+            }
+        }
+
+        function renderAdminBloodFilterPills() {
+            const container = document.getElementById('admin-blood-filter-pills');
+            if (!container) return;
+
+            container.innerHTML = BLOOD_GROUPS.map(bg => {
+                const isActive = adminBloodFilter === bg;
+                const label = bg === "ALL" ? "သွေးအုပ်စုအားလုံး" : bg;
+                const classes = isActive
+                    ? "px-3.5 py-1.5 rounded-xl bg-crimson-600 text-white text-xs font-bold shrink-0 shadow-sm"
+                    : "px-3.5 py-1.5 rounded-xl bg-slate-100 hover:bg-slate-200 text-slate-700 text-xs font-bold shrink-0";
+                return `<button type="button" onclick="setAdminBloodFilter('${bg}')" class="${classes}">${label}</button>`;
+            }).join('');
+        }
+
+        function setAdminBloodFilter(bg) {
+            adminBloodFilter = bg;
+            renderAdminBloodFilterPills();
+            renderAdminDirectory();
+        }
+
+        function openAdminModal(initialTab = 'DIRECTORY', bypassPassword = false) {
+            if (!bypassPassword && !isAdminUnlockedThisSession) {
+                openAdminPasswordModal(initialTab);
+                return;
+            }
+            showAdminModalDirect(initialTab);
+        }
+
+        function showAdminModalDirect(initialTab = 'DIRECTORY') {
+            const modal = document.getElementById('admin-modal');
+            if (!modal) return;
+            modal.classList.remove('hidden');
+            modal.classList.add('flex');
+            updateAdminRequestBadge();
+            renderAdminBloodFilterPills();
+            renderAdminStats();
+            renderAdminDirectory();
+            renderAdminRequests();
+            switchAdminTab(initialTab);
+            lucide.createIcons();
+        }
+
+        function closeAdminModal() {
+            const modal = document.getElementById('admin-modal');
+            if (!modal) return;
+            modal.classList.add('hidden');
+            modal.classList.remove('flex');
+        }
+
+        function switchAdminTab(tab) {
+            const tabDir = document.getElementById('admin-tab-directory');
+            const tabReq = document.getElementById('admin-tab-requests');
+            const tabSet = document.getElementById('admin-tab-settings');
+
+            const panelDir = document.getElementById('admin-panel-directory');
+            const panelReq = document.getElementById('admin-panel-requests');
+            const panelSet = document.getElementById('admin-panel-settings');
+
+            const activeBtn = "px-4 py-2 rounded-xl text-xs sm:text-sm font-bold bg-crimson-600 text-white shadow-sm";
+            const inactiveBtn = "px-4 py-2 rounded-xl text-xs sm:text-sm font-bold bg-slate-100 text-slate-700 hover:bg-slate-200";
+
+            if (tabDir) tabDir.className = tab === 'DIRECTORY' ? activeBtn : inactiveBtn;
+            if (tabReq) tabReq.className = tab === 'REQUESTS' ? activeBtn : inactiveBtn;
+            if (tabSet) tabSet.className = tab === 'SETTINGS' ? activeBtn : inactiveBtn;
+
+            if (panelDir) panelDir.classList.toggle('hidden', tab !== 'DIRECTORY');
+            if (panelReq) panelReq.classList.toggle('hidden', tab !== 'REQUESTS');
+            if (panelSet) panelSet.classList.toggle('hidden', tab !== 'SETTINGS');
+
+            if (tab === 'DIRECTORY') {
+                renderAdminStats();
+                renderAdminDirectory();
+            } else if (tab === 'REQUESTS') {
+                renderAdminRequests();
+            } else if (tab === 'SETTINGS') {
+                loadIntegrationConfigInputs();
+                updateTgConnectionBadge();
+                renderAlertPreviewText();
+                renderTelegramDeliveryLogs();
+            }
+            lucide.createIcons();
+        }
+
+        function renderAdminRequests() {
+            const container = document.getElementById('admin-requests-grid');
+            if (emergencyRequests.length === 0) {
+                container.innerHTML = `<div class="col-span-full p-6 rounded-2xl bg-slate-50 border border-slate-200 text-center text-xs sm:text-sm text-slate-500">လက်ရှိ အရေးပေါ်သွေးတောင်းခံချက် မှတ်တမ်း မရှိသေးပါ။</div>`;
+                return;
+            }
+
+            container.innerHTML = emergencyRequests.map(req => `
+                <div class="rounded-2xl border border-crimson-200 bg-white p-4 shadow-sm space-y-3">
+                    <div class="flex items-start justify-between gap-2">
+                        <span class="px-2.5 py-1 rounded-lg bg-crimson-50 text-crimson-700 text-xs font-bold">${req.urgency}</span>
+                        <span class="text-lg font-extrabold bg-crimson-600 text-white px-2.5 py-0.5 rounded-xl">${req.blood}</span>
+                    </div>
+                    <div>
+                        <h5 class="font-bold text-slate-900 text-sm sm:text-base">${req.patient}</h5>
+                        <p class="text-xs text-slate-600 mt-0.5">${req.hospital} (${req.ward || 'သင်္ဃန်းကျွန်း'})</p>
+                        <p class="text-xs text-slate-600 mt-0.5">လိုအပ်ချက်: <strong>${req.units} အိတ်</strong> • ${req.createdAt}</p>
+                        ${req.notes ? `<p class="text-xs text-slate-500 mt-1 italic">မှတ်ချက်: ${req.notes}</p>` : ''}
+                    </div>
+                    <div class="pt-2 border-t border-slate-100 flex items-center justify-between gap-2">
+                        <a href="tel:${req.phone}" class="inline-flex items-center gap-1.5 px-3 py-1.5 rounded-xl bg-crimson-600 hover:bg-crimson-700 text-white text-xs font-bold">
+                            <i data-lucide="phone-call" class="w-3.5 h-3.5"></i>
+                            <span>${req.phone}</span>
+                        </a>
+                        <button type="button" onclick="resolveEmergencyRequest('${req.id}')" class="px-3 py-1.5 rounded-xl bg-emerald-50 hover:bg-emerald-100 text-emerald-800 border border-emerald-200 text-xs font-bold">
+                            သွေးရရှိပြီး
+                        </button>
+                    </div>
+                </div>
+            `).join('');
+            lucide.createIcons();
+        }
+
+        // Export Donors to CSV (Excel Compatible)
+        function exportDonorsCSV() {
+            const headers = ["ID", "အမည်", "အသက်", "ကျား/မ", "သွေးအုပ်စု", "ဖုန်းနံပါတ်", "ရပ်ကွက်", "နောက်ဆုံးလှူရက်", "ရက် ၁၂၀ အခြေအနေ"];
+            const rows = donors.map(d => {
+                const st = checkDonorEligibility(d);
+                const statusText = st.eligible ? "လှူဒါန်းနိုင်သည်" : `နောက်ထပ် ${st.remainingDays} ရက်လို`;
+                const lastDate = d.firstTime || !d.lastDonation ? "ပထမဆုံးအကြိမ်" : d.lastDonation;
+                return [d.id, d.name, d.age, d.gender, d.blood, `"${d.phone}"`, d.ward, lastDate, statusText].join(",");
+            });
+
+            const csvContent = "\uFEFF" + [headers.join(","), ...rows].join("\n");
+            const blob = new Blob([csvContent], { type: "text/csv;charset=utf-8;" });
+            const url = URL.createObjectURL(blob);
+            const link = document.createElement("a");
+            link.href = url;
+            link.download = `Thingangyun_RedCross_Blood_Donors_${new Date().toISOString().split('T')[0]}.csv`;
+            document.body.appendChild(link);
+            link.click();
+            document.body.removeChild(link);
+            showToast("CSV / Excel ဖိုင်ကို ဒေါင်းလုဒ်ဆွဲပြီးပါပြီ။");
+        }
+
+        // Telegram Bot & Google Sheets Integration Helpers
+        function escapeTelegramPlainOrHtml(val) {
+            return String(val ?? '');
+        }
+
+        function escapeHtml(str) {
+            return String(str ?? '')
+                .replace(/&/g, '&amp;')
+                .replace(/</g, '&lt;')
+                .replace(/>/g, '&gt;')
+                .replace(/"/g, '&quot;');
+        }
+
+        function formatDonorTelegramMessage(donor) {
+            const lastDateStr = donor.firstTime || !donor.lastDonation
+                ? "ပထမဆုံးအကြိမ် လှူဒါန်းမည့်သူ"
+                : donor.lastDonation;
+            return [
+                "🩸 စေတနာသွေးလှူရှင်အသစ် စာရင်းသွင်းခြင်း",
+                "🏛 သင်္ဃန်းကျွန်းမြို့နယ်ကြက်ခြေနီအသင်းခွဲ",
+                "━━━━━━━━━━━━━━━",
+                `• အမည်: ${escapeTelegramPlainOrHtml(donor.name)}`,
+                `• သွေးအုပ်စု: ${escapeTelegramPlainOrHtml(donor.blood)}`,
+                `• အသက် / ကျား-မ: ${escapeTelegramPlainOrHtml(donor.age)} နှစ် (${escapeTelegramPlainOrHtml(donor.gender)})`,
+                `• ရပ်ကွက်: ${escapeTelegramPlainOrHtml(donor.ward)}`,
+                `• ဖုန်းနံပါတ်: ${escapeTelegramPlainOrHtml(donor.phone)}`,
+                `• နောက်ဆုံးလှူရက်: ${escapeTelegramPlainOrHtml(lastDateStr)}`
+            ].join("\n");
+        }
+
+        function formatEmergencyTelegramMessage(req) {
+            return [
+                "🚨 အရေးပေါ် သွေးတောင်းခံမှု (URGENT)",
+                "🏛 သင်္ဃန်းကျွန်းမြို့နယ်ကြက်ခြေနီအသင်းခွဲ",
+                "━━━━━━━━━━━━━━━",
+                `• လူနာအမည်: ${escapeTelegramPlainOrHtml(req.patient)}`,
+                `• လိုအပ်သွေးအုပ်စု: ${escapeTelegramPlainOrHtml(req.blood)} (${escapeTelegramPlainOrHtml(req.units)} အိတ်)`,
+                `• ဆေးရုံ / ရပ်ကွက်: ${escapeTelegramPlainOrHtml(req.hospital)} (${escapeTelegramPlainOrHtml(req.ward || 'သင်္ဃန်းကျွန်း')})`,
+                `• ဆက်သွယ်ရန်: ${escapeTelegramPlainOrHtml(req.phone)}`,
+                `• အရေးပေါ်အခြေအနေ: ${escapeTelegramPlainOrHtml(req.urgency)}`,
+                req.notes ? `• မှတ်ချက်: ${escapeTelegramPlainOrHtml(req.notes)}` : ""
+            ].filter(Boolean).join("\n");
+        }
+
+        function syncTelegramInputsToConfig() {
+            const tokenEl = document.getElementById('cfg-tg-token');
+            const chatEl = document.getElementById('cfg-tg-chat');
+            const donorEl = document.getElementById('cfg-notify-donor');
+            const emEl = document.getElementById('cfg-notify-emergency');
+            const autoEl = document.getElementById('cfg-auto-send');
+            const gsheetEl = document.getElementById('cfg-gsheet-url');
+
+            if (tokenEl) integrationConfig.botToken = tokenEl.value.trim();
+            if (chatEl) integrationConfig.chatId = chatEl.value.trim();
+            if (donorEl) integrationConfig.notifyOnDonor = donorEl.checked;
+            if (emEl) integrationConfig.notifyOnEmergency = emEl.checked;
+            if (autoEl) integrationConfig.autoSendOnSubmit = autoEl.checked;
+            if (gsheetEl) integrationConfig.gsheetUrl = gsheetEl.value.trim();
+
+            persistTelegramConfig();
+            updateTgConnectionBadge();
+        }
+
+        function updateTgConnectionBadge() {
+            const token = (document.getElementById('cfg-tg-token')?.value ?? integrationConfig.botToken ?? '').trim();
+            const chat = (document.getElementById('cfg-tg-chat')?.value ?? integrationConfig.chatId ?? '').trim();
+            const badge = document.getElementById('tg-connection-badge');
+            if (!badge) return;
+
+            if (token && chat) {
+                badge.className = "px-2.5 py-0.5 rounded-full text-[11px] font-bold bg-emerald-100 text-emerald-800 border border-emerald-200";
+                badge.textContent = "ချိတ်ဆက်ထားသည် (Ready)";
+            } else if (token || chat) {
+                badge.className = "px-2.5 py-0.5 rounded-full text-[11px] font-bold bg-amber-100 text-amber-800 border border-amber-200";
+                badge.textContent = "Bot Token သို့မဟုတ် Chat ID လိုအပ်နေသည်";
+            } else {
+                badge.className = "px-2.5 py-0.5 rounded-full text-[11px] font-bold bg-slate-200 text-slate-700";
+                badge.textContent = "မချိတ်ဆက်ရသေးပါ";
+            }
+        }
+
+        function showTgFeedback(type, message) {
+            const box = document.getElementById('tg-test-feedback');
+            if (!box) return;
+            box.classList.remove('hidden');
+            if (type === 'success') {
+                box.className = "p-3 rounded-xl text-xs font-semibold myanmar-text bg-emerald-50 text-emerald-900 border border-emerald-200";
+            } else if (type === 'error') {
+                box.className = "p-3 rounded-xl text-xs font-semibold myanmar-text bg-crimson-50 text-crimson-900 border border-crimson-200";
+            } else {
+                box.className = "p-3 rounded-xl text-xs font-semibold myanmar-text bg-sky-50 text-sky-900 border border-sky-200";
+            }
+            box.textContent = message;
+        }
+
+        function toggleAlertPreview() {
+            const panel = document.getElementById('tg-preview-panel');
+            const label = document.getElementById('btn-preview-label');
+            const isHidden = panel.classList.contains('hidden');
+            if (isHidden) {
+                panel.classList.remove('hidden');
+                label.textContent = "Hide Alert Format";
+                renderAlertPreviewText();
+            } else {
+                panel.classList.add('hidden');
+                label.textContent = "Preview Alert Format";
+            }
+        }
+
+        function switchAlertPreviewTab(tab) {
+            activePreviewTab = tab;
+            const donorBtn = document.getElementById('tpl-tab-donor');
+            const emBtn = document.getElementById('tpl-tab-emergency');
+            if (tab === 'DONOR') {
+                donorBtn.className = "px-2.5 py-1 rounded-md bg-sky-600 text-white font-semibold";
+                emBtn.className = "px-2.5 py-1 rounded-md text-slate-300 hover:text-white font-semibold";
+            } else {
+                emBtn.className = "px-2.5 py-1 rounded-md bg-crimson-600 text-white font-semibold";
+                donorBtn.className = "px-2.5 py-1 rounded-md text-slate-300 hover:text-white font-semibold";
+            }
+            renderAlertPreviewText();
+        }
+
+        function renderAlertPreviewText() {
+            const pre = document.getElementById('tg-preview-text');
+            if (!pre) return;
+            if (activePreviewTab === 'DONOR') {
+                pre.textContent = formatDonorTelegramMessage({
+                    name: "မောင်အောင်ကျော်",
+                    blood: "O+",
+                    age: 26,
+                    gender: "ကျား",
+                    ward: "ကြီးပွါးရေးရပ်ကွက်",
+                    phone: "09-421055812",
+                    lastDonation: "",
+                    firstTime: true
+                });
+            } else {
+                pre.textContent = formatEmergencyTelegramMessage({
+                    patient: "ဦးမြင့်သိန်း (အသက် ၅၈ နှစ်)",
+                    blood: "O+",
+                    units: 2,
+                    hospital: "သင်္ဃန်းကျွန်းစံပြဆေးရုံကြီး",
+                    ward: "ကြီးပွါးရေးရပ်ကွက်",
+                    phone: "09-421188990",
+                    urgency: "အရေးပေါ် (ယနေ့အတွင်း)",
+                    notes: "ခွဲစိတ်ဆောင်အတွက် အရေးပေါ်လိုအပ်ပါသည်"
+                });
+            }
+        }
+
+        function copyAlertTemplate() {
+            renderAlertPreviewText();
+            const text = document.getElementById('tg-preview-text')?.textContent || '';
+            const tempInput = document.createElement('textarea');
+            tempInput.value = text;
+            document.body.appendChild(tempInput);
+            tempInput.select();
+            try {
+                document.execCommand('copy');
+                showToast("Telegram Message Template ကို ကူးယူပြီးပါပြီ။");
+            } catch (err) {
+                showToast("ကူးယူရန် မအောင်မြင်ပါ။");
+            }
+            document.body.removeChild(tempInput);
+        }
+
+        async function postToTelegramApi(token, chatId, text) {
+            const response = await fetch(`https://api.telegram.org/bot${encodeURIComponent(token)}/sendMessage`, {
+                method: 'POST',
+                headers: { 'Content-Type': 'application/json' },
+                body: JSON.stringify({
+                    chat_id: chatId,
+                    text: text
+                })
+            });
+            const data = await response.json();
+            if (!response.ok || !data.ok) {
+                throw new Error(data.description || `Telegram HTTP ${response.status}`);
+            }
+            return data;
+        }
+
+        async function testTelegramConnection() {
+            syncTelegramInputsToConfig();
+            const token = integrationConfig.botToken;
+            const chat = integrationConfig.chatId;
+            const btn = document.getElementById('btn-test-tg');
+
+            if (!token || !chat) {
+                showTgFeedback('error', "ကျေးဇူးပြု၍ Bot Token နှင့် Chat ID နှစ်ခုလုံးကို အရင်ထည့်သွင်းပါ။");
+                updateTgConnectionBadge();
+                return;
+            }
+
+            if (btn) btn.disabled = true;
+            showTgFeedback('info', "Telegram Bot သို့ စမ်းသပ်စာ ပို့နေပါသည်...");
+
+            const testText = [
+                "🔔 စမ်းသပ် အကြောင်းကြားစာ (Test Alert)",
+                "🏛 သင်္ဃန်းကျွန်းမြို့နယ်ကြက်ခြေနီအသင်းခွဲ",
+                "━━━━━━━━━━━━━━━",
+                "• စေတနာသွေးလှူရှင်စနစ် Telegram Bot ချိတ်ဆက်မှု အောင်မြင်ပါသည်။",
+                "• သွေးလှူရှင်စာရင်းသွင်းခြင်းနှင့် အရေးပေါ်သွေးတောင်းခံချက်များ ဤ Group သို့ ဝင်ရောက်ပါမည်။"
+            ].join("\n");
 
             try {
-                const name = document.getElementById('inp-name').value.trim();
-                const phone = document.getElementById('inp-phone').value.trim();
-                const ward = document.getElementById('inp-ward').value.trim();
-                const mode = document.getElementById('join-mode').value;
-                const dict = i18n[currentLang];
-
-                if (!name || !phone || !ward) {
-                    errEl.textContent = dict.err_req;
-                    errEl.classList.remove('hidden');
-                    return;
-                }
-                if (phone.replace(/[^0-9]/g, '').length < 7) {
-                    errEl.textContent = dict.err_phone;
-                    errEl.classList.remove('hidden');
-                    return;
-                }
-
-                document.getElementById('confirm-title').textContent = mode === 'training' ? dict.ok_trn_title : dict.ok_vol_title;
-                document.getElementById('confirm-msg').textContent = `${dict.ok_prefix}${name} (${phone}, ${ward})${dict.ok_suffix}`;
-                document.getElementById('confirm-reset').textContent = dict.ok_reset;
-
-                document.getElementById('join-form').classList.add('hidden');
-                document.getElementById('join-confirmation').classList.remove('hidden');
+                await postToTelegramApi(token, chat, testText);
+                integrationConfig.botToken = token;
+                integrationConfig.chatId = chat;
+                persistTelegramConfig();
+                updateTgConnectionBadge();
+                showTgFeedback('success', `✓ ချိတ်ဆက်မှု အောင်မြင်ပါသည်! Chat ID ${chat} သို့ စမ်းသပ်စာ ပို့ပြီးပါပြီ။`);
+                appendTelegramDeliveryLog({
+                    label: "Test Alert",
+                    status: 'SENT',
+                    detail: `Chat ID ${chat} သို့ စမ်းသပ်စာ ပို့ပြီးပါပြီ။`
+                });
+                showToast("Telegram စမ်းသပ်စာ ပို့ပြီးပါပြီ။");
             } catch (err) {
-                errEl.textContent = i18n[currentLang].err_req;
-                errEl.classList.remove('hidden');
+                const detail = err && err.message ? err.message : "ဆက်သွယ်၍ မရပါ။";
+                showTgFeedback('error', `⚠ ပို့ရန် မအောင်မြင်ပါ: ${detail} — Bot Token မှန်/မမှန် နှင့် Bot ကို Group ထဲတွင် Admin ခန့်ထား/မထား စစ်ဆေးပါ။`);
+                appendTelegramDeliveryLog({
+                    label: "Test Alert",
+                    status: 'FAILED',
+                    detail: detail
+                });
+            } finally {
+                if (btn) btn.disabled = false;
             }
         }
 
-        function resetJoinForm() {
-            const form = document.getElementById('join-form');
-            const ok = document.getElementById('join-confirmation');
-            const err = document.getElementById('form-error');
-            if (form) {
-                form.reset();
-                form.classList.remove('hidden');
-            }
-            if (ok) ok.classList.add('hidden');
-            if (err) err.classList.add('hidden');
+        function loadIntegrationConfigInputs() {
+            const cfg = loadSavedTelegramConfig();
+            integrationConfig = cfg;
+
+            const tokenEl = document.getElementById('cfg-tg-token');
+            const chatEl = document.getElementById('cfg-tg-chat');
+            const donorEl = document.getElementById('cfg-notify-donor');
+            const emEl = document.getElementById('cfg-notify-emergency');
+            const autoEl = document.getElementById('cfg-auto-send');
+            const gsheetEl = document.getElementById('cfg-gsheet-url');
+            const passEl = document.getElementById('cfg-admin-password');
+
+            if (tokenEl) tokenEl.value = cfg.botToken;
+            if (chatEl) chatEl.value = cfg.chatId;
+            if (donorEl) donorEl.checked = cfg.notifyOnDonor;
+            if (emEl) emEl.checked = cfg.notifyOnEmergency;
+            if (autoEl) autoEl.checked = cfg.autoSendOnSubmit;
+            if (gsheetEl) gsheetEl.value = cfg.gsheetUrl;
+            if (passEl) passEl.value = cfg.adminPassword;
+
+            updateTgConnectionBadge();
         }
 
-        function setLanguage(lang) {
-            currentLang = lang === 'en' ? 'en' : 'my';
-            document.documentElement.lang = currentLang;
+        async function testGoogleSheetWebhook() {
+            syncTelegramInputsToConfig();
+            const url = (integrationConfig.gsheetUrl || '').trim();
+            const statusEl = document.getElementById('gsheet-test-status');
+            const btn = document.getElementById('btn-test-gsheet');
 
-            const isMy = currentLang === 'my';
-            const btnMy = document.getElementById('btn-lang-my');
-            const btnEn = document.getElementById('btn-lang-en');
-
-            if (btnMy && btnEn) {
-                btnMy.className = isMy ? 'text-rcRed-600 font-extrabold hover:underline cursor-pointer' : 'text-slate-600 hover:text-slate-900 cursor-pointer';
-                btnEn.className = !isMy ? 'text-rcRed-600 font-extrabold hover:underline cursor-pointer' : 'text-slate-600 hover:text-slate-900 cursor-pointer';
-            }
-
-            const dict = i18n[currentLang];
-            document.querySelectorAll('[data-i18n]').forEach(el => {
-                const key = el.getAttribute('data-i18n');
-                if (Object.prototype.hasOwnProperty.call(dict, key)) {
-                    el.textContent = dict[key];
+            if (!url || !url.includes('script.google.com')) {
+                if (statusEl) {
+                    statusEl.className = "mt-1.5 text-xs font-semibold myanmar-text text-crimson-600";
+                    statusEl.textContent = "ကျေးဇူးပြု၍ မှန်ကန်သော Google Apps Script Web App URL (https://script.google.com/macros/s/.../exec) ကို အရင်ထည့်ပါ။";
+                    statusEl.classList.remove('hidden');
                 }
+                return;
+            }
+
+            if (btn) btn.disabled = true;
+            if (statusEl) {
+                statusEl.className = "mt-1.5 text-xs font-semibold myanmar-text text-sky-700";
+                statusEl.textContent = "Google Sheet Webhook သို့ စမ်းသပ်ဒေတာ ပို့နေပါသည်...";
+                statusEl.classList.remove('hidden');
+            }
+
+            try {
+                await postPayloadToGoogleSheet(url, 'NEW_DONOR', {
+                    id: "TGY-TEST",
+                    name: "စမ်းသပ်သွေးလှူရှင် (Test)",
+                    age: 25,
+                    gender: "ကျား",
+                    blood: "O+",
+                    phone: "09-000000000",
+                    ward: "ကြီးပွါးရေးရပ်ကွက်",
+                    lastDonation: "",
+                    firstTime: true
+                });
+
+                if (statusEl) {
+                    statusEl.className = "mt-1.5 text-xs font-semibold myanmar-text text-emerald-700";
+                    statusEl.textContent = "✓ စမ်းသပ်ဒေတာ ပို့ပြီးပါပြီ။ Google Sheet ထဲက 'Donors' Tab ကို ဖွင့်ကြည့်ပါ (မဝင်သေးပါက Apps Script တွင် Deploy > Manage deployments > Edit > New version > Deploy နှင့် Who has access: Anyone ပြန်လုပ်ပါ)။";
+                    statusEl.classList.remove('hidden');
+                }
+                showToast("Google Sheet စမ်းသပ်ဒေတာ ပို့ပြီးပါပြီ။");
+            } catch (err) {
+                if (statusEl) {
+                    statusEl.className = "mt-1.5 text-xs font-semibold myanmar-text text-crimson-600";
+                    statusEl.textContent = `⚠ Webhook ပို့ရန် မအောင်မြင်ပါ: ${err && err.message ? err.message : 'Network error'}`;
+                    statusEl.classList.remove('hidden');
+                }
+            } finally {
+                if (btn) btn.disabled = false;
+            }
+        }
+        async function postPayloadToGoogleSheet(url, eventType, payload) {
+            const payloadObj = {
+                eventType: eventType,
+                timestamp: new Date().toISOString(),
+                data: payload
+            };
+            const formBody = new URLSearchParams();
+            formBody.append('payload', JSON.stringify(payloadObj));
+
+            await fetch(url, {
+                method: 'POST',
+                mode: 'no-cors',
+                headers: { 'Content-Type': 'application/x-www-form-urlencoded;charset=UTF-8' },
+                body: formBody.toString()
             });
-
-            renderPrinciples();
-            renderNews();
-            populateOptions();
         }
 
-        function setActiveNav(el) {
-            document.querySelectorAll('.nav-link').forEach(link => {
-                link.classList.remove('border-white');
-                link.classList.add('border-transparent');
-            });
-            el.classList.remove('border-transparent');
-            el.classList.add('border-white');
-        }
+        async function sendExternalNotification(eventType, payload, textMessage) {
+            const cfg = loadSavedTelegramConfig();
+            integrationConfig = cfg;
+            const isDonorEvent = eventType === 'NEW_DONOR';
+            const logLabel = isDonorEvent ? "သွေးလှူရှင်သစ် အသိပေးချက်" : "အရေးပေါ်သွေး တောင်းခံချက်";
+            let result = { status: 'QUEUED', detail: 'Telegram ဆက်တင် မပြည့်စုံသေးပါ။' };
 
-        function toggleMobileMenu() {
-            const menu = document.getElementById('mobile-menu');
-            const btn = document.getElementById('mobile-menu-btn');
-            const openIcon = document.getElementById('icon-open');
-            const closeIcon = document.getElementById('icon-close');
-            const hidden = menu.classList.toggle('hidden');
-            btn.setAttribute('aria-expanded', String(!hidden));
-            openIcon.classList.toggle('hidden');
-            closeIcon.classList.toggle('hidden');
-        }
+            try {
+                if (integrationConfig.gsheetUrl) {
+                    try {
+                        await postPayloadToGoogleSheet(integrationConfig.gsheetUrl, eventType, payload);
+                    } catch (sheetErr) {
+                        console.warn("Google Sheet webhook error:", sheetErr);
+                    }
+                }
 
-        function closeMobileMenu() {
-            const menu = document.getElementById('mobile-menu');
-            const btn = document.getElementById('mobile-menu-btn');
-            const openIcon = document.getElementById('icon-open');
-            const closeIcon = document.getElementById('icon-close');
-            if (menu && !menu.classList.contains('hidden')) {
-                menu.classList.add('hidden');
-                if (btn) btn.setAttribute('aria-expanded', 'false');
-                if (openIcon) openIcon.classList.remove('hidden');
-                if (closeIcon) closeIcon.classList.add('hidden');
+                if (!cfg.autoSendOnSubmit) {
+                    result = { status: 'QUEUED', detail: 'အလိုအလျောက်ပို့ခြင်း (Auto-send) ကို ပိတ်ထားပါသည်။' };
+                    appendTelegramDeliveryLog({ label: logLabel, status: 'QUEUED', detail: result.detail });
+                    return result;
+                }
+
+                if (isDonorEvent && !cfg.notifyOnDonor) {
+                    result = { status: 'QUEUED', detail: 'သွေးလှူရှင်သစ် အသိပေးချက် ပိတ်ထားပါသည်။' };
+                    appendTelegramDeliveryLog({ label: logLabel, status: 'QUEUED', detail: result.detail });
+                    return result;
+                }
+
+                if (!isDonorEvent && !cfg.notifyOnEmergency) {
+                    result = { status: 'QUEUED', detail: 'အရေးပေါ်သွေး အသိပေးချက် ပိတ်ထားပါသည်။' };
+                    appendTelegramDeliveryLog({ label: logLabel, status: 'QUEUED', detail: result.detail });
+                    return result;
+                }
+
+                if (!cfg.botToken || !cfg.chatId) {
+                    result = { status: 'QUEUED', detail: 'Bot Token သို့မဟုတ် Chat ID မထည့်သွင်းရသေးပါ။' };
+                    appendTelegramDeliveryLog({ label: logLabel, status: 'QUEUED', detail: result.detail });
+                    return result;
+                }
+
+                await postToTelegramApi(cfg.botToken, cfg.chatId, textMessage);
+                result = { status: 'SENT', detail: `Chat ID ${cfg.chatId} သို့ ပို့ပြီးပါပြီ။` };
+                appendTelegramDeliveryLog({ label: logLabel, status: 'SENT', detail: result.detail });
+                showToast("Admin Telegram Group သို့ အကြောင်းကြားစာ ပို့ပြီးပါပြီ။");
+                return result;
+            } catch (err) {
+                const errMsg = err && err.message ? err.message : "Telegram API ပို့ဆောင်မှု မအောင်မြင်ပါ";
+                result = { status: 'FAILED', detail: errMsg };
+                appendTelegramDeliveryLog({ label: logLabel, status: 'FAILED', detail: errMsg });
+                console.warn("External notification error:", err);
+                return result;
             }
         }
 
-        function showCustomLogo(prefix) {
-            const img = document.getElementById(`${prefix}-logo-img`);
-            const svg = document.getElementById(`${prefix}-logo-svg`);
-            if (img && svg && img.getAttribute('src')) {
-                img.classList.remove('hidden');
-                svg.classList.add('hidden');
+        function resetDemoData() {
+            localStorage.removeItem('tgy_rc_donors');
+            localStorage.removeItem('tgy_rc_requests');
+            donors = [...DEFAULT_DONORS];
+            emergencyRequests = [...DEFAULT_REQUESTS];
+            saveState();
+            updateAdminRequestBadge();
+            renderAdminStats();
+            renderAdminDirectory();
+            renderAdminRequests();
+            showToast("နမူနာဒေတာများကို ပြန်လည်ထည့်သွင်းပြီးပါပြီ။");
+        }
+
+        function showToast(message) {
+            const toast = document.getElementById('toast-banner');
+            const msgEl = document.getElementById('toast-message');
+            if (!toast || !msgEl) return;
+            msgEl.textContent = message;
+            toast.classList.remove('hidden');
+            toast.classList.add('flex');
+            setTimeout(() => {
+                toast.classList.add('hidden');
+                toast.classList.remove('flex');
+            }, 3500);
+        }
+
+        // Hero Banner Image Management & Fallback
+        const DEFAULT_BANNER_SRC = "Gemini_Generated_Image_uy3fzsuy3fzsuy3f.jpeg";
+
+        function applySavedBannerImage() {
+            const imgEl = document.getElementById('hero-campaign-banner');
+            const fallbackEl = document.getElementById('hero-banner-fallback');
+            if (!imgEl) return;
+            const savedBanner = localStorage.getItem('tgy_rc_banner_custom');
+            imgEl.classList.remove('hidden');
+            if (fallbackEl) fallbackEl.classList.add('hidden');
+            imgEl.src = savedBanner || DEFAULT_BANNER_SRC;
+        }
+
+        function handleBannerImageError(imgEl) {
+            imgEl.classList.add('hidden');
+            const fallbackEl = document.getElementById('hero-banner-fallback');
+            if (fallbackEl) {
+                fallbackEl.classList.remove('hidden');
+                lucide.createIcons();
             }
         }
 
-        function hideCustomLogo(prefix) {
-            const img = document.getElementById(`${prefix}-logo-img`);
-            const svg = document.getElementById(`${prefix}-logo-svg`);
-            if (img && svg) {
-                img.classList.add('hidden');
-                svg.classList.remove('hidden');
+        function handleBannerFileUpload(event) {
+            const file = event.target.files && event.target.files[0];
+            if (!file) return;
+            const reader = new FileReader();
+            reader.onload = function(e) {
+                try {
+                    localStorage.setItem('tgy_rc_banner_custom', e.target.result);
+                } catch (err) {
+                    console.warn("Banner storage limit exceeded:", err);
+                }
+                const imgEl = document.getElementById('hero-campaign-banner');
+                const fallbackEl = document.getElementById('hero-banner-fallback');
+                if (imgEl) {
+                    imgEl.src = e.target.result;
+                    imgEl.classList.remove('hidden');
+                }
+                if (fallbackEl) fallbackEl.classList.add('hidden');
+                showToast("Banner ပုံအသစ်ကို ထည့်သွင်းပြီးပါပြီ။");
+            };
+            reader.readAsDataURL(file);
+        }
+
+        function resetBannerImage() {
+            localStorage.removeItem('tgy_rc_banner_custom');
+            const fileInput = document.getElementById('cfg-banner-file');
+            if (fileInput) fileInput.value = '';
+            applySavedBannerImage();
+            showToast("မူလ Banner ပုံသို့ ပြန်လည်ထားရှိပြီးပါပြီ။");
+        }
+
+        function initApp() {
+            try {
+                applySavedBannerImage();
+                populateWardSelects();
+                updateAdminRequestBadge();
+                evaluateEligibility();
+                loadIntegrationConfigInputs();
+                renderTelegramDeliveryLogs();
+                if (typeof lucide !== 'undefined' && lucide.createIcons) {
+                    lucide.createIcons();
+                }
+
+                // Open Admin modal directly if URL has ?admin=1 or #admin
+                const params = new URLSearchParams(window.location.search);
+                if (params.get('admin') === '1' || window.location.hash.toLowerCase() === '#admin') {
+                    openAdminModal('DIRECTORY');
+                }
+            } catch (err) {
+                console.error("App initialization error:", err);
+                populateWardSelects();
             }
         }
 
-        window.addEventListener('DOMContentLoaded', () => {
-            setLanguage('my');
-        });
+        window.addEventListener('DOMContentLoaded', initApp);
     </script>
 </body>
 </html>
